@@ -1,0 +1,173 @@
+{
+  "id": "gac-gs8",
+  "brand": { "slug": "gac", "name": "GAC", "nameRu": "ГАК", "country": "Китай" },
+  "slug": "gs8",
+  "name": "GS8",
+  "nameRu": "ГС8",
+  "generation": "II поколение",
+  "years": "2023–2026",
+  "bodyType": "Полноразмерный 7-местный кроссовер",
+  "popularityRank": 30,
+  "updatedAt": "2026-12-31",
+  "summary": "Большой 7-местный кроссовер GAC второго поколения (популярная альтернатива Kia Sorento и Hyundai Palisade). Оснащается проверенным 2.0T (4B20J1, 231 л.с., прямой впрыск), классическим 8-ступенчатым автоматом Aisin TG-81SC и полным приводом BorgWarner.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 195,
+  "tankVolumeL": 65,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "4B20J1 2.0T (231 л.с.)" },
+    { "label": "Коробка передач", "value": "Aisin 8АКПП (TG-81SC)" },
+    { "label": "Полный привод", "value": "BorgWarner 4WD" },
+    { "label": "Масло ДВС", "value": "0W-20 / 5W-30 API SP (5.2 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "120–130 Н·м" },
+    { "label": "Разболтовка", "value": "5×114.3, ЦО 67.1 мм" },
+    { "label": "Шины (штатные)", "value": "255/55 R19 · 255/50 R20" },
+    { "label": "Давление в шинах", "value": "2.3–2.5 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "650 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "EFB / AGM 70 А·ч L3 (обр. пол.)" },
+    { "label": "Клиренс", "value": "195 мм" },
+    { "label": "Топливный бак", "value": "65 л (АИ-95)" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×114.3",
+    "centerBoreMm": "67.1 мм",
+    "fasteners": "Гайка M12×1.5 (ключ 19/21)",
+    "wheelTorqueNm": "120–130 Н·м",
+    "tirePressureBar": "2.3 бар (2.5 бар при полной загрузке)",
+    "spareWheel": "Докатка под днищем",
+    "sizes": [
+      { "rim": "8.0J × R19", "tire": "255/55 R19", "width": "8.0J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "8.5J × R20", "tire": "255/50 R20", "width": "8.5J", "offsetEt": "ET45", "type": "Штатный" }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3)",
+      "capacityAh": "70 А·ч (EFB / AGM)",
+      "ccaA": "680–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3",
+      "notes": "На большом 7-местном кроссовере с зимним пакетом лучше использовать EFB/AGM 70 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 70 А·ч 660A (L3)", "sku": "L3.70.066.A", "approxPriceRub": 10800 },
+        { "brand": "Exide", "model": "AGM 70 А·ч 760A (L3)", "sku": "EK700", "approxPriceRub": 16800 },
+        { "brand": "Varta", "model": "Silver Dynamic AGM 70 А·ч 760A", "sku": "570901076", "approxPriceRub": 19500 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль (матричный)", "note": "Фирменные «раскрывающиеся» шторки" },
+      { "position": "Задний ход", "type": "LED", "note": "Встроенный модуль" },
+      { "position": "Подсветка номера", "type": "LED", "note": "Штатная светодиодная" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "GAC GS8 II (2023–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Полный справочник владельца GAC GS8 II (2.0T 4B20J1, 231 л.с., Aisin 8AT, 4WD): регламент ТО, масла в ДВС/АКПП/муфту, фильтры и аналоги, шины 5×114.3, предохранители и OBD-II." },
+    "to": { "title": "Регламент ТО GAC GS8 II (ТО-0 — ТО-10, Aisin 8AT) + калькулятор", "description": "График обслуживания ГАК ГС8 до 100 000 км: замена масла 4B20J1, Aisin 8АКПП, муфта BorgWarner и редукторы, свечи, антифриз." },
+    "rashodniki": { "title": "Расходники и аналоги GAC GS8 II: фильтры, колодки, диски, свечи, АКБ", "description": "OEM-артикулы и проверенные аналоги для GAC GS8 II с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc." },
+    "maslo": { "title": "Какое масло лить в GAC GS8 II: 2.0T (5.2 л), Aisin 8AT, муфта 4WD", "description": "Допуски и объёмы жидкостей ГАК ГС8: моторное 0W-20/5W-30 API SP, трансмиссионное Aisin AW-1, муфта 4WD и редукторы." },
+    "predohraniteli": { "title": "Предохранители GAC GS8 II: интерактивная SVG-схема блоков", "description": "Расшифровка и интерактивная схема предохранителей салонного и подкапотного блоков GAC GS8 II с живым поиском." },
+    "oshibki": { "title": "Ошибки OBD-II и детские болячки GAC GS8 II (2.0T / Aisin 8AT)", "description": "Частые коды ошибок и особенности эксплуатации GAC GS8 II в РФ: шумоизоляция, ЛКП, тормозные диски, мультимедиа." },
+    "shiny": { "title": "Шины, диски (5×114.3, ЦО 67.1, ET45), давление и АКБ GAC GS8 II", "description": "Заводские размеры 255/55 R19 и 255/50 R20, момент затяжки 120–130 Н·м и шинный калькулятор." }
+  },
+  "engines": [
+    {
+      "id": "4b20j1",
+      "code": "4B20J1",
+      "name": "2.0T GDI (231 л.с., прямой впрыск)",
+      "displacement": "2.0 л (1991 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 231,
+      "torqueNm": 380,
+      "drive": "4WD",
+      "transmission": "Aisin 8АКПП (TG-81SC)",
+      "oilVolumeL": 5.2,
+      "notes": "Надёжный чугунный 2.0T разработки GAC в паре с проверенным японским автоматом Aisin 8AT — одна из самых выносливых связок среди китайских кроссоверов."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла после обкатки и проверка затяжки подвески.", "estimatedDealerWorkRub": 4500, "estimatedIndependentWorkRub": 2400, "tasks": [{ "name": "Моторное масло 0W-20 / 5W-30 (5.2 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Осмотр ходовой", "action": "check" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ТО-10", "description": "Замена масла и фильтров по регламенту.", "estimatedDealerWorkRub": 9200, "estimatedIndependentWorkRub": 4600, "tasks": [{ "name": "Моторное масло (5.2 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "ТО-20 (воздушный фильтр + суппорты)", "description": "Замена воздушного фильтра и чистка направляющих суппортов.", "estimatedDealerWorkRub": 11200, "estimatedIndependentWorkRub": 5500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр ДВС", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Смазка направляющих суппортов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "ТО-30 (свечи и тормозная жидкость)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 15600, "estimatedIndependentWorkRub": 7700, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания (4 шт.)", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (муфта 4WD и редукторы)", "description": "Замена масла в муфте BorgWarner, угловом и заднем редукторах.", "estimatedDealerWorkRub": 20500, "estimatedIndependentWorkRub": 10200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в муфте 4WD", "action": "replace", "fluidId": "awd-coupling" }, { "name": "Масло в редукторах", "action": "replace", "fluidId": "gear-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "ТО-50 (плановое + тормоза)", "description": "Осмотр остатка колодок и дисков.", "estimatedDealerWorkRub": 11800, "estimatedIndependentWorkRub": 5900, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (Aisin 8AT, свечи, антифриз)", "description": "Замена масла в автомате Aisin TG-81SC, свечей, антифриза и тормозной.", "estimatedDealerWorkRub": 31500, "estimatedIndependentWorkRub": 15800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Масло в Aisin 8АКПП", "action": "replace", "fluidId": "atf-8at" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "ТО-70 (плановое + ходовая)", "description": "Диагностика сайлентблоков и амортизаторов.", "estimatedDealerWorkRub": 12000, "estimatedIndependentWorkRub": 6000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (4WD и редукторы)", "description": "Повторное обслуживание муфты BorgWarner и редукторов.", "estimatedDealerWorkRub": 21200, "estimatedIndependentWorkRub": 10600, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в муфте 4WD и редукторах", "action": "replace", "fluidId": "awd-coupling" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 16200, "estimatedIndependentWorkRub": 8100, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (комплексная ревизия)", "description": "Чистка радиаторов, диагностика цепи ГРМ и Aisin 8AT.", "estimatedDealerWorkRub": 23000, "estimatedIndependentWorkRub": 11500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Мойка радиаторов и тест АКПП", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter", "category": "Фильтры", "name": "Масляный фильтр ДВС 2.0T (4B20J1)", "oemNumber": "10110442010100", "oemBrand": "GAC", "approxOemPriceRub": 1350, "unit": "шт.", "compatibleEngines": ["4b20j1"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 712/94", "tier": "premium", "approxPriceRub": 820, "notes": "Сверяйте резьбу и высоту по VIN" }, { "brand": "BIG Filter", "partNumber": "GB-1197", "tier": "optimal", "approxPriceRub": 480 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "2010005ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 1750, "unit": "шт.", "compatibleEngines": ["4b20j1"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95145", "tier": "optimal", "approxPriceRub": 820 }, { "brand": "SAT", "partNumber": "ST-2010005ASV", "tier": "budget", "approxPriceRub": 640 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "8105013ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 1650, "unit": "шт.", "compatibleEngines": ["4b20j1"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF001GAC", "tier": "optimal", "approxPriceRub": 890 }, { "brand": "BIG Filter", "partNumber": "GB-9993C", "tier": "budget", "approxPriceRub": 620 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "3501010ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 8200, "unit": "компл.", "compatibleEngines": ["4b20j1"], "intervalKm": 35000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4540", "tier": "optimal", "approxPriceRub": 3950 }, { "brand": "NIBK", "partNumber": "PN0840", "tier": "premium", "approxPriceRub": 5600 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "3502010ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 5800, "unit": "компл.", "compatibleEngines": ["4b20j1"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4541", "tier": "optimal", "approxPriceRub": 2950 }, { "brand": "Marshall", "partNumber": "M2623861", "tier": "budget", "approxPriceRub": 2150 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "10110504010000", "oemBrand": "GAC", "approxOemPriceRub": 6600, "unit": "компл. 4 шт.", "compatibleEngines": ["4b20j1"], "intervalKm": 30000, "analogs": [{ "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 5200 }, { "brand": "Denso", "partNumber": "IXEH22TT", "tier": "premium", "approxPriceRub": 4950 }] },
+    { "id": "wipers", "category": "Щётки стеклоочистителя", "name": "Щётки передние (650 + 450 мм)", "oemNumber": "5205010ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 2700, "unit": "пара", "compatibleEngines": ["4b20j1"], "intervalKm": 15000, "analogs": [{ "brand": "Bosch Aerotwin", "partNumber": "A 864 S", "tier": "premium", "approxPriceRub": 2550 }, { "brand": "Lynxauto", "partNumber": "XF650 / XF450", "tier": "optimal", "approxPriceRub": 1150 }] },
+    { "id": "battery-l3", "category": "Электрика и АКБ", "name": "Аккумулятор 12В EFB/AGM 70 А·ч (L3)", "oemNumber": "3703010ASV0000", "oemBrand": "GAC", "approxOemPriceRub": 19500, "unit": "шт.", "compatibleEngines": ["4b20j1"], "intervalKm": 60000, "analogs": [{ "brand": "Mutlu", "partNumber": "L3.70.066.A", "tier": "optimal", "approxPriceRub": 10800 }, { "brand": "Exide", "partNumber": "EK700", "tier": "premium", "approxPriceRub": 16800 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil", "system": "Двигатель", "name": "Моторное масло 2.0T (4B20J1)", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ILSAC GF-6A / ACEA C5"], "volumeL": "5.2 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["4b20j1"], "approxPriceRub": 5600, "recommendedBrands": ["ZIC Zero 20 0W-20", "LUKOIL Genesis Armortech JP 0W-20"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л + 2×1 л)", "sku": "162675", "approxPriceRub": 6450 }, { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }] },
+    { "id": "atf-8at", "system": "Коробка передач", "name": "Масло в АКПП Aisin 8AT (TG-81SC)", "viscosity": "ATF AW-1 / WS", "specifications": ["Aisin AW-1", "Toyota WS"], "volumeL": "4.0 л (частичная) / 7.5 л (полная)", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["4b20j1"], "approxPriceRub": 6500, "recommendedBrands": ["ZIC ATF Multi LF", "Idemitsu TLS-LV"], "recommendedProducts": [{ "brand": "ZIC", "name": "ATF Multi LF (4 л)", "sku": "162665", "approxPriceRub": 3650 }] },
+    { "id": "awd-coupling", "system": "Полный привод", "name": "Масло в муфте BorgWarner 4WD", "viscosity": "ATF / Coupling Fluid", "specifications": ["TF-0870"], "volumeL": "0.6–0.8 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["4b20j1"], "approxPriceRub": 2900, "recommendedBrands": ["Ravenol TF-0870"], "recommendedProducts": [{ "brand": "Ravenol", "name": "TF-0870 (1 л)", "sku": "1211127-001", "approxPriceRub": 2150 }] },
+    { "id": "gear-oil", "system": "Полный привод", "name": "Масло в угловой и задний редукторы", "viscosity": "75W-90", "specifications": ["API GL-5"], "volumeL": "0.6 л + 0.6 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["4b20j1"], "approxPriceRub": 2400, "recommendedBrands": ["ZIC GFT 75W-90"], "recommendedProducts": [{ "brand": "ZIC", "name": "GFT 75W-90 (1 л)", "sku": "132629", "approxPriceRub": 1450 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Охлаждающая жидкость (антифриз)", "viscosity": "Готовый раствор -40 °C", "specifications": ["OAT / G12+"], "volumeL": "8.0 л", "intervalKm": 60000, "intervalMonths": 48, "compatibleEngines": ["4b20j1"], "approxPriceRub": 2600, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["4b20j1"], "approxPriceRub": 1150, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную накладку.",
+      "imageNote": "Основные цепи комфорта и мультимедиа.",
+      "fuses": [
+        { "slot": "F04", "amperage": "10A", "type": "micro", "consumer": "Разъём диагностики OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "F08", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В (консоль)", "symptom": "Нет питания 12В" },
+        { "slot": "F11", "amperage": "15A", "type": "micro", "consumer": "USB и беспроводная зарядка", "symptom": "Не заряжает телефон" },
+        { "slot": "F15", "amperage": "15A", "type": "micro", "consumer": "Центральный экран 14.6\" (ГУ)", "symptom": "Чёрный экран" },
+        { "slot": "F19", "amperage": "20A", "type": "micro", "consumer": "Обогрев и вентиляция кресел", "symptom": "Не греют сиденья" },
+        { "slot": "F22", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не брызгает омывайка" },
+        { "slot": "F26", "amperage": "20A", "type": "micro", "consumer": "Панорамная крыша / электробагажник", "symptom": "Не открывается люк/багажник" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке за АКБ",
+      "accessTip": "Нажмите фиксаторы крышки и снимите её вверх.",
+      "imageNote": "Силовые цепи двигателя, 4WD и ABS.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор радиатора", "symptom": "Перегрев ДВС" },
+        { "slot": "EF06", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Не запускается" },
+        { "slot": "EF10", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания 2.0T", "symptom": "Пропуски зажигания" },
+        { "slot": "EF14", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового и заднего стёкол", "symptom": "Не греют стёкла" },
+        { "slot": "EF19", "amperage": "20A", "type": "micro", "consumer": "Муфта полного привода 4WD", "symptom": "Ошибка 4WD" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Реле стартера", "symptom": "Стартер молчит" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация, Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["АИ-95, замена свечей"] },
+    { "code": "P0171", "title": "Бедная смесь", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Повышенный расход"], "causes": ["Подсос воздуха"], "solutions": ["Диагностика впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбо", "severity": "medium", "canDrive": true, "symptoms": ["Вялый разгон"], "causes": ["Патрубок интеркулера"], "solutions": ["Осмотр тракта наддува"] },
+    { "code": "P0700", "title": "Ошибка управления Aisin 8AT", "system": "КПП / 8AT", "severity": "high", "canDrive": false, "symptoms": ["Пинки, аварийный режим"], "causes": ["Перегрев или низкий уровень ATF"], "solutions": ["Проверка ATF и кодов TCU"] },
+    { "code": "C0035", "title": "Датчик ABS переднего колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят ABS/ESP"], "causes": ["Грязь или обрыв"], "solutions": ["Очистка/замена датчика"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Не запускается"], "causes": ["Разряд АКБ"], "solutions": ["Проверка АКБ и массы"] }
+  ],
+  "commonIssues": [
+    { "id": "brake-warping", "title": "Биение передних тормозных дисков", "mileageRange": "25 000–50 000 км", "frequency": "Средняя", "system": "Тормоза", "description": "Большая масса 7-местного кузова (~2.1 т) нагружает тормоза на трассе.", "fix": "Установка усиленных дисков/колодок (Sangsin / NIBK).", "approxCostRub": "14 000–25 000 ₽" },
+    { "id": "arch-noise", "title": "Умеренная шумоизоляция арок на шинах R20", "mileageRange": "0 км", "frequency": "Средняя", "system": "Кузов / комфорт", "description": "Шум от стыков и шершавого асфальта.", "fix": "Дополнительная шумоизоляция подкрылков.", "approxCostRub": "14 000–25 000 ₽" },
+    { "id": "multimedia-ru", "title": "Особенности штатной прошивки ГУ и отсутствие Android Auto", "mileageRange": "0–20 000 км", "frequency": "Средняя", "system": "Мультимедиа", "description": "Навигация и голосовое управление требуют обновления или CarPlay-адаптера.", "fix": "Обновление ПО у дилера или внешний CarPlay-бокс.", "approxCostRub": "4 000–12 000 ₽" },
+    { "id": "paint-chips", "title": "Крупная вертикальная решётка и уязвимые радиаторы", "mileageRange": "Сразу", "frequency": "Частая", "system": "Кузов / охлаждение", "description": "Большие ячейки решётки пропускают камни.", "fix": "Установка защитной сетки в бампер.", "approxCostRub": "4 500–7 500 ₽" }
+  ],
+  "faq": [
+    { "question": "Сколько масла и какой допуск нужен в GAC GS8 II?", "answer": "В 2.0T (4B20J1) заливается 5.2 л масла 0W-20 или 5W-30 API SP / ILSAC GF-6A." },
+    { "question": "Какой бензин лить в ГАК ГС8?", "answer": "Рекомендуется АИ-95 (бак 65 л)." },
+    { "question": "Какая коробка стоит на GAC GS8 II?", "answer": "Классический 8-ступенчатый гидромеханический автомат Aisin TG-81SC — один из самых надёжных агрегатов." },
+    { "question": "Какая разболтовка дисков и шины на GAC GS8 II?", "answer": "5×114.3, ЦО 67.1 мм, вылет ET45, момент затяжки 120–130 Н·м. Заводские размеры: 255/55 R19 и 255/50 R20." },
+    { "question": "Как часто менять масло в муфте BorgWarner и редукторах?", "answer": "Рекомендуется каждые 40 000 км." },
+    { "question": "Какой аккумулятор подходит для GAC GS8 II?", "answer": "Европейский корпус L3 (278×175×190 мм), обратная полярность, 70 А·ч EFB или AGM." },
+    { "question": "Сколько стоит ТО-1 на GAC GS8 II?", "answer": "В профильном сервисе с аналогами — около 11 000–14 500 ₽." }
+  ]
+}

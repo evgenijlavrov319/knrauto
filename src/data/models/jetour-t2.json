@@ -1,0 +1,174 @@
+{
+  "id": "jetour-t2",
+  "brand": { "slug": "jetour", "name": "Jetour", "nameRu": "Джетур", "country": "Китай" },
+  "slug": "t2",
+  "name": "T2",
+  "nameRu": "Т2",
+  "generation": "I поколение (Traveler)",
+  "years": "2024–2026",
+  "bodyType": "Полноприводный кроссовер",
+  "popularityRank": 27,
+  "updatedAt": "2026-12-31",
+  "summary": "Брутальный полноприводный кроссовер Jetour (в Китае — Traveler). Оснащается турбомотором 2.0T SQRF4J20 (245 л.с., прямой впрыск), интеллектуальным полным приводом BorgWarner XWD (6-го поколения) и 7-ступенчатым роботом 7DCT (на новых версиях также Aisin 8АКПП).",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 220,
+  "tankVolumeL": 70,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "SQRF4J20 2.0T (245 л.с.)" },
+    { "label": "Коробка передач", "value": "7DCT / Aisin 8АКПП" },
+    { "label": "Полный привод", "value": "BorgWarner XWD (6 пок.)" },
+    { "label": "Масло ДВС", "value": "0W-20 / 5W-30 API SP, C5 (4.7 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "120–130 Н·м" },
+    { "label": "Разболтовка", "value": "5×108, ЦО 60.1 мм" },
+    { "label": "Шины (штатные)", "value": "255/60 R19 · 255/55 R20" },
+    { "label": "Давление в шинах", "value": "2.3–2.5 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "EFB / AGM 70 А·ч L3 (обр. пол.)" },
+    { "label": "Клиренс", "value": "220 мм" },
+    { "label": "Топливный бак", "value": "70 л (АИ-95)" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Болт M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "120–130 Н·м",
+    "tirePressureBar": "2.3 бар (2.5 бар с нагрузкой)",
+    "spareWheel": "Докатка / компактное на двери багажника",
+    "sizes": [
+      { "rim": "8.0J × R19", "tire": "255/60 R19", "width": "8.0J", "offsetEt": "ET40", "type": "Штатный" },
+      { "rim": "8.5J × R20", "tire": "255/55 R20", "width": "8.5J", "offsetEt": "ET40", "type": "Штатный" },
+      { "rim": "7.5J × R18", "tire": "255/65 R18", "width": "7.5J", "offsetEt": "ET40", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3)",
+      "capacityAh": "70 А·ч (EFB / AGM)",
+      "ccaA": "680–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3",
+      "notes": "Для выездов за город и зимних пусков оптимально ставить EFB/AGM 70 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 70 А·ч 660A (L3)", "sku": "L3.70.066.A", "approxPriceRub": 10800 },
+        { "brand": "Exide", "model": "AGM 70 А·ч 760A (L3)", "sku": "EK700", "approxPriceRub": 16800 },
+        { "brand": "Varta", "model": "Silver Dynamic AGM 70 А·ч 760A", "sku": "570901076", "approxPriceRub": 19500 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Неразборная блок-фара" },
+      { "position": "Противотуманные фары", "type": "LED", "note": "Встроенный модуль" },
+      { "position": "Задний ход", "type": "LED", "note": "Встроенная секция" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Jetour T2 (2024–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Полный справочник владельца Jetour T2 (2.0T SQRF4J20, 245 л.с., 7DCT / 8AT, XWD): регламент ТО, масла в ДВС и муфту BorgWarner, шины 5×108 R19/R20, предохранители и OBD-II." },
+    "to": { "title": "Регламент ТО Jetour T2 (ТО-0 — ТО-10, 7DCT и Aisin 8AT) + калькулятор", "description": "График обслуживания Джетур Т2 до 100 000 км: замена масла 2.0T, обслуживание 7DCT/8AT, муфта XWD и редукторы, свечи, антифриз." },
+    "rashodniki": { "title": "Расходники и аналоги Jetour T2: фильтры, колодки, свечи, щётки, АКБ", "description": "OEM-артикулы Chery/Jetour и проверенные аналоги на Jetour T2 с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Jetour T2: 2.0T (4.7 л), 7DCT / 8AT, муфта XWD, редукторы", "description": "Допуски и объёмы жидкостей Джетур Т2: моторное 0W-20/5W-30 API SP, масло в КПП, муфту BorgWarner 6-го поколения и редукторы." },
+    "predohraniteli": { "title": "Предохранители Jetour T2: интерактивная SVG-схема блоков", "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков Джетур Т2 с поиском по потребителю." },
+    "oshibki": { "title": "Ошибки OBD-II и детские болячки Jetour T2 (2.0T / XWD)", "description": "Частые коды ошибок и особенности эксплуатации Jetour T2 в РФ: дверь багажника, шумоизоляция, защита днища, муфта XWD." },
+    "shiny": { "title": "Шины, диски (5×108, ЦО 60.1, ET40), давление и АКБ Jetour T2", "description": "Заводские размеры 255/60 R19 и 255/55 R20, допустимые A/T R18, момент затяжки 120–130 Н·м и шинный калькулятор." }
+  },
+  "engines": [
+    {
+      "id": "sqrf4j20",
+      "code": "SQRF4J20",
+      "name": "2.0T TGDI (245 л.с., прямой впрыск)",
+      "displacement": "2.0 л (1998 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 245,
+      "torqueNm": 375,
+      "drive": "4WD",
+      "transmission": "7DCT / Aisin 8АКПП",
+      "oilVolumeL": 4.7,
+      "notes": "Родственник мотора Exeed TXL/VX. Допускает АИ-92 в экстренных ситуациях, но на постоянку лучше АИ-95."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла после обкатки, осмотр защиты днища и подвески.", "estimatedDealerWorkRub": 4500, "estimatedIndependentWorkRub": 2400, "tasks": [{ "name": "Моторное масло 0W-20 / 5W-30 (4.7 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Осмотр ходовой и пыльников", "action": "check" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ТО-10", "description": "Замена масла и фильтров по регламенту.", "estimatedDealerWorkRub": 9000, "estimatedIndependentWorkRub": 4400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "ТО-20 (воздушный фильтр + суппорты)", "description": "Замена воздушного фильтра и чистка направляющих суппортов.", "estimatedDealerWorkRub": 11000, "estimatedIndependentWorkRub": 5400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр ДВС", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Обслуживание тормозных механизмов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "ТО-30 (свечи и тормозная жидкость)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 15200, "estimatedIndependentWorkRub": 7500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания (4 шт.)", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (муфта XWD и редукторы)", "description": "Замена масла в муфте BorgWarner 6 пок., угловом и заднем редукторах.", "estimatedDealerWorkRub": 20500, "estimatedIndependentWorkRub": 10200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в муфте BorgWarner XWD", "action": "replace", "fluidId": "awd-coupling" }, { "name": "Масло в редукторах", "action": "replace", "fluidId": "gear-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "ТО-50 (плановое + ходовая)", "description": "Плановое ТО и проверка подвески после выездов на грунт.", "estimatedDealerWorkRub": 11500, "estimatedIndependentWorkRub": 5700, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (КПП, свечи, антифриз)", "description": "Замена масла в 7DCT / Aisin 8AT, свечей, антифриза и тормозной.", "estimatedDealerWorkRub": 31000, "estimatedIndependentWorkRub": 15400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Масло в 7DCT / Aisin 8AT", "action": "replace", "fluidId": "trans-oil" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "ТО-70 (плановое + тормоза)", "description": "Осмотр остатка колодок и дисков.", "estimatedDealerWorkRub": 11800, "estimatedIndependentWorkRub": 5900, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (муфта XWD и редукторы)", "description": "Повторная замена масла в полном приводе и редукторах.", "estimatedDealerWorkRub": 21200, "estimatedIndependentWorkRub": 10600, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в муфте XWD и редукторах", "action": "replace", "fluidId": "awd-coupling" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 16000, "estimatedIndependentWorkRub": 8000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (комплексная ревизия)", "description": "Диагностика цепи ГРМ, чистка впускных клапанов и ревизия XWD.", "estimatedDealerWorkRub": 23500, "estimatedIndependentWorkRub": 11800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Диагностика цепи ГРМ и впускных клапанов", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter", "category": "Фильтры", "name": "Масляный фильтр ДВС 2.0T (SQRF4J20)", "oemNumber": "F4J16-1012030", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1200, "unit": "шт.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 7015", "tier": "premium", "approxPriceRub": 850 }, { "brand": "BIG Filter", "partNumber": "GB-1197", "tier": "optimal", "approxPriceRub": 480 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "151000148AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1600, "unit": "шт.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95119", "tier": "optimal", "approxPriceRub": 740 }, { "brand": "Nordfil", "partNumber": "AN1241", "tier": "budget", "approxPriceRub": 620 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "301001157AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1400, "unit": "шт.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF003CHR", "tier": "optimal", "approxPriceRub": 680 }, { "brand": "BIG Filter", "partNumber": "GB-9991C", "tier": "budget", "approxPriceRub": 490 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "204000720AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 7400, "unit": "компл.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 35000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4395", "tier": "optimal", "approxPriceRub": 3650 }, { "brand": "NIBK", "partNumber": "PN28019", "tier": "premium", "approxPriceRub": 5200 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "204000722AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 5400, "unit": "компл.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4396", "tier": "optimal", "approxPriceRub": 2850 }, { "brand": "Marshall", "partNumber": "M2623834", "tier": "budget", "approxPriceRub": 2050 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "F4J20-3707010", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 6200, "unit": "компл. 4 шт.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 30000, "analogs": [{ "brand": "NGK", "partNumber": "SILZKAR7E8S", "tier": "premium", "approxPriceRub": 4900 }, { "brand": "Torch", "partNumber": "LD7RTIP", "tier": "optimal", "approxPriceRub": 2450 }] },
+    { "id": "wipers", "category": "Щётки стеклоочистителя", "name": "Щётки передние (600 + 450 мм)", "oemNumber": "605000191AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 2550, "unit": "пара", "compatibleEngines": ["sqrf4j20"], "intervalKm": 15000, "analogs": [{ "brand": "Bosch Aerotwin", "partNumber": "A 863 S", "tier": "premium", "approxPriceRub": 2150 }, { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }] },
+    { "id": "battery-l3", "category": "Электрика и АКБ", "name": "Аккумулятор 12В EFB/AGM 70 А·ч (L3)", "oemNumber": "T15-3703070", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 19500, "unit": "шт.", "compatibleEngines": ["sqrf4j20"], "intervalKm": 60000, "analogs": [{ "brand": "Mutlu", "partNumber": "L3.70.066.A", "tier": "optimal", "approxPriceRub": 10800 }, { "brand": "Exide", "partNumber": "EK700", "tier": "premium", "approxPriceRub": 16800 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil", "system": "Двигатель", "name": "Моторное масло 2.0T (SQRF4J20)", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ACEA C5 / ILSAC GF-6A"], "volumeL": "4.7 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 5200, "recommendedBrands": ["ZIC Zero 20 0W-20", "LUKOIL Genesis Armortech JP 0W-20"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л + 1 л)", "sku": "162675", "approxPriceRub": 5550 }, { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }] },
+    { "id": "trans-oil", "system": "Коробка передач", "name": "Масло в 7DCT / Aisin 8АКПП", "viscosity": "DCTF / ATF WS", "specifications": ["7DCT: FFL-7 / 8AT: Aisin AW-1"], "volumeL": "4.0 л (частичная)", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 6800, "recommendedBrands": ["Ravenol DCT/DSG", "ZIC ATF Multi LF"], "recommendedProducts": [{ "brand": "Ravenol", "name": "DCT/DSG (4 л)", "sku": "1212106-004", "approxPriceRub": 6800 }] },
+    { "id": "awd-coupling", "system": "Полный привод", "name": "Масло в муфте BorgWarner XWD (6 пок.)", "viscosity": "ATF / Coupling Fluid", "specifications": ["TF-0870"], "volumeL": "0.7–0.8 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 2900, "recommendedBrands": ["Ravenol TF-0870"], "recommendedProducts": [{ "brand": "Ravenol", "name": "TF-0870 (1 л)", "sku": "1211127-001", "approxPriceRub": 2150 }] },
+    { "id": "gear-oil", "system": "Полный привод", "name": "Масло в угловой и задний редукторы", "viscosity": "75W-90", "specifications": ["API GL-5"], "volumeL": "0.6 л + 0.6 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 2400, "recommendedBrands": ["ZIC GFT 75W-90"], "recommendedProducts": [{ "brand": "ZIC", "name": "GFT 75W-90 (1 л)", "sku": "132629", "approxPriceRub": 1450 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Охлаждающая жидкость (антифриз)", "viscosity": "Готовый раствор -40 °C", "specifications": ["OAT / G12+"], "volumeL": "7.5 л", "intervalKm": 60000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 2500, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["sqrf4j20"], "approxPriceRub": 1150, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную накладку.",
+      "imageNote": "Основные цепи комфорта и розеток.",
+      "fuses": [
+        { "slot": "F04", "amperage": "10A", "type": "micro", "consumer": "Разъём диагностики OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "F08", "amperage": "15A", "type": "micro", "consumer": "Прикуриватель / розетка 12В", "symptom": "Нет питания 12В" },
+        { "slot": "F11", "amperage": "15A", "type": "micro", "consumer": "USB и беспроводная зарядка", "symptom": "Не заряжает телефон" },
+        { "slot": "F15", "amperage": "15A", "type": "micro", "consumer": "Центральный экран 15.6\" (ГУ)", "symptom": "Чёрный экран" },
+        { "slot": "F19", "amperage": "20A", "type": "micro", "consumer": "Обогрев и вентиляция сидений", "symptom": "Не греют сиденья" },
+        { "slot": "F22", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не брызгает омывайка" },
+        { "slot": "F26", "amperage": "20A", "type": "micro", "consumer": "Розетка 12В в багажнике", "symptom": "Нет питания сзади" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева под капотом рядом с АКБ",
+      "accessTip": "Снимите крышку, нажав на боковые защёлки.",
+      "imageNote": "Силовые цепи двигателя, XWD и ABS.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор радиатора", "symptom": "Перегрев ДВС" },
+        { "slot": "EF06", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Не запускается" },
+        { "slot": "EF10", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания 2.0T", "symptom": "Пропуски зажигания" },
+        { "slot": "EF14", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла", "symptom": "Не греет лобовое" },
+        { "slot": "EF19", "amperage": "20A", "type": "micro", "consumer": "Муфта полного привода XWD", "symptom": "Ошибка 4WD" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Реле стартера", "symptom": "Стартер молчит" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Пропуски зажигания в цилиндрах", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация, Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["АИ-95, замена свечей"] },
+    { "code": "P0171", "title": "Бедная смесь", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Рост расхода топлива"], "causes": ["Подсос воздуха"], "solutions": ["Проверка впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбо", "severity": "medium", "canDrive": true, "symptoms": ["Потеря тяги"], "causes": ["Патрубок интеркулера"], "solutions": ["Осмотр тракта наддува"] },
+    { "code": "P0700", "title": "Ошибка управления КПП (7DCT / 8AT)", "system": "КПП / АКПП", "severity": "high", "canDrive": false, "symptoms": ["Пинки, аварийный режим"], "causes": ["Перегрев или сбой TCU"], "solutions": ["Диагностика TCU"] },
+    { "code": "C0035", "title": "Датчик ABS переднего колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят ABS/ESP, отказ XWD"], "causes": ["Грязь или обрыв после грунта"], "solutions": ["Очистка/замена датчика"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Не запускается"], "causes": ["Слабая АКБ"], "solutions": ["Проверка АКБ и массы"] }
+  ],
+  "commonIssues": [
+    { "id": "tailgate-weight", "title": "Тяжёлая распашная дверь багажника с запаской", "mileageRange": "Постоянно", "frequency": "Частая", "system": "Кузов", "description": "На уклоне дверь требует усилия при открытии, а зимой важно беречь доводчик.", "fix": "Парковаться ровно и следить за смазкой петель.", "approxCostRub": "0–1 500 ₽" },
+    { "id": "aerodynamics-noise", "title": "Аэродинамические шумы на скорости 110+ км/ч", "mileageRange": "0 км", "frequency": "Частая", "system": "Кузов / комфорт", "description": "Квадратный кузов и большие зеркала создают слышимый шум ветра.", "fix": "Дополнительная шумоизоляция дверей и стоек.", "approxCostRub": "15 000–30 000 ₽" },
+    { "id": "tablet-climate", "title": "Управление климатом через центральный планшет", "mileageRange": "0–20 000 км", "frequency": "Средняя", "system": "Мультимедиа", "description": "При зависании экрана временно недоступна регулировка обдува.", "fix": "Обновление ПО у дилера.", "approxCostRub": "0–2 000 ₽" },
+    { "id": "underbody-shield", "title": "Пластиковый пыльник двигателя на бездорожье", "mileageRange": "До 10 000 км", "frequency": "Средняя", "system": "Защита", "description": "Штатная защита легко повреждается в колее и о камни.", "fix": "Установка металлической защиты картера и редуктора.", "approxCostRub": "8 000–15 000 ₽" }
+  ],
+  "faq": [
+    { "question": "Сколько масла и какой допуск нужен в Jetour T2?", "answer": "В 2.0T (SQRF4J20) заливается 4.7 л масла 0W-20 или 5W-30 API SP / ACEA C5." },
+    { "question": "Какой бензин лить в Джетур Т2?", "answer": "Рекомендуется АИ-95 (бак 70 л)." },
+    { "question": "Какая разболтовка дисков и шины на Jetour T2?", "answer": "5×108, ЦО 60.1 мм, вылет ET40, момент затяжки 120–130 Н·м. Заводские размеры: 255/60 R19 и 255/55 R20." },
+    { "question": "Как часто менять масло в муфте полного привода XWD?", "answer": "Рекомендуется каждые 40 000 км (после частого бездорожья — каждые 25 000–30 000 км)." },
+    { "question": "Какая коробка передач установлена на Jetour T2?", "answer": "На большинстве машин РФ — 7-ступенчатый мокрый робот 7DCT; также вышли версии с 8-ступенчатым автоматом Aisin." },
+    { "question": "Какой аккумулятор подходит для Jetour T2?", "answer": "Европейский корпус L3 (278×175×190 мм), обратная полярность, 70 А·ч EFB или AGM." },
+    { "question": "Сколько стоит ТО-1 на Jetour T2?", "answer": "В профильном сервисе с аналогами — около 10 500–14 000 ₽." }
+  ]
+}

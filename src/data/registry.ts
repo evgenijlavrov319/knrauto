@@ -23,6 +23,11 @@ import tank500Raw from './models/tank-500.json';
 import exeedVxRaw from './models/exeed-vx.json';
 import geelyTugellaRaw from './models/geely-tugella.json';
 import changanUniTRaw from './models/changan-uni-t.json';
+import exeedRxRaw from './models/exeed-rx.json';
+import jetourT2Raw from './models/jetour-t2.json';
+import geelyPrefaceRaw from './models/geely-preface.json';
+import jaecooJ7Raw from './models/jaecoo-j7.json';
+import gacGs8Raw from './models/gac-gs8.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
 export const ALL_MODELS: CarModelData[] = [
@@ -51,6 +56,11 @@ export const ALL_MODELS: CarModelData[] = [
   exeedVxRaw as CarModelData,
   geelyTugellaRaw as CarModelData,
   changanUniTRaw as CarModelData,
+  exeedRxRaw as CarModelData,
+  jetourT2Raw as CarModelData,
+  geelyPrefaceRaw as CarModelData,
+  jaecooJ7Raw as CarModelData,
+  gacGs8Raw as CarModelData,
 ];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
@@ -79,6 +89,11 @@ export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'vx', modelName: 'VX', years: '2021–2026', rank: 23, ready: true },
   { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'tugella', modelName: 'Tugella', years: '2020–2026', rank: 24, ready: true },
   { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'uni-t', modelName: 'Uni-T', years: '2022–2026', rank: 25, ready: true },
+  { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'rx', modelName: 'RX', years: '2023–2026', rank: 26, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 't2', modelName: 'T2', years: '2024–2026', rank: 27, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'preface', modelName: 'Preface', years: '2024–2026', rank: 28, ready: true },
+  { brandSlug: 'jaecoo', brandName: 'Jaecoo', modelSlug: 'j7', modelName: 'J7', years: '2023–2026', rank: 29, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'gs8', modelName: 'GS8', years: '2023–2026', rank: 30, ready: true },
 ];
 
 export function getModelBySlugs(brandSlug: string, modelSlug: string): CarModelData | undefined {

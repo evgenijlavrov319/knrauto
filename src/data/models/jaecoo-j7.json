@@ -1,0 +1,172 @@
+{
+  "id": "jaecoo-j7",
+  "brand": { "slug": "jaecoo", "name": "Jaecoo", "nameRu": "Джейку", "country": "Китай" },
+  "slug": "j7",
+  "name": "J7",
+  "nameRu": "Джей7",
+  "generation": "I поколение",
+  "years": "2023–2026",
+  "bodyType": "Компактный кроссовер",
+  "popularityRank": 29,
+  "updatedAt": "2026-12-31",
+  "summary": "Стильный кроссовер суббренда Omoda/Chery (Jaecoo). Оснащается популярным 1.6T TGDI (SQRF4J16, 150 или 186 л.с.) и 7-ступенчатым мокрым роботом Getrag 7DCT. В РФ доступен с передним и полным приводом (ARDIS).",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 186,
+  "tankVolumeL": 51,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "SQRF4J16 1.6T (150 / 186 л.с.)" },
+    { "label": "Коробка передач", "value": "7DCT (мокрый робот Getrag)" },
+    { "label": "Привод", "value": "2WD / 4WD (ARDIS)" },
+    { "label": "Масло ДВС", "value": "0W-20 / 5W-30 API SP, C5 (4.3 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "110–120 Н·м" },
+    { "label": "Разболтовка", "value": "5×108, ЦО 60.1 мм" },
+    { "label": "Шины (штатные)", "value": "235/55 R18 · 235/50 R19" },
+    { "label": "Давление в шинах", "value": "2.3 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "EFB 60–65 А·ч L2 (обр. пол.)" },
+    { "label": "Клиренс", "value": "186 мм" },
+    { "label": "Топливный бак", "value": "51 л (57 л AWD, АИ-95)" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Болт M12×1.5 (ключ 17/19)",
+    "wheelTorqueNm": "110–120 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Докатка T125/80 R17",
+    "sizes": [
+      { "rim": "7.0J × R18", "tire": "235/55 R18", "width": "7.0J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.5J × R19", "tire": "235/50 R19", "width": "7.5J", "offsetEt": "ET45", "type": "Штатный" }
+    ],
+    "battery": {
+      "dimensionsMm": "242 × 175 × 190 мм (L2)",
+      "capacityAh": "60–65 А·ч (EFB)",
+      "ccaA": "540–650 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L2",
+      "notes": "На версиях с автозапуском и зимним пакетом лучше ставить EFB 63–65 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 63 А·ч 600A (L2)", "sku": "L2.63.060.A", "approxPriceRub": 9200 },
+        { "brand": "Topla", "model": "EFB Stop&Go 65 А·ч 650A", "sku": "118066", "approxPriceRub": 10500 },
+        { "brand": "Tyumen Battery", "model": "Premium 64 А·ч 620A", "sku": "6CT-64L", "approxPriceRub": 6800 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Двухъярусная неразборная оптика" },
+      { "position": "ДХО", "type": "LED", "note": "Верхний ярус (шахматный)" },
+      { "position": "Задний ход", "type": "LED", "note": "Встроенный модуль" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Jaecoo J7 (2023–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Полный справочник владельца Jaecoo J7 (1.6T SQRF4J16, 7DCT, 2WD/4WD): регламент ТО, OEM-артикулы Chery/Jaecoo с аналогами, масло 0W-20/5W-30, шины 5×108, предохранители и OBD-II." },
+    "to": { "title": "Регламент ТО Jaecoo J7 (ТО-0 — ТО-10, 2WD и 4WD) + калькулятор", "description": "График обслуживания Джейку Джей7 до 100 000 км: замена масла 1.6T, обслуживание 7DCT и муфты 4WD, свечи, антифриз." },
+    "rashodniki": { "title": "Расходники и аналоги Jaecoo J7: фильтры, колодки, свечи, щётки, АКБ", "description": "OEM-артикулы и проверенные аналоги на Jaecoo J7 с расчётом экономии % и поиском на Ozon, Яндекс Маркете и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Jaecoo J7: 1.6T (4.3 л), 7DCT, муфта 4WD ARDIS", "description": "Допуски и объёмы жидкостей Джейку Джей7: моторное 0W-20/5W-30 API SP, масло в робот Getrag 7DCT, муфту 4WD и редукторы." },
+    "predohraniteli": { "title": "Предохранители Jaecoo J7: интерактивная SVG-схема блоков", "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков Jaecoo J7 с живым поиском по потребителю." },
+    "oshibki": { "title": "Ошибки OBD-II и детские болячки Jaecoo J7 (1.6T / 7DCT)", "description": "Частые коды ошибок и особенности эксплуатации Jaecoo J7 в РФ: выдвижные ручки, вертикальный экран, небольшой бак 2WD." },
+    "shiny": { "title": "Шины, диски (5×108, ЦО 60.1, ET45), давление и АКБ Jaecoo J7", "description": "Заводские размеры 235/55 R18 и 235/50 R19, момент затяжки 110–120 Н·м и шинный калькулятор." }
+  },
+  "engines": [
+    {
+      "id": "sqrf4j16",
+      "code": "SQRF4J16",
+      "name": "1.6T TGDI (150 / 186 л.с., прямой впрыск)",
+      "displacement": "1.6 л (1598 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 186,
+      "torqueNm": 275,
+      "drive": "2WD / 4WD",
+      "transmission": "7DCT (мокрый робот Getrag 730DHA)",
+      "oilVolumeL": 4.3,
+      "notes": "Налоговыгодная прошивка 150 л.с. (и стандартная 186 л.с.) на одном и том же железе Chery Acteco. Строго АИ-95."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла после обкатки и проверка подвески.", "estimatedDealerWorkRub": 4000, "estimatedIndependentWorkRub": 2200, "tasks": [{ "name": "Моторное масло 0W-20 / 5W-30 (4.3 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Осмотр ходовой", "action": "check" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ТО-10", "description": "Замена масла и фильтров по регламенту.", "estimatedDealerWorkRub": 8200, "estimatedIndependentWorkRub": 4000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "ТО-20 (воздушный фильтр + суппорты)", "description": "Замена воздушного фильтра и чистка направляющих суппортов.", "estimatedDealerWorkRub": 9800, "estimatedIndependentWorkRub": 4800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр ДВС", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Чистка и смазка суппортов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "ТО-30 (свечи и тормозная жидкость)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 13800, "estimatedIndependentWorkRub": 6800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания иридиевые (4 шт.)", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (7DCT + муфта 4WD)", "description": "Замена масла в роботе 7DCT и обслуживание муфты ARDIS (на версиях 4WD).", "estimatedDealerWorkRub": 18200, "estimatedIndependentWorkRub": 9000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в роботе 7DCT", "action": "replace", "fluidId": "dct-oil" }, { "name": "Масло в муфте и редукторах (AWD)", "action": "replace", "fluidId": "awd-coupling" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "ТО-50 (плановое + осмотр ходовой)", "description": "Плановое ТО и проверка тормозных дисков.", "estimatedDealerWorkRub": 10600, "estimatedIndependentWorkRub": 5200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (свечи, антифриз, тормозная)", "description": "Комплексная замена свечей, антифриза и тормозной жидкости.", "estimatedDealerWorkRub": 25500, "estimatedIndependentWorkRub": 12600, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "ТО-70 (плановое + ремень навесного)", "description": "Осмотр приводного ремня и подвески.", "estimatedDealerWorkRub": 10800, "estimatedIndependentWorkRub": 5300, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (7DCT + 4WD)", "description": "Повторная замена масла в 7DCT и муфте 4WD.", "estimatedDealerWorkRub": 19000, "estimatedIndependentWorkRub": 9400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в роботе 7DCT", "action": "replace", "fluidId": "dct-oil" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 14200, "estimatedIndependentWorkRub": 7000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (впуск и цепь ГРМ)", "description": "Чистка впускных клапанов (прямой впрыск) и диагностика цепи ГРМ.", "estimatedDealerWorkRub": 21500, "estimatedIndependentWorkRub": 10600, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Диагностика цепи ГРМ и впуска", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter", "category": "Фильтры", "name": "Масляный фильтр ДВС 1.6T (SQRF4J16)", "oemNumber": "F4J16-1012030", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 1150, "unit": "шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 7015", "tier": "premium", "approxPriceRub": 850 }, { "brand": "BIG Filter", "partNumber": "GB-1197", "tier": "optimal", "approxPriceRub": 480 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "151000149AA", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 1350, "unit": "шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95107", "tier": "optimal", "approxPriceRub": 590 }, { "brand": "Nordfil", "partNumber": "AN1206", "tier": "optimal", "approxPriceRub": 540 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "301001157AA", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 1250, "unit": "шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF003CHR", "tier": "optimal", "approxPriceRub": 680 }, { "brand": "BIG Filter", "partNumber": "GB-9991C", "tier": "budget", "approxPriceRub": 490 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "204000516AA", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 5800, "unit": "компл.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 35000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4258", "tier": "optimal", "approxPriceRub": 2850 }, { "brand": "NIBK", "partNumber": "PN28014", "tier": "premium", "approxPriceRub": 4200 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "204000518AA", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 4500, "unit": "компл.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4259", "tier": "optimal", "approxPriceRub": 2350 }, { "brand": "Marshall", "partNumber": "M2623820", "tier": "budget", "approxPriceRub": 1750 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "F4J16-3707010", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 5400, "unit": "компл. 4 шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 30000, "analogs": [{ "brand": "NGK", "partNumber": "SILZKAR7E8S", "tier": "premium", "approxPriceRub": 4400 }, { "brand": "Torch", "partNumber": "LD7RTIP", "tier": "optimal", "approxPriceRub": 2150 }] },
+    { "id": "wipers", "category": "Щётки стеклоочистителя", "name": "Щётки передние (600 + 450 мм)", "oemNumber": "605000017AA", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 2450, "unit": "пара", "compatibleEngines": ["sqrf4j16"], "intervalKm": 15000, "analogs": [{ "brand": "Bosch Aerotwin", "partNumber": "A 863 S", "tier": "premium", "approxPriceRub": 2150 }, { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }] },
+    { "id": "battery-l2", "category": "Электрика и АКБ", "name": "Аккумулятор 12В EFB 60–65 А·ч (L2)", "oemNumber": "T15-3703010", "oemBrand": "Chery / Jaecoo", "approxOemPriceRub": 13900, "unit": "шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 60000, "analogs": [{ "brand": "Mutlu", "partNumber": "L2.63.060.A", "tier": "optimal", "approxPriceRub": 9200 }, { "brand": "Topla", "partNumber": "118066", "tier": "premium", "approxPriceRub": 10500 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil", "system": "Двигатель", "name": "Моторное масло 1.6T (SQRF4J16)", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ACEA C5 / ILSAC GF-6A"], "volumeL": "4.3 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 4600, "recommendedBrands": ["ZIC Zero 20 0W-20", "LUKOIL Genesis Armortech JP 0W-20"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }, { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }] },
+    { "id": "dct-oil", "system": "Коробка передач", "name": "Масло в робот 7DCT (Getrag 730DHA)", "viscosity": "DCTF", "specifications": ["Getrag 7DCT300 / 730DHA"], "volumeL": "4.0 л (частичная)", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 6400, "recommendedBrands": ["Ravenol DCT/DSG", "Fuchs Titan FFL-7"], "recommendedProducts": [{ "brand": "Ravenol", "name": "DCT/DSG (4 л)", "sku": "1212106-004", "approxPriceRub": 6800 }] },
+    { "id": "awd-coupling", "system": "Полный привод", "name": "Масло в муфте ARDIS и редукторах (AWD)", "viscosity": "ATF / 75W-90 GL-5", "specifications": ["ZF/BorgWarner Coupling + API GL-5"], "volumeL": "0.6–0.8 л (муфта) + редукторы", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 3800, "recommendedBrands": ["Ravenol TF-0870", "ZIC GFT 75W-90"], "recommendedProducts": [{ "brand": "Ravenol", "name": "TF-0870 (1 л)", "sku": "1211127-001", "approxPriceRub": 2150 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Охлаждающая жидкость (антифриз)", "viscosity": "Готовый раствор -40 °C", "specifications": ["OAT / G12+"], "volumeL": "6.5–7.0 л", "intervalKm": 60000, "intervalMonths": 48, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 2300, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 1100, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте дверь водителя и аккуратно снимите нижнюю панель.",
+      "imageNote": "Основные цепи комфорта и мультимедиа.",
+      "fuses": [
+        { "slot": "F04", "amperage": "10A", "type": "micro", "consumer": "Разъём диагностики OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "F08", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В (консоль)", "symptom": "Нет питания 12В" },
+        { "slot": "F11", "amperage": "15A", "type": "micro", "consumer": "USB и беспроводная зарядка", "symptom": "Не заряжает телефон" },
+        { "slot": "F15", "amperage": "15A", "type": "micro", "consumer": "Вертикальный экран ГУ (13.2\" / 14.8\")", "symptom": "Чёрный экран" },
+        { "slot": "F19", "amperage": "20A", "type": "micro", "consumer": "Обогрев и вентиляция сидений", "symptom": "Не греют сиденья" },
+        { "slot": "F22", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не брызгает омывайка" },
+        { "slot": "F26", "amperage": "20A", "type": "micro", "consumer": "Выдвижные дверные ручки", "symptom": "Ручки не выезжают" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке рядом с АКБ",
+      "accessTip": "Снимите крышку, нажав на защёлки.",
+      "imageNote": "Силовые цепи двигателя, AWD и ABS.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор радиатора", "symptom": "Перегрев ДВС" },
+        { "slot": "EF06", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Не запускается" },
+        { "slot": "EF10", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания 1.6T", "symptom": "Пропуски зажигания" },
+        { "slot": "EF14", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла", "symptom": "Не греет лобовое" },
+        { "slot": "EF19", "amperage": "30A", "type": "maxi", "consumer": "Обогрев заднего стекла и зеркал", "symptom": "Не греет заднее стекло" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Реле стартера", "symptom": "Стартер молчит" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация, Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["АИ-95, замена свечей"] },
+    { "code": "P0171", "title": "Бедная смесь", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Повышенный расход"], "causes": ["Подсос воздуха"], "solutions": ["Проверка впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбо", "severity": "medium", "canDrive": true, "symptoms": ["Вялый разгон"], "causes": ["Патрубок интеркулера"], "solutions": ["Осмотр впуска"] },
+    { "code": "P0700", "title": "Ошибка управления 7DCT", "system": "КПП / 7DCT", "severity": "high", "canDrive": false, "symptoms": ["Рывки, аварийный режим"], "causes": ["Перегрев или сбой TCU"], "solutions": ["Диагностика TCU"] },
+    { "code": "C0035", "title": "Датчик ABS переднего колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят ABS/ESP"], "causes": ["Грязь или обрыв"], "solutions": ["Очистка/замена датчика"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Не запускается"], "causes": ["Разряд АКБ"], "solutions": ["Проверка АКБ и массы"] }
+  ],
+  "commonIssues": [
+    { "id": "door-handles", "title": "Примерзание выдвижных ручек зимой", "mileageRange": "Зимой", "frequency": "Частая", "system": "Кузов", "description": "Механизм заклинивает после мойки и заморозков.", "fix": "Продувка и силикон после мойки.", "approxCostRub": "0–500 ₽" },
+    { "id": "small-tank", "title": "Небольшой топливный бак (51 л у 2WD)", "mileageRange": "Постоянно", "frequency": "Частая", "system": "Топливная", "description": "Частые заправки на трассе (у 4WD бак больше — 57 л).", "fix": "Конструктивная особенность модели.", "approxCostRub": "0 ₽" },
+    { "id": "tablet-glitches", "title": "Подвисания вертикального экрана (климат внутри)", "mileageRange": "0–25 000 км", "frequency": "Средняя", "system": "Мультимедиа", "description": "Перезагрузки ГУ или медленный отклик в мороз.", "fix": "Обновление прошивки у дилера.", "approxCostRub": "0–2 000 ₽" },
+    { "id": "thin-paint", "title": "Чувствительное ЛКП к сколам", "mileageRange": "0–30 000 км", "frequency": "Средняя", "system": "Кузов", "description": "Сколы на кромке капота и стойках.", "fix": "Оклейка зон риска полиуретаном.", "approxCostRub": "18 000–35 000 ₽" }
+  ],
+  "faq": [
+    { "question": "Сколько масла нужно в двигатель Jaecoo J7?", "answer": "В 1.6T (SQRF4J16) заливается 4.3 л масла 0W-20 или 5W-30 API SP / ACEA C5." },
+    { "question": "Какой бензин лить в Джейку Джей7?", "answer": "Строго АИ-95 (бак 51 л на 2WD и 57 л на 4WD)." },
+    { "question": "Какая разболтовка дисков и шины на Jaecoo J7?", "answer": "5×108, ЦО 60.1 мм, вылет ET45, момент затяжки 110–120 Н·м. Заводские размеры: 235/55 R18 и 235/50 R19." },
+    { "question": "Когда менять масло в роботе 7DCT?", "answer": "Рекомендуется каждые 40 000 км (частичная замена ~4 л)." },
+    { "question": "От каких моделей подходят расходники на Jaecoo J7?", "answer": "Многие фильтры, свечи и колодки унифицированы с Chery Tiggo 7 Pro Max и Omoda C5 — сверяйте артикулы по VIN." },
+    { "question": "Какой аккумулятор подходит для Jaecoo J7?", "answer": "Европейский корпус L2 (242×175×190 мм), обратная полярность, 60–65 А·ч EFB." },
+    { "question": "Сколько стоит ТО-1 на Jaecoo J7?", "answer": "В профильном сервисе с аналогами — около 9 000–12 500 ₽." }
+  ]
+}

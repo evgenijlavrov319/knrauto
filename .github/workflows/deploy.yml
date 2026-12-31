@@ -1,0 +1,43 @@
+name: Deploy knrauto.ru
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-knrauto
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static site
+        run: npm run build
+
+      - name: Install sshpass
+        run: sudo apt-get update && sudo apt-get install -y sshpass
+
+      - name: Deploy dist/ to Reg.ru via rsync
+        env:
+          SSHPASS: ${{ secrets.KNRAUTO_SSH_PASSWORD }}
+        run: |
+          if [ -z "$SSHPASS" ]; then
+            echo "::error::Secret KNRAUTO_SSH_PASSWORD is not configured in repository settings."
+            exit 1
+          fi
+          sshpass -e rsync -az --delete -e "ssh -o StrictHostKeyChecking=no" dist/ u3788025@knrauto.ru:~/www/knrauto.ru/
