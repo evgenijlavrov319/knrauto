@@ -1,0 +1,192 @@
+{
+  "id": "tank-500",
+  "brand": { "slug": "tank", "name": "Tank", "nameRu": "Тэнк", "country": "Китай" },
+  "slug": "500",
+  "name": "500",
+  "nameRu": "500",
+  "generation": "I поколение (Adventure / Premium / Urban)",
+  "years": "2023–2026",
+  "bodyType": "Полноразмерный рамный внедорожник",
+  "popularityRank": 22,
+  "updatedAt": "2026-12-31",
+  "summary": "Флагманский рамный внедорожник GWM в РФ. Предлагается с двумя силовыми установками: классическим бензиновым 3.0 V6 Biturbo (E30Z, 299 л.с., 9АКПП) и гибридной версией Urban / Hi4-T (2.0T E20NA + электромотор, 299 л.с., 9HAT). Обе версии имеют полный привод с понижающей передачей и блокировками.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 224,
+  "tankVolumeL": 80,
+  "techSpecs": [
+    { "label": "Двигатели", "value": "3.0 V6 (E30Z) / 2.0T Hybrid (Urban)" },
+    { "label": "Коробка передач", "value": "9АКПП (9AT / 9HAT)" },
+    { "label": "Масло ДВС", "value": "0W-20 / 5W-30 API SP (6.2 / 4.5 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "130–140 Н·м" },
+    { "label": "Разболтовка", "value": "6×139.7, ЦО 100.1 мм" },
+    { "label": "Шины (штатные)", "value": "265/55 R19 · 265/50 R20" },
+    { "label": "Давление в шинах", "value": "2.3–2.5 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "AGM 80–90 А·ч L4/L5 (обр. пол.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (10–12 л)" },
+    { "label": "Клиренс", "value": "224 мм" },
+    { "label": "Топливный бак", "value": "80 л (70 л Urban)" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "6×139.7",
+    "centerBoreMm": "100.1 мм",
+    "fasteners": "Гайка M14×1.5 (ключ 21)",
+    "wheelTorqueNm": "130–140 Н·м",
+    "tirePressureBar": "2.3 бар (2.5 бар с нагрузкой)",
+    "spareWheel": "Полноразмерное (на двери багажника / под днищем)",
+    "sizes": [
+      { "rim": "8.0J × R19", "tire": "265/55 R19", "width": "8.0J", "offsetEt": "ET30", "type": "Штатный" },
+      { "rim": "8.5J × R20", "tire": "265/50 R20", "width": "8.5J", "offsetEt": "ET30", "type": "Штатный" },
+      { "rim": "8.0J × R18", "tire": "265/60 R18", "width": "8.0J", "offsetEt": "ET30", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "315 × 175 × 190 мм (L4 AGM)",
+      "capacityAh": "80–85 А·ч (AGM)",
+      "ccaA": "800–850 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L4 AGM",
+      "notes": "Из-за большого V6 и зимнего пакета ставьте исключительно AGM 80–85 А·ч (подходит также с проверкой площадки L5).",
+      "analogs": [
+        { "brand": "Varta", "model": "Silver Dynamic AGM 80 А·ч 800A (L4)", "sku": "580901080", "approxPriceRub": 23500 },
+        { "brand": "Exide", "model": "AGM 80 А·ч 800A (L4)", "sku": "EK800", "approxPriceRub": 19800 },
+        { "brand": "Mutlu", "model": "AGM 80 А·ч 800A (L4)", "sku": "AGM.L4.80.080.A", "approxPriceRub": 17500 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Неразборная блок-фара" },
+      { "position": "Противотуманные фары", "type": "LED", "note": "Встроены в бампер" },
+      { "position": "Задний ход", "type": "LED", "note": "Встроенный модуль" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Tank 500 (2023–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Справочник владельца Tank 500 (3.0 V6 E30Z и гибрид Urban / Hi4-T): регламент ТО, масла в ДВС, 9АКПП, раздатку и мосты, шины 6×139.7 R19/R20, налог и ошибки." },
+    "to": { "title": "Регламент ТО Tank 500 (ТО-0 — ТО-10, V6 и Urban) + калькулятор", "description": "График обслуживания Тэнк 500 до 100 000 км: замена масла в E30Z / E20NA, 9АКПП, мосты и раздатка, свечи, антифриз. Калькулятор и CSV." },
+    "rashodniki": { "title": "Расходники и аналоги Tank 500: фильтры, колодки, диски, свечи, АКБ", "description": "OEM-артикулы и проверенные аналоги на Tank 500 с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Tank 500: 3.0 V6 (6.2 л), 2.0T Hybrid (4.5 л), мосты и 9АКПП", "description": "Допуски и объёмы жидкостей Тэнк 500: моторное 0W-20/5W-30, масло в 9АКПП, раздаточную коробку и передний/задний мосты 75W-90." },
+    "predohraniteli": { "title": "Предохранители Tank 500: интерактивная SVG-схема блоков", "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков Тэнк 500 с поиском по потребителю." },
+    "oshibki": { "title": "Ошибки OBD-II и детские болячки Tank 500 (V6 / Urban / 9AT)", "description": "Частые коды ошибок и особенности эксплуатации Tank 500 в РФ: тормоза, выдвижные пороги, хром, пневма/подвеска." },
+    "shiny": { "title": "Шины, диски (6×139.7, ЦО 100.1, ET30), давление и АКБ Tank 500", "description": "Заводские размеры 265/55 R19 и 265/50 R20, разболтовка 6×139.7, момент затяжки 130–140 Н·м и шинный калькулятор." }
+  },
+  "engines": [
+    {
+      "id": "e30z",
+      "code": "E30Z",
+      "name": "3.0 V6 Biturbo (299 л.с., MHEV 48V)",
+      "displacement": "3.0 л (2993 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 299,
+      "torqueNm": 500,
+      "drive": "4WD",
+      "transmission": "9АКПП (собственная GWM 9AT)",
+      "oilVolumeL": 6.2,
+      "notes": "Налоговыгодная мощность 299 л.с. (в Китае 354 л.с.) и мягкий гибрид 48V. Строго АИ-95 и замена масла каждые 7.5–10 тыс. км."
+    },
+    {
+      "id": "e20na-hybrid",
+      "code": "E20NA + EV",
+      "name": "2.0T Hybrid Urban / Hi4-T (299 л.с.)",
+      "displacement": "2.0 л (1998 см³)",
+      "fuel": "Гибрид",
+      "powerHp": 299,
+      "torqueNm": 616,
+      "drive": "4WD",
+      "transmission": "9HAT (гибридная 9АКПП)",
+      "oilVolumeL": 4.5,
+      "powertrainType": "hybrid",
+      "taxPowerHp": 245,
+      "taxNotes": "Параллельный гибрид (Urban HEV / Hi4-T PHEV): в ЭПТС обычно указана мощность ДВС 245 л.с. или суммарная 299 л.с. (сверяйте графу «Мощность» в вашем ЭПТС перед расчётом налога!).",
+      "notes": "Классический параллельный гибрид с механическим полным приводом и блокировками."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла и фильтра, протяжка карданов и осмотр порогов.", "estimatedDealerWorkRub": 5200, "estimatedIndependentWorkRub": 2800, "tasks": [{ "name": "Моторное масло (6.2 л V6 / 4.5 л 2.0T)", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Проверка уровней в мостах и раздатке", "action": "check", "fluidId": "axle-oil" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ТО-10", "description": "Масло, фильтры, осмотр подвески и смазка петель/порогов.", "estimatedDealerWorkRub": 10500, "estimatedIndependentWorkRub": 5200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Воздушный фильтр ДВС", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "ТО-20 (воздушный фильтр + тормоза)", "description": "Замена воздушного фильтра, обслуживание суппортов и очистка выдвижных порогов.", "estimatedDealerWorkRub": 12800, "estimatedIndependentWorkRub": 6400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр ДВС", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Смазка направляющих суппортов и порогов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "ТО-30 (тормозная и мосты)", "description": "Замена тормозной жидкости DOT-4 и проверка/замена масла в мостах после тяжёлых условий.", "estimatedDealerWorkRub": 18500, "estimatedIndependentWorkRub": 9200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }, { "name": "Проверка масла в мостах и раздатке", "action": "check", "fluidId": "axle-oil" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (мосты, раздатка, свечи 2.0T)", "description": "Обязательная замена масла в переднем/заднем мостах и раздаточной коробке.", "estimatedDealerWorkRub": 24500, "estimatedIndependentWorkRub": 12200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в переднем и заднем мостах (75W-90)", "action": "replace", "fluidId": "axle-oil" }, { "name": "Масло в раздаточной коробке", "action": "replace", "fluidId": "transfer-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "ТО-50 (плановое + шприцевание/осмотр рамы)", "description": "Проверка карданных валов, антикора рамы и состояния тормозных дисков.", "estimatedDealerWorkRub": 14000, "estimatedIndependentWorkRub": 7000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (9АКПП, свечи V6, антифриз)", "description": "Полное обновление масла 9АКПП, свечей (6 шт. V6 / 4 шт. 2.0T) и антифриза.", "estimatedDealerWorkRub": 38500, "estimatedIndependentWorkRub": 19500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания иридиевые", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Масло в 9АКПП (9AT / 9HAT)", "action": "replace", "fluidId": "atf-9at" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "ТО-70 (плановое + ходовая)", "description": "Диагностика сайлентблоков рамы, рычагов и рулевой рейки.", "estimatedDealerWorkRub": 14000, "estimatedIndependentWorkRub": 7000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (мосты, раздатка, ремень)", "description": "Повторная замена масел в мостах и раздатке, ревизия приводного ремня.", "estimatedDealerWorkRub": 25500, "estimatedIndependentWorkRub": 12800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в мостах и раздатке", "action": "replace", "fluidId": "axle-oil" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (тормозная и охлаждение)", "description": "Замена тормозной жидкости, чистка радиаторов со снятием бампера.", "estimatedDealerWorkRub": 21500, "estimatedIndependentWorkRub": 10800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (комплексная ревизия)", "description": "Полная диагностика трансмиссии 4WD, турбин, цепей ГРМ и подвески.", "estimatedDealerWorkRub": 28000, "estimatedIndependentWorkRub": 14000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-v6" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-v6" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Диагностика турбин, 9АКПП и цепей ГРМ", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter-v6", "category": "Фильтры", "name": "Масляный фильтр ДВС 3.0 V6 (картридж E30Z)", "oemNumber": "1012100XEC01", "oemBrand": "GWM / Tank", "approxOemPriceRub": 1650, "unit": "шт.", "compatibleEngines": ["e30z"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "HU 7045 z", "tier": "premium", "approxPriceRub": 1150, "notes": "Сверяйте резиновые кольца по VIN" }, { "brand": "BIG Filter", "partNumber": "GB-1215", "tier": "optimal", "approxPriceRub": 740 }] },
+    { "id": "oil-filter-20", "category": "Фильтры", "name": "Масляный фильтр ДВС 2.0T Hybrid (E20NA)", "oemNumber": "1017100XEC01", "oemBrand": "GWM / Tank", "approxOemPriceRub": 1150, "unit": "шт.", "compatibleEngines": ["e20na-hybrid"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 712/94", "tier": "premium", "approxPriceRub": 820 }, { "brand": "BIG Filter", "partNumber": "GB-1197", "tier": "optimal", "approxPriceRub": 490 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "1109110XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 2100, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95140", "tier": "optimal", "approxPriceRub": 980 }, { "brand": "SAT", "partNumber": "ST-1109110XKN01A", "tier": "budget", "approxPriceRub": 760 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "8104300XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 1950, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF002TNK", "tier": "optimal", "approxPriceRub": 990 }, { "brand": "BIG Filter", "partNumber": "GB-9999C", "tier": "budget", "approxPriceRub": 680 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "3501110XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 9800, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 35000, "notes": "На тяжёлом рамнике (~2.5 т) передние колодки и диски работают с повышенной нагрузкой.", "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4531", "tier": "optimal", "approxPriceRub": 4850 }, { "brand": "NIBK", "partNumber": "PN0831", "tier": "premium", "approxPriceRub": 6900 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "3502110XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 7200, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4532", "tier": "optimal", "approxPriceRub": 3850 }, { "brand": "Marshall", "partNumber": "M2623845", "tier": "budget", "approxPriceRub": 2750 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (компл. 6 шт. V6 / 4 шт. 2.0T)", "oemNumber": "3707100XEC01", "oemBrand": "GWM / Tank", "approxOemPriceRub": 9600, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 60000, "analogs": [{ "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 8100, "notes": "Цена указана за комплект 6 шт. для V6" }, { "brand": "Denso", "partNumber": "IXEH22TT", "tier": "premium", "approxPriceRub": 7800 }] },
+    { "id": "wipers", "category": "Щётки стеклоочистителя", "name": "Щётки передние (600 + 450 мм)", "oemNumber": "5205110XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 2800, "unit": "пара", "compatibleEngines": ["all"], "intervalKm": 15000, "analogs": [{ "brand": "Bosch Aerotwin", "partNumber": "A 863 S", "tier": "premium", "approxPriceRub": 2150 }, { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }] },
+    { "id": "battery-l4-agm", "category": "Электрика и АКБ", "name": "Аккумулятор 12В AGM 80 А·ч (L4, обр. пол.)", "oemNumber": "3703100XKN01A", "oemBrand": "GWM / Tank", "approxOemPriceRub": 25500, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 60000, "analogs": [{ "brand": "Exide", "partNumber": "EK800", "tier": "optimal", "approxPriceRub": 19800 }, { "brand": "Varta", "partNumber": "580901080", "tier": "premium", "approxPriceRub": 23500 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil-v6", "system": "Двигатель", "name": "Моторное масло 3.0 V6 (E30Z)", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ACEA C5 / C3"], "volumeL": "6.2 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["e30z"], "approxPriceRub": 6900, "recommendedBrands": ["ZIC Zero 20 0W-20", "LUKOIL Genesis Armortech JP 0W-20"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л + 2×1 л)", "sku": "162675", "approxPriceRub": 6850 }, { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }] },
+    { "id": "engine-oil-20", "system": "Двигатель", "name": "Моторное масло 2.0T Hybrid (E20NA)", "viscosity": "0W-20", "specifications": ["API SP", "ACEA C5"], "volumeL": "4.5 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["e20na-hybrid"], "approxPriceRub": 5200, "recommendedBrands": ["ZIC Zero 20 0W-20", "Rolf Ultra 0W-20 C5"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }] },
+    { "id": "atf-9at", "system": "Коробка передач", "name": "Масло в 9АКПП (GWM 9AT / 9HAT)", "viscosity": "ATF LV", "specifications": ["GWM 9AT / Shell ATF L12108 аналоги"], "volumeL": "6–9 л (частичная/полная)", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["all"], "approxPriceRub": 12500, "recommendedBrands": ["Ravenol ATF 9HP / LV", "Оригинал GWM 9AT"], "recommendedProducts": [{ "brand": "Ravenol", "name": "ATF (4 л)", "sku": "1211138-004", "approxPriceRub": 8200 }], "notes": "В гибридной 9HAT объём и состав уточняйте строго по VIN." },
+    { "id": "transfer-oil", "system": "Полный привод", "name": "Масло в раздаточной коробке (TOD / BorgWarner)", "viscosity": "ATF / TOD Fluid", "specifications": ["Shell TF 0870 / Ravenol TF-0870"], "volumeL": "1.2–1.5 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 3800, "recommendedBrands": ["Ravenol TF-0870"], "recommendedProducts": [{ "brand": "Ravenol", "name": "TF-0870 (1 л)", "sku": "1211127-001", "approxPriceRub": 2150 }] },
+    { "id": "axle-oil", "system": "Полный привод", "name": "Масло в передний и задний мосты", "viscosity": "75W-90", "specifications": ["API GL-5"], "volumeL": "1.1 л (перед.) + 1.8 л (зад.)", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 4600, "recommendedBrands": ["ZIC GFT 75W-90", "Ravenol VSG 75W-90"], "recommendedProducts": [{ "brand": "ZIC", "name": "GFT 75W-90 (1 л × 3)", "sku": "132629", "approxPriceRub": 1450 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Охлаждающая жидкость (антифриз)", "viscosity": "Готовый раствор -40 °C", "specifications": ["OAT / G12+"], "volumeL": "10–12 л", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["all"], "approxPriceRub": 3600, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.2 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["all"], "approxPriceRub": 1350, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за лючком)",
+      "accessTip": "Откройте водительскую дверь и аккуратно снимите нижнюю сервисную панель.",
+      "imageNote": "Цепи комфорта, розеток и мультимедиа.",
+      "fuses": [
+        { "slot": "F04", "amperage": "10A", "type": "micro", "consumer": "Диагностический разъём OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "F09", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В (передняя консоль)", "symptom": "Нет питания 12В" },
+        { "slot": "F12", "amperage": "20A", "type": "micro", "consumer": "Розетка 220В / 12В в багажнике", "symptom": "Нет питания сзади" },
+        { "slot": "F16", "amperage": "15A", "type": "micro", "consumer": "Центральный экран мультимедиа", "symptom": "Чёрный экран" },
+        { "slot": "F20", "amperage": "20A", "type": "micro", "consumer": "Обогрев, вентиляция и массаж кресел", "symptom": "Не работают сиденья" },
+        { "slot": "F23", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не брызгает омывайка" },
+        { "slot": "F27", "amperage": "30A", "type": "maxi", "consumer": "Электропривод выдвижных порогов", "symptom": "Пороги не выезжают" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке за АКБ",
+      "accessTip": "Снимите крышку, нажав на фиксаторы; пинцет находится внутри крышки.",
+      "imageNote": "Силовые цепи V6, 4WD, обогревов и ABS.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор радиатора", "symptom": "Перегрев ДВС" },
+        { "slot": "EF06", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Не запускается ДВС" },
+        { "slot": "EF10", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троит / пропуски" },
+        { "slot": "EF14", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла", "symptom": "Не греет лобовое" },
+        { "slot": "EF19", "amperage": "30A", "type": "maxi", "consumer": "Муфта блокировки дифференциалов / 4WD", "symptom": "Ошибка 4WD" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R02", "amperage": "Relay", "type": "relay", "consumer": "Реле стартера", "symptom": "Стартер не крутит" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Троение, вибрация"], "causes": ["Свечи, катушки, плохое топливо"], "solutions": ["АИ-95, диагностика зажигания"] },
+    { "code": "P0299", "title": "Недодув турбины (bank 1 / 2)", "system": "Двигатель / турбо", "severity": "medium", "canDrive": true, "symptoms": ["Падение тяги под нагрузкой"], "causes": ["Хомуты патрубков, клапан вестгейта"], "solutions": ["Опрессовка впуска"] },
+    { "code": "P0171", "title": "Бедная смесь", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Рост расхода топлива"], "causes": ["Подсос воздуха во впуске"], "solutions": ["Проверка герметичности впуска"] },
+    { "code": "P0700", "title": "Ошибка управления 9АКПП", "system": "КПП / 9AT", "severity": "high", "canDrive": false, "symptoms": ["Пинки, аварийный режим"], "causes": ["Перегрев, низкий уровень ATF"], "solutions": ["Считать ошибки TCU, проверка уровня масла"] },
+    { "code": "C0035", "title": "Датчик ABS переднего колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят ABS/ESP, отказ блокировок"], "causes": ["Грязь или обрыв после бездорожья"], "solutions": ["Очистка/замена датчика"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Не запускается"], "causes": ["Разряд АКБ AGM"], "solutions": ["Проверка АКБ и массы"] }
+  ],
+  "commonIssues": [
+    { "id": "retractable-steps", "title": "Закисание и обледенение выдвижных порогов", "mileageRange": "Зимой / бездорожье", "frequency": "Частая", "system": "Кузов", "description": "В шарниры попадает реагент и грязь — пороги перестают складываться.", "fix": "Отключение автовыдвижения на зиму, регулярная мойка и смазка шарниров.", "approxCostRub": "1 500–4 500 ₽" },
+    { "id": "brake-overheat", "title": "Перегрев и биение передних тормозов на трассе", "mileageRange": "20 000–45 000 км", "frequency": "Частая", "system": "Тормоза", "description": "Большая масса (2.5 т) и динамика V6 быстро перегревают штатные диски.", "fix": "Установка усиленных дисков/колодок с перфорацией.", "approxCostRub": "22 000–45 000 ₽" },
+    { "id": "chrome-corrosion", "title": "Вздутие хромированной отделки решётки после реагентов", "mileageRange": "1–2 зимы", "frequency": "Средняя", "system": "Кузов", "description": "Насыщенный хром чувствителен к дорожной соли.", "fix": "Защита плёнкой или антихром; замена по гарантии дилера.", "approxCostRub": "0–25 000 ₽" },
+    { "id": "fuel-consumption", "title": "Высокий расход 3.0 V6 в городе (16–20 л/100 км)", "mileageRange": "Постоянно", "frequency": "Частая", "system": "Двигатель", "description": "Конструктивная особенность тяжёлого рамника; версия Urban экономичнее на 3–4 л.", "fix": "Заправка качественным АИ-95, контроль давления в шинах.", "approxCostRub": "0 ₽" }
+  ],
+  "faq": [
+    { "question": "Сколько масла нужно в двигатель Tank 500?", "answer": "В бензиновый 3.0 V6 (E30Z) заливается 6.2 л масла 0W-20 / 5W-30 API SP. В гибридный 2.0T Urban (E20NA) — 4.5 л 0W-20 API SP." },
+    { "question": "Какой бензин заливать в Тэнк 500?", "answer": "Для V6 Biturbo (E30Z) рекомендуется строго АИ-95 (бак 80 л)." },
+    { "question": "Какая разболтовка дисков и шины на Tank 500?", "answer": "6×139.7, ЦО 100.1 мм, вылет ET30, момент затяжки 130–140 Н·м. Штатные размеры — 265/55 R19 и 265/50 R20." },
+    { "question": "Как часто менять масло в мостах и раздатке Tank 500?", "answer": "Рекомендуется каждые 40 000 км (после регулярного бездорожья — каждые 20 000–30 000 км)." },
+    { "question": "Какой аккумулятор подходит для Tank 500?", "answer": "AGM 80 А·ч в корпусе L4 (315×175×190 мм), обратная полярность (например, Exide EK800 или Varta 580901080)." },
+    { "question": "Сколько л.с. в ЭПТС у Tank 500 Urban (гибрид)?", "answer": "Обычно 245 л.с. (ДВС) или 299 л.с. (суммарная) — уточняйте в вашем ЭПТС и считайте в калькуляторе на knrauto.ru/tools/transportnyj-nalog/." },
+    { "question": "Сколько стоит ТО-1 на Tank 500?", "answer": "В профильном сервисе с аналогами — около 12 000–16 500 ₽." }
+  ]
+}

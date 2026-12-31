@@ -18,6 +18,11 @@ import jetourDashingRaw from './models/jetour-dashing.json';
 import cheryArrizo8Raw from './models/chery-arrizo-8.json';
 import lixiangL9Raw from './models/lixiang-l9.json';
 import zeekr001Raw from './models/zeekr-001.json';
+import voyahFreeRaw from './models/voyah-free.json';
+import tank500Raw from './models/tank-500.json';
+import exeedVxRaw from './models/exeed-vx.json';
+import geelyTugellaRaw from './models/geely-tugella.json';
+import changanUniTRaw from './models/changan-uni-t.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
 export const ALL_MODELS: CarModelData[] = [
@@ -41,6 +46,11 @@ export const ALL_MODELS: CarModelData[] = [
   cheryArrizo8Raw as CarModelData,
   lixiangL9Raw as CarModelData,
   zeekr001Raw as CarModelData,
+  voyahFreeRaw as CarModelData,
+  tank500Raw as CarModelData,
+  exeedVxRaw as CarModelData,
+  geelyTugellaRaw as CarModelData,
+  changanUniTRaw as CarModelData,
 ];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
@@ -64,6 +74,11 @@ export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'arrizo-8', modelName: 'Arrizo 8', years: '2023–2026', rank: 18, ready: true },
   { brandSlug: 'lixiang', brandName: 'LiXiang', modelSlug: 'l9', modelName: 'L9', years: '2022–2026', rank: 19, ready: true },
   { brandSlug: 'zeekr', brandName: 'Zeekr', modelSlug: '001', modelName: '001', years: '2022–2026', rank: 20, ready: true },
+  { brandSlug: 'voyah', brandName: 'Voyah', modelSlug: 'free', modelName: 'Free', years: '2022–2026', rank: 21, ready: true },
+  { brandSlug: 'tank', brandName: 'Tank', modelSlug: '500', modelName: '500', years: '2023–2026', rank: 22, ready: true },
+  { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'vx', modelName: 'VX', years: '2021–2026', rank: 23, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'tugella', modelName: 'Tugella', years: '2020–2026', rank: 24, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'uni-t', modelName: 'Uni-T', years: '2022–2026', rank: 25, ready: true },
 ];
 
 export function getModelBySlugs(brandSlug: string, modelSlug: string): CarModelData | undefined {
