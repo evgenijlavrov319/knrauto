@@ -18,10 +18,10 @@ const base = `/${car.brand.slug}/${car.slug}/`;
 const fullName = `${car.brand.name} ${car.name}`;
 ---
 
-<BaseLayout title={car.seo.maslo.title} description={car.seo.maslo.description}>
+<BaseLayout title={car.seo.maslo.title} description={car.seo.maslo.description} currentModelPath={base}>
   <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="maslo" />
 
-  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
     <Breadcrumbs
       items={[
         { label: 'Главная', href: '/' },
@@ -30,42 +30,47 @@ const fullName = `${car.brand.name} ${car.name}`;
       ]}
     />
 
-    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-      Масла и технические жидкости {fullName}
-    </h1>
-    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
-      Сводная таблица допусков, вязкости, заправочных объёмов и рекомендуемых интервалов замены для двигателя, КПП, системы охлаждения, тормозов и муфты полного привода.
-    </p>
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Масла и тех. жидкости {fullName}
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Допуски, объёмы, технические предупреждения (в т.ч. LSPI) и таблицы проверенных продуктов с копируемыми артикулами (SKU).
+        </p>
+      </div>
+      <span class="tech-mono text-xs text-slate-500">{car.fluids.length} систем</span>
+    </div>
 
-    <!-- Summary Table -->
-    <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
-      <table class="w-full min-w-[680px] text-left text-sm">
-        <thead class="bg-slate-50 text-xs uppercase tracking-wider text-slate-500">
+    <!-- Compact Quick Summary Table -->
+    <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[680px] text-left text-xs">
+        <thead class="border-b border-slate-200 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
           <tr>
-            <th class="px-4 py-3 font-semibold">Система</th>
-            <th class="px-4 py-3 font-semibold">Вязкость / тип</th>
-            <th class="px-4 py-3 font-semibold">Допуски</th>
-            <th class="px-4 py-3 font-semibold">Объём</th>
-            <th class="px-4 py-3 font-semibold">Интервал</th>
+            <th class="px-4 py-2.5 font-semibold">Система</th>
+            <th class="px-4 py-2.5 font-semibold">Вязкость / тип</th>
+            <th class="px-4 py-2.5 font-semibold">Допуски</th>
+            <th class="px-4 py-2.5 font-semibold">Объём</th>
+            <th class="px-4 py-2.5 font-semibold">Интервал</th>
           </tr>
         </thead>
         <tbody class="divide-y divide-slate-100">
           {car.fluids.map((fl) => (
             <tr class="hover:bg-slate-50/70">
-              <td class="px-4 py-3 font-semibold text-slate-900">
-                <a href={`#${fl.id}`} class="hover:text-blue-600">{fl.system}</a>
-                <p class="text-xs font-normal text-slate-500">{fl.name}</p>
+              <td class="px-4 py-2.5">
+                <a href={`#${fl.id}`} class="font-bold text-slate-900 hover:text-blue-600">{fl.system}</a>
+                <p class="text-[11px] text-slate-500">{fl.name}</p>
               </td>
-              <td class="px-4 py-3 font-mono text-xs sm:text-sm font-semibold text-blue-700">{fl.viscosity || '—'}</td>
-              <td class="px-4 py-3">
+              <td class="px-4 py-2.5 tech-mono font-bold text-blue-700">{fl.viscosity || '—'}</td>
+              <td class="px-4 py-2.5">
                 <div class="flex flex-wrap gap-1">
                   {fl.specifications.map((s) => (
-                    <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-700">{s}</span>
+                    <span class="rounded bg-slate-100 px-1.5 py-0.5 tech-mono text-[10px] font-medium text-slate-700">{s}</span>
                   ))}
                 </div>
               </td>
-              <td class="px-4 py-3 font-medium text-slate-900">{fl.volumeL}</td>
-              <td class="px-4 py-3 text-slate-600 whitespace-nowrap">
+              <td class="px-4 py-2.5 tech-mono font-semibold text-slate-900">{fl.volumeL}</td>
+              <td class="px-4 py-2.5 tech-mono text-slate-600 whitespace-nowrap">
                 {fl.intervalKm.toLocaleString('ru-RU')} км / {fl.intervalMonths} мес.
               </td>
             </tr>
@@ -74,62 +79,127 @@ const fullName = `${car.brand.name} ${car.name}`;
       </table>
     </div>
 
-    <!-- Detailed Fluid Cards -->
-    <div class="mt-6 grid gap-4 md:grid-cols-2">
-      {car.fluids.map((fl) => {
-        const links = buildPartLinks(fl.recommendedBrands[0] || `${fl.name} ${fl.viscosity || ''}`);
-        return (
-          <article id={fl.id} class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm scroll-mt-32">
+    <!-- Full-Width Stacked System Cards -->
+    <div class="mt-5 space-y-4">
+      {car.fluids.map((fl) => (
+        <article id={fl.id} class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32">
+          <!-- Top Spec Strip -->
+          <div class="flex flex-col gap-3 border-b border-slate-200 bg-slate-50/70 px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <div class="flex items-start justify-between gap-2">
-                <div>
-                  <span class="rounded-md bg-blue-50 px-2 py-0.5 text-[11px] font-bold text-blue-700">{fl.system}</span>
-                  <h2 class="mt-1.5 text-lg font-bold text-slate-900">{fl.name}</h2>
-                </div>
-                <span class="shrink-0 text-sm font-bold text-slate-900">~{formatRub(fl.approxPriceRub)}</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded bg-blue-600 px-2 py-0.5 text-[10px] font-bold uppercase text-white">{fl.system}</span>
+                <h2 class="text-base font-bold text-slate-900">{fl.name}</h2>
               </div>
-
-              <dl class="mt-4 grid grid-cols-2 gap-3 text-sm">
-                <div class="rounded-lg bg-slate-50 p-2.5">
-                  <dt class="text-[11px] text-slate-500">Объём</dt>
-                  <dd class="font-semibold text-slate-900">{fl.volumeL}</dd>
-                </div>
-                <div class="rounded-lg bg-slate-50 p-2.5">
-                  <dt class="text-[11px] text-slate-500">Интервал</dt>
-                  <dd class="font-semibold text-slate-900">{fl.intervalKm.toLocaleString('ru-RU')} км / {fl.intervalMonths} мес.</dd>
-                </div>
-              </dl>
-
-              <div class="mt-3">
-                <p class="text-xs font-semibold text-slate-500">Проверенные варианты:</p>
-                <ul class="mt-1.5 flex flex-wrap gap-1.5">
-                  {fl.recommendedBrands.map((brand) => (
-                    <li class="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-800">{brand}</li>
-                  ))}
-                </ul>
+              <div class="mt-1 flex flex-wrap gap-1.5">
+                {fl.specifications.map((s) => (
+                  <span class="rounded bg-white px-2 py-0.5 tech-mono text-[11px] font-semibold text-slate-700 ring-1 ring-inset ring-slate-200">{s}</span>
+                ))}
               </div>
-
-              {fl.notes && (
-                <p class="mt-3 rounded-xl bg-amber-50 p-3 text-xs leading-relaxed text-amber-900">{fl.notes}</p>
-              )}
             </div>
+            <dl class="grid grid-cols-3 gap-3 text-xs shrink-0">
+              <div>
+                <dt class="text-[10px] text-slate-500 uppercase">Вязкость</dt>
+                <dd class="tech-mono font-bold text-blue-700">{fl.viscosity || '—'}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] text-slate-500 uppercase">Объём</dt>
+                <dd class="tech-mono font-bold text-slate-900">{fl.volumeL}</dd>
+              </div>
+              <div>
+                <dt class="text-[10px] text-slate-500 uppercase">Интервал</dt>
+                <dd class="tech-mono font-bold text-slate-900">{fl.intervalKm.toLocaleString('ru-RU')} км</dd>
+              </div>
+            </dl>
+          </div>
 
-            <div class="mt-4 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-3">
-              <span class="mr-1 text-[11px] font-medium text-slate-500">Найти:</span>
-              {links.map((lnk) => (
-                <a
-                  href={lnk.url}
-                  target="_blank"
-                  rel="nofollow sponsored noopener"
-                  class={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
-                >
-                  {lnk.label}
-                </a>
-              ))}
-            </div>
-          </article>
-        );
-      })}
+          <div class="p-4 space-y-3">
+            {fl.notes && (
+              <div class="rounded-lg border border-amber-200 bg-amber-50/80 px-3.5 py-2.5 text-xs leading-relaxed text-amber-950">
+                <strong class="font-bold">Техническое примечание:</strong> {fl.notes}
+              </div>
+            )}
+
+            {fl.recommendedProducts && fl.recommendedProducts.length > 0 ? (
+              <div class="overflow-x-auto rounded-lg border border-slate-200">
+                <table class="w-full min-w-[620px] text-left text-xs">
+                  <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+                    <tr>
+                      <th class="px-3 py-2 font-semibold">Бренд</th>
+                      <th class="px-3 py-2 font-semibold">Продукт</th>
+                      <th class="px-3 py-2 font-semibold">Артикул (SKU)</th>
+                      <th class="px-3 py-2 font-semibold">Ориентир</th>
+                      <th class="px-3 py-2 font-semibold text-right">Поиск</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100">
+                    {fl.recommendedProducts.map((prod) => {
+                      const links = buildPartLinks(prod.sku, prod.brand);
+                      return (
+                        <tr class="hover:bg-slate-50/70">
+                          <td class="px-3 py-2.5 font-bold text-slate-900">{prod.brand}</td>
+                          <td class="px-3 py-2.5 text-slate-700">{prod.name}</td>
+                          <td class="px-3 py-2.5">
+                            <button
+                              type="button"
+                              data-copy={prod.sku}
+                              class="copy-btn inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 tech-mono text-xs font-semibold text-slate-900 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
+                            >
+                              <span>{prod.sku}</span>
+                              <span class="copy-label font-sans text-[10px] text-slate-400">копир.</span>
+                            </button>
+                          </td>
+                          <td class="px-3 py-2.5 tech-mono font-bold text-slate-900 whitespace-nowrap">~{formatRub(prod.approxPriceRub)}</td>
+                          <td class="px-3 py-2.5 text-right whitespace-nowrap">
+                            <div class="inline-flex gap-1">
+                              {links.map((lnk) => (
+                                <a
+                                  href={lnk.url}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener"
+                                  class={`rounded border px-2 py-0.5 text-[10px] font-semibold transition ${lnk.badgeClass}`}
+                                >
+                                  {lnk.label}
+                                </a>
+                              ))}
+                            </div>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <div class="flex flex-wrap gap-1.5">
+                {fl.recommendedBrands.map((b) => (
+                  <span class="rounded border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-800">{b}</span>
+                ))}
+              </div>
+            )}
+          </div>
+        </article>
+      ))}
     </div>
   </div>
+
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy || '';
+        try {
+          await navigator.clipboard.writeText(text);
+          const lbl = btn.querySelector('.copy-label');
+          if (lbl) {
+            const orig = lbl.textContent;
+            lbl.textContent = 'готово';
+            lbl.classList.add('text-emerald-600');
+            setTimeout(() => {
+              lbl.textContent = orig;
+              lbl.classList.remove('text-emerald-600');
+            }, 1200);
+          }
+        } catch {}
+      });
+    });
+  </script>
 </BaseLayout>

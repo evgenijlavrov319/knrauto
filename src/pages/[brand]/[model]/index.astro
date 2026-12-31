@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import ModelNav from '../../../components/ModelNav.astro';
+import TechPassport from '../../../components/TechPassport.astro';
 import FaqSection from '../../../components/FaqSection.astro';
 import { ALL_MODELS } from '../../../data/registry';
 import type { CarModelData } from '../../../types/car';
@@ -20,33 +21,38 @@ const fullName = `${car.brand.name} ${car.name}`;
 const sections = [
   {
     href: `${base}to/`,
+    code: '01',
     title: 'Регламент ТО и калькулятор',
-    desc: `График обслуживания от ${car.maintenance[0]?.code} до ${car.maintenance[car.maintenance.length - 1]?.code} + расчёт цены (дилер / сервис, OEM / аналоги).`,
-    stat: `${car.maintenance.length} этапов ТО`,
+    desc: `${car.maintenance[0]?.code}–${car.maintenance[car.maintenance.length - 1]?.code}, интерактивный чек-лист, смета (OEM / аналоги) и экспорт CSV.`,
+    stat: `${car.maintenance.length} этапов`,
   },
   {
     href: `${base}rashodniki/`,
+    code: '02',
     title: 'Расходники и аналоги',
-    desc: 'Фильтры, колодки, свечи, щётки: OEM-артикулы, проверенные замены и быстрый поиск на Ozon, Яндекс Маркете и Autodoc.',
-    stat: `${car.consumables.length} групп деталей`,
+    desc: 'OEM-позиции с раскрывающимися таблицами аналогов, % экономии и копированием артикулов.',
+    stat: `${car.consumables.length} групп`,
   },
   {
     href: `${base}maslo/`,
+    code: '03',
     title: 'Масла и тех. жидкости',
-    desc: 'Вязкость, допуски API/ACEA, точные заправочные объёмы ДВС, коробки, антифриза, тормозной жидкости и муфты 4WD.',
-    stat: `${car.fluids.length} видов жидкостей`,
+    desc: 'Допуски, объёмы, предупреждения (LSPI) и конкретные артикулы (SKU) популярных масел.',
+    stat: `${car.fluids.length} систем`,
   },
   {
     href: `${base}predohraniteli/`,
+    code: '04',
     title: 'Предохранители и реле',
-    desc: 'Таблицы блоков в салоне и под капотом с мгновенным поиском по потребителю (прикуриватель, обогревы, омыватель).',
-    stat: `${car.fuseBoxes.reduce((sum, b) => sum + b.fuses.length, 0)} позиций`,
+    desc: 'Интерактивная ISO-сетка (салон / подкапотка), фильтр по амперажу и признаки неисправности.',
+    stat: `${car.fuseBoxes.reduce((sum, b) => sum + b.fuses.length, 0)} цепей`,
   },
   {
     href: `${base}oshibki/`,
-    title: 'Коды ошибок и болячки',
-    desc: 'Расшифровка частых кодов OBD-II, симптомы, причины и список типовых «детских болячек» модели.',
-    stat: `${car.errorCodes.length} кодов • ${car.commonIssues.length} болячек`,
+    code: '05',
+    title: 'Коды ошибок OBD-II и болячки',
+    desc: 'Расшифровка частых кодов, критичность, симптомы и типовые неисправности модели.',
+    stat: `${car.errorCodes.length} кодов`,
   },
 ];
 
@@ -64,11 +70,12 @@ const carJsonLd = {
 <BaseLayout
   title={car.seo.overview.title}
   description={car.seo.overview.description}
+  currentModelPath={base}
   jsonLd={[carJsonLd]}
 >
   <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="overview" />
 
-  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
     <Breadcrumbs
       items={[
         { label: 'Главная', href: '/' },
@@ -77,129 +84,112 @@ const carJsonLd = {
       ]}
     />
 
-    <header class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-        <span class="rounded-full bg-blue-50 px-3 py-1 text-blue-700">{car.years}</span>
-        <span class="rounded-full bg-slate-100 px-3 py-1 text-slate-700">{car.bodyType}</span>
-        <span class="rounded-full bg-emerald-50 px-3 py-1 text-emerald-700">Обновлено: {car.updatedAt}</span>
+    <div class="grid gap-5 lg:grid-cols-12">
+      <!-- Left Main Column (8 cols) -->
+      <div class="min-w-0 space-y-5 lg:col-span-8">
+        <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+          <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+            <span class="rounded bg-blue-50 px-2 py-0.5 tech-mono text-blue-700">{car.years}</span>
+            <span class="rounded bg-slate-100 px-2 py-0.5 text-slate-700">{car.bodyType}</span>
+            <span class="text-slate-500">{car.generation}</span>
+          </div>
+          <h1 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            {fullName} <span class="font-medium text-slate-400">({car.brand.nameRu} {car.nameRu})</span>
+          </h1>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">{car.summary}</p>
+        </header>
+
+        <!-- Subsections Grid -->
+        <section>
+          <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500">Разделы справочника</h2>
+          <div class="mt-2.5 grid gap-2.5 sm:grid-cols-2">
+            {sections.map((s) => (
+              <a
+                href={s.href}
+                class="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-4 shadow-xs hover:border-blue-400 transition"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="tech-mono text-xs font-bold text-blue-600">{s.code}</span>
+                    <span class="rounded bg-slate-100 px-2 py-0.5 tech-mono text-[10px] font-semibold text-slate-600">{s.stat}</span>
+                  </div>
+                  <h3 class="mt-1.5 text-sm sm:text-base font-bold text-slate-900 group-hover:text-blue-700">{s.title}</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-slate-600">{s.desc}</p>
+                </div>
+                <span class="mt-3 text-xs font-semibold text-blue-600">Открыть ↗</span>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <!-- Engines Table/Cards -->
+        <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+          <div class="border-b border-slate-200 px-4 py-3">
+            <h2 class="text-sm font-bold text-slate-900">Двигатели и модификации</h2>
+          </div>
+          <div class="divide-y divide-slate-100">
+            {car.engines.map((eng) => (
+              <article class="p-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="rounded bg-slate-900 px-2 py-0.5 tech-mono text-xs font-bold text-white">{eng.code}</span>
+                    <h3 class="text-sm font-bold text-slate-900">{eng.name}</h3>
+                  </div>
+                  <span class="tech-mono text-xs font-bold text-blue-700">{eng.powerHp} л.с. · {eng.torqueNm} Н·м</span>
+                </div>
+                <dl class="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-4 text-xs">
+                  <div class="rounded-lg bg-slate-50 px-2.5 py-1.5">
+                    <dt class="text-[10px] text-slate-500">Объём</dt>
+                    <dd class="tech-mono font-semibold text-slate-900">{eng.displacement}</dd>
+                  </div>
+                  <div class="rounded-lg bg-slate-50 px-2.5 py-1.5">
+                    <dt class="text-[10px] text-slate-500">КПП</dt>
+                    <dd class="font-semibold text-slate-900">{eng.transmission}</dd>
+                  </div>
+                  <div class="rounded-lg bg-slate-50 px-2.5 py-1.5">
+                    <dt class="text-[10px] text-slate-500">Топливо</dt>
+                    <dd class="font-semibold text-slate-900">{eng.fuel}</dd>
+                  </div>
+                  <div class="rounded-lg bg-slate-50 px-2.5 py-1.5">
+                    <dt class="text-[10px] text-slate-500">Масло ДВС</dt>
+                    <dd class="tech-mono font-semibold text-slate-900">{eng.oilVolumeL} л</dd>
+                  </div>
+                </dl>
+                {eng.notes && (
+                  <p class="mt-2.5 rounded-lg border border-amber-200 bg-amber-50/70 px-3 py-2 text-xs text-amber-900">{eng.notes}</p>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <!-- Common Issues Preview -->
+        <section class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+          <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+            <h2 class="text-sm font-bold text-slate-900">Частые «детские болячки»</h2>
+            <a href={`${base}oshibki/`} class="text-xs font-semibold text-blue-600 hover:underline">Все ошибки и болячки ↗</a>
+          </div>
+          <ul class="mt-3 grid gap-2.5 sm:grid-cols-2">
+            {car.commonIssues.slice(0, 4).map((issue) => (
+              <li class="rounded-lg border border-slate-100 bg-slate-50 p-3">
+                <div class="flex items-center justify-between gap-2 text-[10px] font-semibold">
+                  <span class="text-slate-500">{issue.system}</span>
+                  <span class="rounded bg-amber-100 px-1.5 py-0.5 text-amber-800">{issue.frequency}</span>
+                </div>
+                <p class="mt-1 text-xs font-bold text-slate-900">{issue.title}</p>
+                <p class="mt-1 tech-mono text-[11px] text-slate-600">{issue.approxCostRub}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <FaqSection items={car.faq} heading={`Частые вопросы о ${fullName}`} />
       </div>
-      <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-        {fullName} ({car.brand.nameRu} {car.nameRu})
-      </h1>
-      <p class="mt-1 text-sm font-medium text-slate-500">{car.generation}</p>
-      <p class="mt-4 max-w-3xl text-sm sm:text-base leading-relaxed text-slate-700">
-        {car.summary}
-      </p>
 
-      <dl class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <div class="rounded-xl bg-slate-50 p-3.5">
-          <dt class="text-xs text-slate-500">Клиренс</dt>
-          <dd class="mt-0.5 text-lg font-bold text-slate-900">{car.groundClearanceMm} мм</dd>
-        </div>
-        <div class="rounded-xl bg-slate-50 p-3.5">
-          <dt class="text-xs text-slate-500">Топливный бак</dt>
-          <dd class="mt-0.5 text-lg font-bold text-slate-900">{car.tankVolumeL} л</dd>
-        </div>
-        <div class="rounded-xl bg-slate-50 p-3.5">
-          <dt class="text-xs text-slate-500">Двигатели</dt>
-          <dd class="mt-0.5 text-lg font-bold text-slate-900">{car.engines.length} версии</dd>
-        </div>
-        <div class="rounded-xl bg-slate-50 p-3.5">
-          <dt class="text-xs text-slate-500">Сборка</dt>
-          <dd class="mt-0.5 text-sm font-bold text-slate-900 leading-snug">{car.assembly}</dd>
-        </div>
-      </dl>
-    </header>
-
-    <!-- Subsection Navigation Cards -->
-    <section class="mt-8">
-      <h2 class="text-xl font-bold text-slate-900">Разделы справочника {fullName}</h2>
-      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {sections.map((s) => (
-          <a
-            href={s.href}
-            class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm hover:border-blue-400 hover:shadow-md transition"
-          >
-            <div>
-              <span class="inline-block rounded-md bg-blue-50 px-2 py-0.5 text-xs font-semibold text-blue-700">
-                {s.stat}
-              </span>
-              <h3 class="mt-2.5 text-lg font-bold text-slate-900 group-hover:text-blue-700">{s.title}</h3>
-              <p class="mt-1.5 text-sm text-slate-600">{s.desc}</p>
-            </div>
-            <span class="mt-4 text-sm font-semibold text-blue-600">Открыть раздел →</span>
-          </a>
-        ))}
+      <!-- Right Sidebar: Tech Passport (4 cols) -->
+      <div class="lg:col-span-4">
+        <TechPassport car={car} />
       </div>
-    </section>
-
-    <!-- Engines / Modifications -->
-    <section class="mt-8">
-      <h2 class="text-xl font-bold text-slate-900">Двигатели и модификации</h2>
-      <div class="mt-4 grid gap-4 md:grid-cols-2">
-        {car.engines.map((eng) => (
-          <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div class="flex items-start justify-between gap-3">
-              <div>
-                <span class="font-mono text-xs font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded">{eng.code}</span>
-                <h3 class="mt-1.5 text-lg font-bold text-slate-900">{eng.name}</h3>
-              </div>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-800">{eng.powerHp} л.с.</span>
-            </div>
-            <dl class="mt-4 grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm">
-              <div>
-                <dt class="text-xs text-slate-500">Объём</dt>
-                <dd class="font-medium text-slate-900">{eng.displacement}</dd>
-              </div>
-              <div>
-                <dt class="text-xs text-slate-500">Крутящий момент</dt>
-                <dd class="font-medium text-slate-900">{eng.torqueNm} Н·м</dd>
-              </div>
-              <div>
-                <dt class="text-xs text-slate-500">Коробка передач</dt>
-                <dd class="font-medium text-slate-900">{eng.transmission}</dd>
-              </div>
-              <div>
-                <dt class="text-xs text-slate-500">Топливо</dt>
-                <dd class="font-medium text-slate-900">{eng.fuel}</dd>
-              </div>
-              <div>
-                <dt class="text-xs text-slate-500">Привод</dt>
-                <dd class="font-medium text-slate-900">{eng.drive}</dd>
-              </div>
-              <div>
-                <dt class="text-xs text-slate-500">Объём масла ДВС</dt>
-                <dd class="font-medium text-slate-900">{eng.oilVolumeL} л</dd>
-              </div>
-            </dl>
-            {eng.notes && (
-              <p class="mt-4 rounded-xl bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">{eng.notes}</p>
-            )}
-          </article>
-        ))}
-      </div>
-    </section>
-
-    <!-- Common Issues Preview -->
-    <section class="mt-8 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 class="text-xl font-bold text-slate-900">Частые «детские болячки» {fullName}</h2>
-        <a href={`${base}oshibki/`} class="text-sm font-semibold text-blue-600 hover:text-blue-700">Все ошибки и болячки →</a>
-      </div>
-      <ul class="mt-4 grid gap-3 sm:grid-cols-2">
-        {car.commonIssues.slice(0, 4).map((issue) => (
-          <li class="rounded-xl border border-slate-100 bg-slate-50 p-4">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-xs font-semibold text-slate-500">{issue.system}</span>
-              <span class="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold text-amber-800">{issue.frequency}</span>
-            </div>
-            <p class="mt-1.5 text-sm font-bold text-slate-900">{issue.title}</p>
-            <p class="mt-1 text-xs text-slate-600">Цена решения: <strong class="text-slate-800">{issue.approxCostRub}</strong></p>
-          </li>
-        ))}
-      </ul>
-    </section>
-
-    <FaqSection items={car.faq} heading={`Частые вопросы о ${fullName}`} />
+    </div>
   </div>
 </BaseLayout>

@@ -8,6 +8,7 @@
   --color-brand-700: #1e40af;
   --color-surface: #f8fafc;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 @layer base {
@@ -28,18 +29,22 @@
     flex: 1 0 auto;
   }
 
-  /* Accessible focus styles */
   :focus-visible {
     outline: 2px solid #2563eb;
     outline-offset: 2px;
   }
 
-  /* Hide scrollbars cleanly for horizontal tab navigation on mobile */
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
+  }
+
+  /* Crisp technical numbers and slashed zeros where supported */
+  .tech-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums slashed-zero;
   }
 }

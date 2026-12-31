@@ -16,11 +16,17 @@ export function getStaticPaths() {
 const { car } = Astro.props as { car: CarModelData };
 const base = `/${car.brand.slug}/${car.slug}/`;
 const fullName = `${car.brand.name} ${car.name}`;
-const categories = Array.from(new Set(car.consumables.map((c) => c.category)));
+
+const catCounts = Array.from(
+  car.consumables.reduce((map, c) => {
+    map.set(c.category, (map.get(c.category) || 0) + 1);
+    return map;
+  }, new Map<string, number>())
+);
 
 const tierMeta: Record<string, { label: string; cls: string }> = {
   premium: { label: 'Премиум', cls: 'bg-indigo-50 text-indigo-700' },
-  optimal: { label: 'Оптимум', cls: 'bg-emerald-50 text-emerald-700' },
+  optimal: { label: 'Проверенный', cls: 'bg-emerald-50 text-emerald-700' },
   budget: { label: 'Бюджет', cls: 'bg-amber-50 text-amber-800' },
 };
 
@@ -44,11 +50,12 @@ const productsJsonLd = car.consumables.map((c) => ({
 <BaseLayout
   title={car.seo.rashodniki.title}
   description={car.seo.rashodniki.description}
+  currentModelPath={base}
   jsonLd={productsJsonLd}
 >
   <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="rashodniki" />
 
-  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
     <Breadcrumbs
       items={[
         { label: 'Главная', href: '/' },
@@ -57,138 +64,176 @@ const productsJsonLd = car.consumables.map((c) => ({
       ]}
     />
 
-    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-      Расходники и аналоги запчастей {fullName}
-    </h1>
-    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
-      Оригинальные артикулы (OEM) и проверенные аналоги с ориентировочными ценами. Нажмите на артикул, чтобы скопировать, или откройте поиск сразу на маркетплейсе.
-    </p>
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Расходники и аналоги {fullName}
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Раскрывающиеся OEM-позиции с проверенными аналогами, расчётом экономии % и копированием артикулов в 1 клик.
+        </p>
+      </div>
+      <span class="tech-mono text-xs text-slate-500">{car.consumables.length} OEM · {car.consumables.reduce((s, c) => s + c.analogs.length, 0)} аналогов</span>
+    </div>
 
-    <!-- Filters -->
-    <div class="mt-6 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-      <div class="flex flex-wrap items-center gap-2">
-        <button type="button" data-cat="all" class="cat-btn rounded-lg bg-blue-600 px-3 py-1.5 text-xs sm:text-sm font-semibold text-white cursor-pointer">
-          Все ({car.consumables.length})
+    <!-- Filters Bar -->
+    <div class="mt-4 flex flex-col gap-2.5 rounded-xl border border-slate-200 bg-white p-3 shadow-xs lg:flex-row lg:items-center lg:justify-between">
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button type="button" data-cat="all" class="cat-btn rounded-lg bg-blue-600 px-2.5 py-1.5 text-xs font-semibold text-white cursor-pointer">
+          Все <span class="tech-mono opacity-80">{car.consumables.length}</span>
         </button>
-        {categories.map((cat) => (
-          <button type="button" data-cat={cat} class="cat-btn rounded-lg bg-slate-100 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
-            {cat}
+        {catCounts.map(([cat, count]) => (
+          <button type="button" data-cat={cat} class="cat-btn rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
+            {cat} <span class="tech-mono text-slate-400">{count}</span>
           </button>
         ))}
       </div>
-      <div class="flex flex-wrap items-center gap-2">
-        <span class="text-xs font-medium text-slate-500">Двигатель:</span>
-        <button type="button" data-eng="all" class="eng-btn rounded-md border border-blue-300 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700 cursor-pointer">
-          Все модификации
+      <div class="flex flex-wrap items-center gap-1.5">
+        <span class="text-[11px] font-medium text-slate-500">ДВС:</span>
+        <button type="button" data-eng="all" class="eng-btn rounded-md border border-blue-300 bg-blue-50 px-2 py-1 text-[11px] font-semibold text-blue-700 cursor-pointer">
+          Все
         </button>
         {car.engines.map((eng) => (
-          <button type="button" data-eng={eng.id} class="eng-btn rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-blue-300 cursor-pointer">
-            {eng.code} ({eng.powerHp} л.с.)
+          <button type="button" data-eng={eng.id} class="eng-btn rounded-md border border-slate-200 bg-white px-2 py-1 tech-mono text-[11px] font-medium text-slate-700 hover:border-blue-300 cursor-pointer">
+            {eng.code}
           </button>
         ))}
       </div>
     </div>
 
-    <!-- Consumables Cards -->
-    <div id="parts-list" class="mt-6 space-y-5">
-      {car.consumables.map((item) => {
+    <!-- Master-Detail Accordion Rows -->
+    <div id="parts-list" class="mt-4 space-y-2.5">
+      {car.consumables.map((item, idx) => {
         const oemLinks = buildPartLinks(item.oemNumber, item.oemBrand);
         return (
-          <article
+          <details
             id={item.id}
+            open={idx < 2}
             data-category={item.category}
             data-engines={item.compatibleEngines.join(',')}
-            class="part-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm scroll-mt-32"
+            class="part-card group rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32"
           >
-            <div class="flex flex-col gap-3 border-b border-slate-100 pb-4 md:flex-row md:items-start md:justify-between">
-              <div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">{item.category}</span>
-                  {item.intervalKm && (
-                    <span class="text-xs text-slate-500">Интервал: ~{item.intervalKm.toLocaleString('ru-RU')} км</span>
-                  )}
+            <summary class="flex cursor-pointer list-none flex-col gap-2 px-4 py-3.5 hover:bg-slate-50/70 md:flex-row md:items-center md:justify-between">
+              <div class="min-w-0 flex items-center gap-3">
+                <span class="text-slate-400 transition group-open:rotate-90 shrink-0" aria-hidden="true">
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path d="m9 6 6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h2 class="text-sm sm:text-base font-bold text-slate-900">{item.name}</h2>
+                    <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600">{item.category}</span>
+                  </div>
+                  <div class="mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-slate-500">
+                    <span>OEM: <strong class="tech-mono text-slate-800">{item.oemNumber}</strong></span>
+                    {item.intervalKm && <span class="tech-mono">~{item.intervalKm.toLocaleString('ru-RU')} км</span>}
+                    <span>{item.analogs.length} аналог(ов)</span>
+                  </div>
                 </div>
-                <h2 class="mt-1.5 text-lg sm:text-xl font-bold text-slate-900">{item.name}</h2>
-                {item.notes && <p class="mt-1 text-xs sm:text-sm text-slate-600">{item.notes}</p>}
               </div>
 
-              <!-- OEM Block -->
-              <div class="shrink-0 rounded-xl border border-blue-200 bg-blue-50/50 p-3 md:min-w-[290px]">
-                <div class="flex items-center justify-between gap-2">
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Оригинал ({item.oemBrand})</span>
-                  <span class="text-sm font-bold text-slate-900">~{formatRub(item.approxOemPriceRub)}</span>
+              <div class="flex items-center gap-3 pl-7 md:pl-0 shrink-0">
+                <span class="tech-mono text-sm font-bold text-slate-900">~{formatRub(item.approxOemPriceRub)}</span>
+                <span class="rounded-md bg-blue-50 px-2 py-1 text-[11px] font-semibold text-blue-700">
+                  Аналоги
+                </span>
+              </div>
+            </summary>
+
+            <div class="border-t border-slate-100 bg-slate-50/40 px-4 py-4 space-y-3">
+              <!-- OEM Detail Strip -->
+              <div class="flex flex-col gap-2.5 rounded-lg border border-blue-100 bg-white p-3 sm:flex-row sm:items-center sm:justify-between">
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="rounded bg-blue-50 px-1.5 py-0.5 text-[10px] font-bold uppercase text-blue-700">Оригинал</span>
+                    <button
+                      type="button"
+                      data-copy={item.oemNumber}
+                      class="copy-btn inline-flex items-center gap-1.5 rounded bg-slate-100 px-2 py-0.5 tech-mono text-xs font-bold text-slate-900 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
+                    >
+                      <span>{item.oemNumber}</span>
+                      <span class="copy-label font-sans text-[10px] text-slate-500">копир.</span>
+                    </button>
+                    <span class="text-xs text-slate-500">{item.oemBrand} · {item.unit}</span>
+                  </div>
+                  {item.notes && <p class="mt-1.5 text-xs text-slate-600">{item.notes}</p>}
                 </div>
-                <button
-                  type="button"
-                  data-copy={item.oemNumber}
-                  title="Скопировать артикул"
-                  class="copy-btn mt-1.5 inline-flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-1 font-mono text-sm font-bold text-slate-900 ring-1 ring-inset ring-slate-200 hover:ring-blue-400 cursor-pointer"
-                >
-                  <span>{item.oemNumber}</span>
-                  <span class="copy-label text-[10px] font-sans font-semibold text-blue-600">Копировать</span>
-                </button>
-                <div class="mt-2.5 flex flex-wrap gap-1.5">
+                <div class="flex shrink-0 flex-wrap gap-1">
                   {oemLinks.map((lnk) => (
                     <a
                       href={lnk.url}
                       target="_blank"
                       rel="nofollow sponsored noopener"
-                      class={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
+                      class={`rounded border px-2 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
                     >
                       {lnk.label}
                     </a>
                   ))}
                 </div>
               </div>
-            </div>
 
-            <!-- Analogs Table -->
-            <div class="mt-4">
-              <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-500">Проверенные аналоги</p>
-              <div class="overflow-x-auto">
-                <table class="w-full min-w-[600px] text-left text-sm">
-                  <thead>
-                    <tr class="border-b border-slate-100 text-xs text-slate-500">
-                      <th class="py-2 pr-3 font-medium">Бренд и уровень</th>
-                      <th class="py-2 pr-3 font-medium">Артикул</th>
-                      <th class="py-2 pr-3 font-medium">Цена ({item.unit})</th>
-                      <th class="py-2 font-medium text-right">Найти в магазине</th>
+              <!-- Nested Analogs Table with % Savings Badge -->
+              <div class="overflow-x-auto rounded-lg border border-slate-200 bg-white">
+                <table class="w-full min-w-[660px] text-left text-xs">
+                  <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+                    <tr>
+                      <th class="px-3 py-2 font-semibold">Производитель</th>
+                      <th class="px-3 py-2 font-semibold">Артикул</th>
+                      <th class="px-3 py-2 font-semibold">Уровень</th>
+                      <th class="px-3 py-2 font-semibold">Цена ({item.unit})</th>
+                      <th class="px-3 py-2 font-semibold">К OEM</th>
+                      <th class="px-3 py-2 font-semibold text-right">Поиск</th>
                     </tr>
                   </thead>
                   <tbody class="divide-y divide-slate-100">
                     {item.analogs.map((analog) => {
                       const tier = tierMeta[analog.tier] || tierMeta.optimal;
                       const links = buildPartLinks(analog.partNumber, analog.brand);
+                      const diffPct = Math.round(((analog.approxPriceRub - item.approxOemPriceRub) / item.approxOemPriceRub) * 100);
                       return (
-                        <tr>
-                          <td class="py-2.5 pr-3">
-                            <div class="flex flex-wrap items-center gap-1.5">
-                              <span class="font-semibold text-slate-900">{analog.brand}</span>
-                              <span class={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${tier.cls}`}>{tier.label}</span>
-                            </div>
-                            {analog.notes && <p class="mt-0.5 text-xs text-slate-500">{analog.notes}</p>}
+                        <tr class="hover:bg-slate-50/70">
+                          <td class="px-3 py-2.5">
+                            <span class="font-bold text-slate-900">{analog.brand}</span>
+                            {analog.notes && <p class="mt-0.5 text-[11px] text-slate-500">{analog.notes}</p>}
                           </td>
-                          <td class="py-2.5 pr-3">
+                          <td class="px-3 py-2.5">
                             <button
                               type="button"
                               data-copy={analog.partNumber}
-                              class="copy-btn inline-flex items-center gap-1 rounded-md bg-slate-50 px-2 py-1 font-mono text-xs font-semibold text-slate-800 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
+                              class="copy-btn inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 tech-mono text-xs font-semibold text-slate-900 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
                             >
                               <span>{analog.partNumber}</span>
-                              <span class="copy-label text-[10px] font-sans text-slate-400">копир.</span>
+                              <span class="copy-label font-sans text-[10px] text-slate-400">копир.</span>
                             </button>
                           </td>
-                          <td class="py-2.5 pr-3 font-semibold text-slate-900 whitespace-nowrap">
+                          <td class="px-3 py-2.5">
+                            <span class={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${tier.cls}`}>{tier.label}</span>
+                          </td>
+                          <td class="px-3 py-2.5 tech-mono font-bold text-slate-900 whitespace-nowrap">
                             ~{formatRub(analog.approxPriceRub)}
                           </td>
-                          <td class="py-2.5 text-right whitespace-nowrap">
+                          <td class="px-3 py-2.5 whitespace-nowrap">
+                            {diffPct < 0 ? (
+                              <span class="rounded bg-emerald-50 px-1.5 py-0.5 tech-mono text-[11px] font-bold text-emerald-700 ring-1 ring-inset ring-emerald-200">
+                                {diffPct}%
+                              </span>
+                            ) : diffPct > 0 ? (
+                              <span class="rounded bg-slate-100 px-1.5 py-0.5 tech-mono text-[11px] font-semibold text-slate-600">
+                                +{diffPct}%
+                              </span>
+                            ) : (
+                              <span class="tech-mono text-[11px] text-slate-400">0%</span>
+                            )}
+                          </td>
+                          <td class="px-3 py-2.5 text-right whitespace-nowrap">
                             <div class="inline-flex gap-1">
                               {links.map((lnk) => (
                                 <a
                                   href={lnk.url}
                                   target="_blank"
                                   rel="nofollow sponsored noopener"
-                                  class={`rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
+                                  class={`rounded border px-2 py-0.5 text-[10px] font-semibold transition ${lnk.badgeClass}`}
                                 >
                                   {lnk.label}
                                 </a>
@@ -202,13 +247,13 @@ const productsJsonLd = car.consumables.map((c) => ({
                 </table>
               </div>
             </div>
-          </article>
+          </details>
         );
       })}
     </div>
 
-    <p class="mt-6 rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs sm:text-sm text-amber-900">
-      <strong>Важно:</strong> перед покупкой расходников обязательно сверяйте применимость по VIN-номеру автомобиля. Партнёрские кнопки ведут на поиск нужного артикула на Ozon, Яндекс Маркете и Autodoc.
+    <p class="mt-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
+      <strong>Внимание:</strong> перед заказом обязательно проверяйте применимость по VIN-номеру автомобиля. Значения экономии (%) рассчитаны относительно ориентировочной цены оригинала.
     </p>
   </div>
 
@@ -232,8 +277,8 @@ const productsJsonLd = car.consumables.map((c) => ({
         document.querySelectorAll<HTMLButtonElement>('.cat-btn').forEach((b) => {
           const on = b.dataset.cat === activeCat;
           b.className = on
-            ? 'cat-btn rounded-lg bg-blue-600 px-3 py-1.5 text-xs sm:text-sm font-semibold text-white cursor-pointer'
-            : 'cat-btn rounded-lg bg-slate-100 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
+            ? 'cat-btn rounded-lg bg-blue-600 px-2.5 py-1.5 text-xs font-semibold text-white cursor-pointer'
+            : 'cat-btn rounded-lg bg-slate-100 px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
         });
         applyFilters();
       });
@@ -245,32 +290,38 @@ const productsJsonLd = car.consumables.map((c) => ({
         document.querySelectorAll<HTMLButtonElement>('.eng-btn').forEach((b) => {
           const on = b.dataset.eng === activeEng;
           b.className = on
-            ? 'eng-btn rounded-md border border-blue-300 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700 cursor-pointer'
-            : 'eng-btn rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-blue-300 cursor-pointer';
+            ? 'eng-btn rounded-md border border-blue-300 bg-blue-50 px-2 py-1 text-[11px] font-semibold text-blue-700 cursor-pointer'
+            : 'eng-btn rounded-md border border-slate-200 bg-white px-2 py-1 tech-mono text-[11px] font-medium text-slate-700 hover:border-blue-300 cursor-pointer';
         });
         applyFilters();
       });
     });
 
     document.querySelectorAll<HTMLButtonElement>('.copy-btn').forEach((btn) => {
-      btn.addEventListener('click', async () => {
+      btn.addEventListener('click', async (e) => {
+        e.preventDefault();
+        e.stopPropagation();
         const text = btn.dataset.copy || '';
         try {
           await navigator.clipboard.writeText(text);
           const lbl = btn.querySelector('.copy-label');
           if (lbl) {
             const orig = lbl.textContent;
-            lbl.textContent = 'Скопировано!';
+            lbl.textContent = 'готово';
             lbl.classList.add('text-emerald-600');
             setTimeout(() => {
               lbl.textContent = orig;
               lbl.classList.remove('text-emerald-600');
-            }, 1400);
+            }, 1200);
           }
-        } catch {
-          // clipboard unavailable
-        }
+        } catch {}
       });
     });
+
+    // Open accordion when jumping to anchor hash
+    if (window.location.hash) {
+      const target = document.querySelector(window.location.hash);
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    }
   </script>
 </BaseLayout>

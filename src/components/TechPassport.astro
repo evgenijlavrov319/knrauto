@@ -1,0 +1,32 @@
+---
+import type { CarModelData } from '../types/car';
+
+interface Props {
+  car: CarModelData;
+}
+
+const { car } = Astro.props;
+const specs = car.techSpecs ?? [
+  { label: 'Клиренс', value: `${car.groundClearanceMm} мм` },
+  { label: 'Топливный бак', value: `${car.tankVolumeL} л` },
+  { label: 'Двигатели', value: car.engines.map((e) => e.code).join(' / ') },
+];
+---
+
+<aside class="rounded-xl border border-slate-200 bg-white shadow-xs lg:sticky lg:top-28">
+  <div class="flex items-center justify-between border-b border-slate-200 px-4 py-3">
+    <h2 class="text-xs font-bold uppercase tracking-wider text-slate-900">Технический паспорт</h2>
+    <span class="rounded bg-slate-100 px-1.5 py-0.5 tech-mono text-[10px] font-medium text-slate-500">{specs.length} парам.</span>
+  </div>
+  <dl class="divide-y divide-slate-100 text-xs">
+    {specs.map((row) => (
+      <div class="flex items-start justify-between gap-3 px-4 py-2">
+        <dt class="text-slate-500 shrink-0">{row.label}</dt>
+        <dd class="tech-mono font-semibold text-slate-900 text-right">{row.value}</dd>
+      </div>
+    ))}
+  </dl>
+  <div class="border-t border-slate-100 bg-slate-50/70 px-4 py-2.5 text-[11px] text-slate-500 rounded-b-xl">
+    Сверяйте модификацию и ревизию деталей по VIN. Обновлено: <span class="tech-mono text-slate-700">{car.updatedAt}</span>
+  </div>
+</aside>

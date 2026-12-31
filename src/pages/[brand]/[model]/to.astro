@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import ModelNav from '../../../components/ModelNav.astro';
+import TechPassport from '../../../components/TechPassport.astro';
 import { ALL_MODELS } from '../../../data/registry';
 import { formatRub } from '../../../utils/affiliate';
 import type { CarModelData } from '../../../types/car';
@@ -17,7 +18,6 @@ const { car } = Astro.props as { car: CarModelData };
 const base = `/${car.brand.slug}/${car.slug}/`;
 const fullName = `${car.brand.name} ${car.name}`;
 
-// Lookup maps for interactive TO calculator
 const consumablePriceMap = Object.fromEntries(
   car.consumables.map((c) => {
     const optimalAnalog = c.analogs.find((a) => a.tier === 'optimal') || c.analogs[0];
@@ -52,10 +52,10 @@ const actionLabels: Record<string, { text: string; cls: string }> = {
 };
 ---
 
-<BaseLayout title={car.seo.to.title} description={car.seo.to.description}>
+<BaseLayout title={car.seo.to.title} description={car.seo.to.description} currentModelPath={base}>
   <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="to" />
 
-  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
     <Breadcrumbs
       items={[
         { label: 'Главная', href: '/' },
@@ -64,240 +64,345 @@ const actionLabels: Record<string, { text: string; cls: string }> = {
       ]}
     />
 
-    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-      Регламент ТО {fullName} и калькулятор стоимости
-    </h1>
-    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
-      Актуальная сетка обслуживания по пробегу (от 5 000 до 60 000 км). Выберите нужное ТО, тип запчастей и сервис — калькулятор сразу покажет ориентировочную смету и экономию.
-    </p>
-
-    <!-- Interactive TO Cost Calculator -->
-    <section class="mt-6 rounded-2xl border-2 border-blue-200 bg-white p-5 sm:p-6 shadow-sm" aria-labelledby="calc-heading">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <h2 id="calc-heading" class="text-lg font-bold text-slate-900">Калькулятор стоимости ТО</h2>
-        <span class="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">Ориентировочные цены РФ</span>
-      </div>
-
-      <div class="mt-4 grid gap-4 md:grid-cols-3">
-        <label class="block">
-          <span class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Выберите ТО</span>
-          <select id="calc-to-select" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm font-semibold text-slate-900">
-            {car.maintenance.map((step, i) => (
-              <option value={i} selected={step.code === 'ТО-1'}>
-                {step.code} — {step.mileageKm.toLocaleString('ru-RU')} км / {step.months} мес.
-              </option>
-            ))}
-          </select>
-        </label>
-
-        <fieldset>
-          <legend class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Запчасти и жидкости</legend>
-          <div class="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-100 p-1">
-            <button type="button" data-parts="oem" class="parts-toggle rounded-lg py-2 text-xs sm:text-sm font-semibold cursor-pointer transition bg-white text-blue-700 shadow-sm">
-              Оригинал
-            </button>
-            <button type="button" data-parts="analog" class="parts-toggle rounded-lg py-2 text-xs sm:text-sm font-semibold cursor-pointer transition text-slate-600 hover:text-slate-900">
-              Аналоги
-            </button>
+    <div class="grid gap-5 lg:grid-cols-12">
+      <!-- Left Main Column -->
+      <div class="min-w-0 space-y-5 lg:col-span-8">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+              Регламент ТО {fullName}
+            </h1>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600">
+              Отметьте выполненные работы, сравните смету (оригинал / аналоги) или скачайте чек-лист выбранного ТО в CSV.
+            </p>
           </div>
-        </fieldset>
-
-        <fieldset>
-          <legend class="mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-500">Где обслуживать</legend>
-          <div class="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-100 p-1">
-            <button type="button" data-service="dealer" class="service-toggle rounded-lg py-2 text-xs sm:text-sm font-semibold cursor-pointer transition bg-white text-blue-700 shadow-sm">
-              Дилер
-            </button>
-            <button type="button" data-service="independent" class="service-toggle rounded-lg py-2 text-xs sm:text-sm font-semibold cursor-pointer transition text-slate-600 hover:text-slate-900">
-              Профильный
-            </button>
-          </div>
-        </fieldset>
-      </div>
-
-      <div class="mt-5 grid gap-4 border-t border-slate-100 pt-5 lg:grid-cols-12">
-        <div class="lg:col-span-7">
-          <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Состав сметы</p>
-          <ul id="calc-breakdown" class="mt-2.5 space-y-2 text-sm"></ul>
-        </div>
-        <div class="flex flex-col justify-between rounded-xl bg-slate-50 p-4 lg:col-span-5">
-          <div class="space-y-2 text-sm">
-            <div class="flex justify-between text-slate-600">
-              <span>Запчасти и жидкости:</span>
-              <strong id="calc-parts-sum" class="text-slate-900">0 ₽</strong>
-            </div>
-            <div class="flex justify-between text-slate-600">
-              <span>Работы сервиса:</span>
-              <strong id="calc-work-sum" class="text-slate-900">0 ₽</strong>
-            </div>
-            <div class="flex items-baseline justify-between border-t border-slate-200 pt-2.5">
-              <span class="font-semibold text-slate-900">Итого примерно:</span>
-              <span id="calc-total-sum" class="text-2xl font-extrabold text-blue-700">0 ₽</span>
-            </div>
-          </div>
-          <p id="calc-saving-note" class="mt-3 rounded-lg bg-emerald-50 px-3 py-2 text-xs font-medium text-emerald-800"></p>
-          <a
-            href={`${base}rashodniki/`}
-            class="mt-3 inline-flex w-full items-center justify-center rounded-xl bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition"
+          <button
+            id="export-csv-btn"
+            type="button"
+            class="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-800 hover:border-blue-400 hover:text-blue-700 transition cursor-pointer"
           >
-            Подобрать артикулы и аналоги →
-          </a>
+            <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Скачать чек-лист (CSV)
+          </button>
         </div>
-      </div>
-    </section>
 
-    <!-- Maintenance Schedule Table / Cards -->
-    <section class="mt-8 space-y-4">
-      <h2 class="text-xl font-bold text-slate-900">Полный график регламентных работ</h2>
-      {car.maintenance.map((step) => (
-        <article id={step.code.toLowerCase()} class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm scroll-mt-32">
-          <div class="flex flex-wrap items-start justify-between gap-3">
+        <!-- TO Interval Pills -->
+        <div class="no-scrollbar flex gap-1.5 overflow-x-auto pb-1" role="tablist" aria-label="Интервалы ТО">
+          {car.maintenance.map((step, i) => (
+            <button
+              type="button"
+              data-to-index={i}
+              class:list={[
+                'to-pill shrink-0 rounded-xl border px-3 py-2 text-left transition cursor-pointer',
+                step.code === 'ТО-1'
+                  ? 'border-blue-600 bg-blue-50/60 ring-1 ring-blue-600/20'
+                  : 'border-slate-200 bg-white hover:border-slate-300',
+              ]}
+            >
+              <div class="flex items-center justify-between gap-3">
+                <span class="text-xs font-bold text-slate-900">{step.code}</span>
+                <span class="to-pill-progress tech-mono text-[10px] font-semibold text-slate-500">0/{step.tasks.length}</span>
+              </div>
+              <p class="mt-0.5 tech-mono text-[10px] text-slate-500">{step.mileageKm.toLocaleString('ru-RU')} км</p>
+            </button>
+          ))}
+        </div>
+
+        <!-- Interactive Checklist & Cost Calculator Card -->
+        <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+          <div class="flex flex-col gap-3 border-b border-slate-200 bg-slate-50/70 p-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <div class="flex flex-wrap items-center gap-2">
-                <span class="rounded-lg bg-blue-600 px-2.5 py-1 text-xs font-bold text-white">{step.code}</span>
-                <span class="text-sm font-bold text-slate-900">{step.mileageKm.toLocaleString('ru-RU')} км</span>
-                <span class="text-xs text-slate-500">или {step.months} мес.</span>
+                <span id="active-to-badge" class="rounded bg-blue-600 px-2 py-0.5 text-xs font-bold text-white">ТО-1</span>
+                <span id="active-to-mileage" class="tech-mono text-xs font-bold text-slate-900">10 000 км</span>
+                <span id="active-to-months" class="tech-mono text-xs text-slate-500">/ 12 мес.</span>
               </div>
-              <h3 class="mt-2 text-lg font-bold text-slate-900">{step.title}</h3>
-              <p class="mt-1 text-sm text-slate-600">{step.description}</p>
+              <h2 id="active-to-title" class="mt-1 text-base font-bold text-slate-900">Базовое ежегодное ТО</h2>
             </div>
-            <div class="text-right text-xs text-slate-500">
-              <p>Работа (дилер): <strong class="text-slate-800">{formatRub(step.estimatedDealerWorkRub)}</strong></p>
-              <p class="mt-0.5">Работа (сервис): <strong class="text-slate-800">{formatRub(step.estimatedIndependentWorkRub)}</strong></p>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 text-[11px] font-semibold">
+                <button type="button" data-parts="oem" class="parts-toggle rounded-md px-2.5 py-1 bg-blue-600 text-white cursor-pointer">Оригинал</button>
+                <button type="button" data-parts="analog" class="parts-toggle rounded-md px-2.5 py-1 text-slate-600 hover:text-slate-900 cursor-pointer">Аналоги</button>
+              </div>
+              <div class="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 text-[11px] font-semibold">
+                <button type="button" data-service="dealer" class="service-toggle rounded-md px-2.5 py-1 bg-blue-600 text-white cursor-pointer">Дилер</button>
+                <button type="button" data-service="independent" class="service-toggle rounded-md px-2.5 py-1 text-slate-600 hover:text-slate-900 cursor-pointer">Сервис</button>
+              </div>
             </div>
           </div>
 
-          <ul class="mt-4 divide-y divide-slate-100 border-t border-slate-100">
-            {step.tasks.map((task) => {
-              const badge = actionLabels[task.action] || actionLabels.check;
-              return (
-                <li class="flex flex-wrap items-center justify-between gap-2 py-2.5 text-sm">
-                  <div class="min-w-0">
-                    <span class="font-medium text-slate-800">{task.name}</span>
-                    {task.notes && <span class="ml-2 text-xs text-slate-500">({task.notes})</span>}
+          <!-- KPI Strip -->
+          <div class="grid grid-cols-2 divide-x divide-y divide-slate-100 border-b border-slate-200 sm:grid-cols-4 sm:divide-y-0">
+            <div class="px-4 py-3">
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Выполнено</p>
+              <p id="kpi-done" class="mt-0.5 tech-mono text-base font-bold text-slate-900">0 / 0</p>
+            </div>
+            <div class="px-4 py-3">
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Запчасти</p>
+              <p id="calc-parts-sum" class="mt-0.5 tech-mono text-base font-bold text-slate-900">0 ₽</p>
+            </div>
+            <div class="px-4 py-3">
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Работы</p>
+              <p id="calc-work-sum" class="mt-0.5 tech-mono text-base font-bold text-slate-900">0 ₽</p>
+            </div>
+            <div class="px-4 py-3 bg-blue-50/40">
+              <p class="text-[10px] font-semibold uppercase tracking-wider text-blue-700">Итого оценка</p>
+              <p id="calc-total-sum" class="mt-0.5 tech-mono text-base font-extrabold text-blue-700">0 ₽</p>
+            </div>
+          </div>
+
+          <!-- Checklist Rows -->
+          <ul id="active-checklist" class="divide-y divide-slate-100"></ul>
+
+          <!-- Saving Note Footer -->
+          <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 bg-slate-50/60 px-4 py-3 text-xs">
+            <p id="calc-saving-note" class="font-medium text-emerald-700"></p>
+            <a href={`${base}rashodniki/`} class="font-semibold text-blue-600 hover:underline whitespace-nowrap">Подобрать артикулы ↗</a>
+          </div>
+        </section>
+
+        <!-- Full Schedule Table (for pSEO & full print overview) -->
+        <section class="space-y-3">
+          <h2 class="text-sm font-bold uppercase tracking-wider text-slate-500">Полный график ТО ({car.maintenance[0]?.code} — {car.maintenance[car.maintenance.length - 1]?.code})</h2>
+          {car.maintenance.map((step) => (
+            <article id={step.code.toLowerCase()} class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs scroll-mt-32">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="rounded bg-slate-900 px-2 py-0.5 text-[11px] font-bold text-white">{step.code}</span>
+                    <span class="tech-mono text-xs font-bold text-slate-900">{step.mileageKm.toLocaleString('ru-RU')} км</span>
+                    <span class="tech-mono text-[11px] text-slate-500">/ {step.months} мес.</span>
+                    <h3 class="text-sm font-bold text-slate-900">{step.title}</h3>
                   </div>
-                  <div class="flex items-center gap-2">
-                    {task.consumableId && (
-                      <a href={`${base}rashodniki/#${task.consumableId}`} class="text-xs font-medium text-blue-600 hover:underline">
-                        Артикул
-                      </a>
-                    )}
-                    {task.fluidId && (
-                      <a href={`${base}maslo/#${task.fluidId}`} class="text-xs font-medium text-blue-600 hover:underline">
-                        Объём
-                      </a>
-                    )}
-                    <span class={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ring-1 ring-inset ${badge.cls}`}>
-                      {badge.text}
-                    </span>
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-        </article>
-      ))}
-    </section>
+                  <p class="mt-1 text-xs text-slate-600">{step.description}</p>
+                </div>
+                <div class="text-right tech-mono text-[11px] text-slate-500 shrink-0">
+                  <p>Дилер: <strong class="text-slate-800">{formatRub(step.estimatedDealerWorkRub)}</strong></p>
+                  <p>Сервис: <strong class="text-slate-800">{formatRub(step.estimatedIndependentWorkRub)}</strong></p>
+                </div>
+              </div>
+              <ul class="mt-3 divide-y divide-slate-100 border-t border-slate-100">
+                {step.tasks.map((task) => {
+                  const badge = actionLabels[task.action] || actionLabels.check;
+                  return (
+                    <li class="flex flex-wrap items-center justify-between gap-2 py-1.5 text-xs">
+                      <span class="text-slate-800 font-medium">{task.name}</span>
+                      <div class="flex items-center gap-2">
+                        {task.consumableId && <a href={`${base}rashodniki/#${task.consumableId}`} class="text-blue-600 hover:underline">OEM ↗</a>}
+                        {task.fluidId && <a href={`${base}maslo/#${task.fluidId}`} class="text-blue-600 hover:underline">Объём ↗</a>}
+                        <span class={`rounded px-1.5 py-0.5 text-[10px] font-semibold ring-1 ring-inset ${badge.cls}`}>{badge.text}</span>
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </article>
+          ))}
+        </section>
+      </div>
+
+      <!-- Right Sidebar: Tech Passport -->
+      <div class="lg:col-span-4">
+        <TechPassport car={car} />
+      </div>
+    </div>
   </div>
 
-  <script define:vars={{ maintenanceData: car.maintenance, consumablePriceMap, fluidPriceMap }}>
+  <script define:vars={{ maintenanceData: car.maintenance, consumablePriceMap, fluidPriceMap, basePath: base, modelFileSlug: `${car.brand.slug}-${car.slug}` }}>
+    const STORAGE_KEY = `knrauto_to_checks_${modelFileSlug}`;
+    let checks = {};
+    try {
+      checks = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch {
+      checks = {};
+    }
+
+    let activeIdx = Math.max(0, maintenanceData.findIndex((s) => s.code === 'ТО-1'));
     let partsMode = 'oem';
     let serviceMode = 'dealer';
 
-    const selectEl = document.getElementById('calc-to-select');
-    const breakdownEl = document.getElementById('calc-breakdown');
+    const fmt = (n) => `${Math.round(n).toLocaleString('ru-RU')} ₽`;
+    const badgeEl = document.getElementById('active-to-badge');
+    const mileageEl = document.getElementById('active-to-mileage');
+    const monthsEl = document.getElementById('active-to-months');
+    const titleEl = document.getElementById('active-to-title');
+    const checklistEl = document.getElementById('active-checklist');
+    const kpiDoneEl = document.getElementById('kpi-done');
     const partsSumEl = document.getElementById('calc-parts-sum');
     const workSumEl = document.getElementById('calc-work-sum');
     const totalSumEl = document.getElementById('calc-total-sum');
     const savingNoteEl = document.getElementById('calc-saving-note');
 
-    const fmt = (n) => `${Math.round(n).toLocaleString('ru-RU')} ₽`;
+    const actionMeta = {
+      replace: { text: 'Замена', cls: 'bg-blue-50 text-blue-700 ring-blue-200' },
+      check: { text: 'Проверка', cls: 'bg-slate-100 text-slate-700 ring-slate-200' },
+      service: { text: 'Профилактика', cls: 'bg-amber-50 text-amber-800 ring-amber-200' },
+    };
 
-    function computeFor(step, pMode, sMode) {
-      let parts = 0;
-      const lines = [];
-      for (const task of step.tasks) {
-        if (task.action !== 'replace') continue;
-        if (task.consumableId && consumablePriceMap[task.consumableId]) {
-          const item = consumablePriceMap[task.consumableId];
-          const price = pMode === 'oem' ? item.oemPrice : item.analogPrice;
-          parts += price;
-          lines.push({
-            label: item.name,
-            sub: pMode === 'oem' ? `OEM ${item.oemNumber}` : `Аналог: ${item.analogLabel}`,
-            price,
-          });
-        } else if (task.fluidId && fluidPriceMap[task.fluidId]) {
-          const fl = fluidPriceMap[task.fluidId];
-          const price = pMode === 'oem' ? fl.oemPrice : fl.analogPrice;
-          parts += price;
-          lines.push({
-            label: fl.name,
-            sub: pMode === 'oem' ? 'Дилерский разлив / оригинал' : 'Качественный бренд-аналог',
-            price,
-          });
-        }
+    function saveChecks() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(checks));
+      } catch {}
+    }
+
+    function taskCost(task, pMode) {
+      if (task.action !== 'replace') return 0;
+      if (task.consumableId && consumablePriceMap[task.consumableId]) {
+        return pMode === 'oem' ? consumablePriceMap[task.consumableId].oemPrice : consumablePriceMap[task.consumableId].analogPrice;
       }
+      if (task.fluidId && fluidPriceMap[task.fluidId]) {
+        return pMode === 'oem' ? fluidPriceMap[task.fluidId].oemPrice : fluidPriceMap[task.fluidId].analogPrice;
+      }
+      return 0;
+    }
+
+    function calcStep(step, pMode, sMode) {
+      const parts = step.tasks.reduce((sum, t) => sum + taskCost(t, pMode), 0);
       const work = sMode === 'dealer' ? step.estimatedDealerWorkRub : step.estimatedIndependentWorkRub;
-      return { parts, work, total: parts + work, lines };
+      return { parts, work, total: parts + work };
+    }
+
+    function updatePills() {
+      document.querySelectorAll('.to-pill').forEach((btn) => {
+        const idx = Number(btn.getAttribute('data-to-index'));
+        const step = maintenanceData[idx];
+        const done = step.tasks.filter((_, ti) => checks[`${step.code}:${ti}`]).length;
+        const prog = btn.querySelector('.to-pill-progress');
+        if (prog) prog.textContent = `${done}/${step.tasks.length}`;
+        const active = idx === activeIdx;
+        btn.className = active
+          ? 'to-pill shrink-0 rounded-xl border border-blue-600 bg-blue-50/70 ring-1 ring-blue-600/20 px-3 py-2 text-left transition cursor-pointer'
+          : 'to-pill shrink-0 rounded-xl border border-slate-200 bg-white hover:border-slate-300 px-3 py-2 text-left transition cursor-pointer';
+      });
     }
 
     function render() {
-      const idx = Number(selectEl.value || 0);
-      const step = maintenanceData[idx] || maintenanceData[0];
-      const current = computeFor(step, partsMode, serviceMode);
-      const maxCase = computeFor(step, 'oem', 'dealer');
+      const step = maintenanceData[activeIdx] || maintenanceData[0];
+      badgeEl.textContent = step.code;
+      mileageEl.textContent = `${step.mileageKm.toLocaleString('ru-RU')} км`;
+      monthsEl.textContent = `/ ${step.months} мес.`;
+      titleEl.textContent = step.title;
 
-      breakdownEl.innerHTML = current.lines
-        .map(
-          (l) => `
-          <li class="flex items-start justify-between gap-3 rounded-lg bg-slate-50 px-3 py-2">
-            <div>
-              <p class="font-medium text-slate-900">${l.label}</p>
-              <p class="text-xs text-slate-500">${l.sub}</p>
-            </div>
-            <span class="shrink-0 font-semibold text-slate-900">${fmt(l.price)}</span>
-          </li>`
-        )
+      const cur = calcStep(step, partsMode, serviceMode);
+      const maxCase = calcStep(step, 'oem', 'dealer');
+
+      partsSumEl.textContent = fmt(cur.parts);
+      workSumEl.textContent = fmt(cur.work);
+      totalSumEl.textContent = fmt(cur.total);
+
+      const diff = maxCase.total - cur.total;
+      if (diff > 0) {
+        const pct = Math.round((diff / maxCase.total) * 100);
+        savingNoteEl.textContent = `Экономия ${fmt(diff)} (-${pct}%) относительно дилера на оригинале.`;
+        savingNoteEl.className = 'font-semibold text-emerald-700';
+      } else {
+        savingNoteEl.textContent = 'Переключите «Аналоги» или «Сервис», чтобы посчитать экономию.';
+        savingNoteEl.className = 'font-medium text-slate-500';
+      }
+
+      let doneCount = 0;
+      checklistEl.innerHTML = step.tasks
+        .map((task, ti) => {
+          const key = `${step.code}:${ti}`;
+          const isChecked = !!checks[key];
+          if (isChecked) doneCount++;
+          const meta = actionMeta[task.action] || actionMeta.check;
+          const price = taskCost(task, partsMode);
+          const link = task.consumableId
+            ? `<a href="${basePath}rashodniki/#${task.consumableId}" class="text-[11px] font-semibold text-blue-600 hover:underline whitespace-nowrap">Артикул ↗</a>`
+            : task.fluidId
+            ? `<a href="${basePath}maslo/#${task.fluidId}" class="text-[11px] font-semibold text-blue-600 hover:underline whitespace-nowrap">Масло ↗</a>`
+            : '';
+          return `
+            <li class="flex items-start gap-3 px-4 py-3 ${isChecked ? 'bg-slate-50/80' : 'hover:bg-slate-50/40'}">
+              <input type="checkbox" data-check-key="${key}" ${isChecked ? 'checked' : ''} class="task-check mt-0.5 h-4 w-4 rounded border-slate-300 accent-blue-600 cursor-pointer shrink-0" />
+              <div class="min-w-0 flex-1">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="text-xs sm:text-sm font-medium ${isChecked ? 'line-through text-slate-400' : 'text-slate-900'}">${task.name}</span>
+                  <span class="rounded px-1.5 py-0.5 text-[10px] font-semibold ring-1 ring-inset ${meta.cls}">${meta.text}</span>
+                </div>
+                ${task.notes ? `<p class="mt-0.5 text-[11px] text-slate-500">${task.notes}</p>` : ''}
+              </div>
+              <div class="flex shrink-0 flex-col items-end gap-0.5">
+                ${price > 0 ? `<span class="tech-mono text-xs font-bold text-slate-900">~${fmt(price)}</span>` : '<span class="tech-mono text-[11px] text-slate-400">—</span>'}
+                ${link}
+              </div>
+            </li>`;
+        })
         .join('');
 
-      partsSumEl.textContent = fmt(current.parts);
-      workSumEl.textContent = fmt(current.work);
-      totalSumEl.textContent = fmt(current.total);
+      kpiDoneEl.textContent = `${doneCount} / ${step.tasks.length}`;
 
-      const diff = maxCase.total - current.total;
-      if (diff > 0) {
-        savingNoteEl.textContent = `Экономия примерно ${fmt(diff)} по сравнению с дилером на оригинале.`;
-        savingNoteEl.classList.remove('hidden');
-      } else {
-        savingNoteEl.textContent = 'Совет: переключитесь на «Аналоги» и «Профильный», чтобы увидеть потенциальную экономию.';
-        savingNoteEl.classList.remove('hidden');
-      }
+      checklistEl.querySelectorAll('.task-check').forEach((cb) => {
+        cb.addEventListener('change', (e) => {
+          const k = e.target.getAttribute('data-check-key');
+          checks[k] = e.target.checked;
+          saveChecks();
+          render();
+        });
+      });
+
+      updatePills();
     }
 
-    function setActiveToggle(selector, activeVal, attr) {
+    function updateToggle(selector, activeVal, attr) {
       document.querySelectorAll(selector).forEach((btn) => {
-        const isActive = btn.getAttribute(attr) === activeVal;
-        btn.className = `${selector.slice(1)} rounded-lg py-2 text-xs sm:text-sm font-semibold cursor-pointer transition ${
-          isActive ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'
+        const on = btn.getAttribute(attr) === activeVal;
+        btn.className = `${selector.slice(1)} rounded-md px-2.5 py-1 cursor-pointer ${
+          on ? 'bg-blue-600 text-white' : 'text-slate-600 hover:text-slate-900'
         }`;
       });
     }
 
-    selectEl?.addEventListener('change', render);
-    document.querySelectorAll('.parts-toggle').forEach((btn) => {
+    document.querySelectorAll('.to-pill').forEach((btn) => {
       btn.addEventListener('click', () => {
-        partsMode = btn.getAttribute('data-parts') || 'oem';
-        setActiveToggle('.parts-toggle', partsMode, 'data-parts');
+        activeIdx = Number(btn.getAttribute('data-to-index'));
         render();
       });
     });
+
+    document.querySelectorAll('.parts-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        partsMode = btn.getAttribute('data-parts') || 'oem';
+        updateToggle('.parts-toggle', partsMode, 'data-parts');
+        render();
+      });
+    });
+
     document.querySelectorAll('.service-toggle').forEach((btn) => {
       btn.addEventListener('click', () => {
         serviceMode = btn.getAttribute('data-service') || 'dealer';
-        setActiveToggle('.service-toggle', serviceMode, 'data-service');
+        updateToggle('.service-toggle', serviceMode, 'data-service');
         render();
       });
+    });
+
+    document.getElementById('export-csv-btn')?.addEventListener('click', () => {
+      const step = maintenanceData[activeIdx] || maintenanceData[0];
+      const cur = calcStep(step, partsMode, serviceMode);
+      const header = ['Работа', 'Тип', 'Статус', 'Артикул / ориентир', `Цена (${partsMode === 'oem' ? 'Оригинал' : 'Аналог'}), ₽`, 'Примечание'];
+      const rows = step.tasks.map((t, ti) => {
+        const done = checks[`${step.code}:${ti}`] ? 'Выполнено' : 'Не выполнено';
+        const sku = t.consumableId && consumablePriceMap[t.consumableId]
+          ? (partsMode === 'oem' ? consumablePriceMap[t.consumableId].oemNumber : consumablePriceMap[t.consumableId].analogLabel)
+          : '';
+        const price = taskCost(t, partsMode);
+        return [t.name, actionMeta[t.action]?.text || t.action, done, sku, price || '', t.notes || ''];
+      });
+      rows.push(['Работы сервиса', serviceMode === 'dealer' ? 'Дилер' : 'Профильный', '', '', cur.work, '']);
+      rows.push(['ИТОГО ОЦЕНКА', step.code, '', '', cur.total, '']);
+      const csvCell = (v) => `"${String(v).replace(/"/g, '""')}"`;
+      const csv = '\uFEFF' + [header, ...rows].map((r) => r.map(csvCell).join(';')).join('\r\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${modelFileSlug}-${step.code.toLowerCase()}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
     });
 
     render();

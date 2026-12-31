@@ -18,6 +18,21 @@
   "assembly": "РФ (завод «Хавейл Мотор Мануфэкчуринг Рус», Тульская обл.)",
   "groundClearanceMm": 190,
   "tankVolumeL": 55,
+  "techSpecs": [
+    { "label": "Двигатели", "value": "GW4G15K (143) / GW4B15D (150)" },
+    { "label": "Коробка передач", "value": "6MT / 7DCT (мокрый робот)" },
+    { "label": "Масло ДВС", "value": "0W-20 API SP (4.0 / 4.3 л)" },
+    { "label": "Свечной зазор", "value": "0.8–0.9 мм" },
+    { "label": "Момент колёс", "value": "120 Н·м" },
+    { "label": "Разболтовка", "value": "5×114.3, ЦО 66.6 мм" },
+    { "label": "Шины (штатные)", "value": "225/55 R18 (215/60 R17)" },
+    { "label": "Давление в шинах", "value": "2.3 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 400 мм (Pinch Tab)" },
+    { "label": "АКБ", "value": "60–65 А·ч (обратная полярность)" },
+    { "label": "Антифриз", "value": "G12+ OAT (7.5–8.0 л)" },
+    { "label": "Клиренс", "value": "190 мм" },
+    { "label": "Топливный бак", "value": "55 л" }
+  ],
   "seo": {
     "overview": {
       "title": "Haval Jolion (2021–2026): ТО, расходники, масла, предохранители и ошибки",
@@ -352,6 +367,11 @@
       "oemNumber": "LUKOIL-GEN-0W20",
       "approxPriceRub": 4200,
       "recommendedBrands": ["LUKOIL Genesis Armortech CN / JP 0W-20", "ZIC Zero 20 0W-20", "S-Oil 7 Red #9 SP 0W-20", "Rolf Ultra 0W-20 C5"],
+      "recommendedProducts": [
+        { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 },
+        { "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 },
+        { "brand": "S-Oil", "name": "7 Red #9 SP 0W-20 (4 л)", "sku": "E108280", "approxPriceRub": 3100 }
+      ],
       "notes": "Для двигателя GW4B15D (150 л.с., прямой впрыск) обязателен стандарт API SP — он снижает риск преждевременного воспламенения (LSPI). При городской езде с пробками сокращайте интервал до 7 500 км."
     },
     {
@@ -367,6 +387,11 @@
       "oemNumber": "DCTF-GW-4L",
       "approxPriceRub": 7800,
       "recommendedBrands": ["TotalEnergies Fluidmatic DCT MV", "Ravenol DCT/DSG Getriebe Fluid", "ZIC DCTF Multi", "Lukoil DCTF"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "DCTF Multi (4 л)", "sku": "162665", "approxPriceRub": 4600 },
+        { "brand": "LUKOIL", "name": "DCTF (4 л)", "sku": "3689578", "approxPriceRub": 4200 },
+        { "brand": "Ravenol", "name": "DCT/DSG Getriebe Fluid (4 л)", "sku": "1211108-004", "approxPriceRub": 7400 }
+      ],
       "notes": "Дилерский регламент допускает больший интервал, но на практике в условиях РФ масло лучше менять каждые 40 000–50 000 км вместе с фильтром тонкой очистки."
     },
     {
@@ -381,6 +406,10 @@
       "compatibleEngines": ["gw4g15k"],
       "approxPriceRub": 2400,
       "recommendedBrands": ["ZIC GFT 75W-90", "Castrol Transmax Manual", "Lukoil Gear GL-4 75W-90"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "GFT 75W-90 GL-4/5 (1 л)", "sku": "132629", "approxPriceRub": 1050 },
+        { "brand": "LUKOIL", "name": "Gear GL-4 75W-90 (1 л)", "sku": "19532", "approxPriceRub": 780 }
+      ],
       "notes": "Только для версий с механической коробкой передач (2WD 143 л.с.)."
     },
     {
@@ -395,6 +424,10 @@
       "compatibleEngines": ["all"],
       "approxPriceRub": 2800,
       "recommendedBrands": ["Coolstream NRC / Premium", "Sintec Lux G12+", "Felix Carbox G12+"],
+      "recommendedProducts": [
+        { "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 },
+        { "brand": "Sintec", "name": "Lux G12+ (5 кг)", "sku": "800426", "approxPriceRub": 1150 }
+      ],
       "notes": "Цвет с завода обычно красный/розовый или зелёный (в зависимости от партии на заводе) — не смешивайте силикатный G11 и карбоксилатный G12+."
     },
     {
@@ -409,6 +442,11 @@
       "compatibleEngines": ["all"],
       "approxPriceRub": 950,
       "recommendedBrands": ["ATE SL.6", "TRW PFB401", "Rosdot 6"],
+      "recommendedProducts": [
+        { "brand": "ATE", "name": "SL.6 DOT-4 Class 6 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 },
+        { "brand": "TRW", "name": "PFB401 DOT-4 (1 л)", "sku": "PFB401", "approxPriceRub": 1050 },
+        { "brand": "Rosdot", "name": "6 Class 6 (0.91 кг)", "sku": "430140004", "approxPriceRub": 590 }
+      ],
       "notes": "Для корректной работы ABS/ESP зимой предпочтительно использовать низковязкую DOT-4 Class 6."
     },
     {
@@ -423,6 +461,11 @@
       "compatibleEngines": ["gw4b15d"],
       "approxPriceRub": 3900,
       "recommendedBrands": ["BorgWarner / Haldex Original G060175A2", "Ravenol AWD-H Fluid", "Febi 101172"],
+      "recommendedProducts": [
+        { "brand": "VAG / Haldex", "name": "G060175A2 (0.85 л)", "sku": "G060175A2", "approxPriceRub": 4200 },
+        { "brand": "Febi", "name": "101172 AWD-H (0.85 л)", "sku": "101172", "approxPriceRub": 2650 },
+        { "brand": "Ravenol", "name": "AWD-H Fluid (1 л)", "sku": "1211139-001", "approxPriceRub": 3450 }
+      ],
       "notes": "При замене обязательно снимайте электронасос и промывайте защитную сетку от продуктов износа фрикционов."
     }
   ],
@@ -434,21 +477,21 @@
       "accessTip": "Откройте крышку в нижней части торпедо слева от руля, потяните край на себя. Для извлечения используйте пинцет из подкапотного блока.",
       "imageNote": "Схема ориентирована так же, как маркировка на обратной стороне пластиковой крышки (ряды F1–F42).",
       "fuses": [
-        { "slot": "IF02", "amperage": "10A", "type": "micro", "consumer": "Диагностический разъём OBD-II", "notes": "Постоянное питание +12В" },
-        { "slot": "IF05", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В / прикуриватель (передняя консоль)", "notes": "Частая причина перегорания — дешёвые компрессоры" },
-        { "slot": "IF06", "amperage": "10A", "type": "micro", "consumer": "USB-разъёмы зарядки (передние и задние)" },
-        { "slot": "IF09", "amperage": "20A", "type": "micro", "consumer": "Обогрев передних сидений" },
-        { "slot": "IF10", "amperage": "20A", "type": "micro", "consumer": "Обогрев задних сидений (в старших комплектациях)" },
-        { "slot": "IF12", "amperage": "15A", "type": "micro", "consumer": "Обогрев рулевого колеса" },
-        { "slot": "IF15", "amperage": "10A", "type": "micro", "consumer": "Комбинация приборов (цифровая панель)" },
-        { "slot": "IF17", "amperage": "15A", "type": "micro", "consumer": "Мультимедийная система (ГУ 10.25\" / 12.3\")" },
-        { "slot": "IF21", "amperage": "15A", "type": "micro", "consumer": "Стеклоомыватель (насос лобового и заднего стекла)" },
-        { "slot": "IF24", "amperage": "25A", "type": "micro", "consumer": "Стеклоподъёмники (водительский и передний правый)" },
-        { "slot": "IF25", "amperage": "25A", "type": "micro", "consumer": "Стеклоподъёмники задние" },
-        { "slot": "IF28", "amperage": "10A", "type": "micro", "consumer": "Блок климат-контроля и датчики салона" },
-        { "slot": "IF31", "amperage": "10A", "type": "micro", "consumer": "Плафоны освещения салона, багажника и козырьков" },
-        { "slot": "IF34", "amperage": "15A", "type": "micro", "consumer": "Электропривод зеркал и повторители поворотников" },
-        { "slot": "IF38", "amperage": "10A", "type": "micro", "consumer": "Камеры кругового обзора 360° и парктроники" }
+        { "slot": "IF02", "amperage": "10A", "type": "micro", "consumer": "Диагностический разъём OBD-II", "symptom": "Сканер ELM327 не включается и не видит ЭБУ", "notes": "Постоянное питание +12В" },
+        { "slot": "IF05", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В / прикуриватель (передняя консоль)", "symptom": "Не работают зарядка, регистратор или компрессор", "notes": "Частая причина перегорания — дешёвые компрессоры" },
+        { "slot": "IF06", "amperage": "10A", "type": "micro", "consumer": "USB-разъёмы зарядки (передние и задние)", "symptom": "Нет питания на портах USB, не стартует CarPlay по кабелю" },
+        { "slot": "IF09", "amperage": "20A", "type": "micro", "consumer": "Обогрев передних сидений", "symptom": "Кнопки подогрева не включаются, кресла холодные" },
+        { "slot": "IF10", "amperage": "20A", "type": "micro", "consumer": "Обогрев задних сидений (в старших комплектациях)", "symptom": "Не греет задний диван" },
+        { "slot": "IF12", "amperage": "15A", "type": "micro", "consumer": "Обогрев рулевого колеса", "symptom": "Нет нагрева руля при активном индикаторе" },
+        { "slot": "IF15", "amperage": "10A", "type": "micro", "consumer": "Комбинация приборов (цифровая панель)", "symptom": "Чёрный экран приборки, не горят контрольные лампы" },
+        { "slot": "IF17", "amperage": "15A", "type": "micro", "consumer": "Мультимедийная система (ГУ 10.25\" / 12.3\")", "symptom": "Головное устройство не включается, нет звука" },
+        { "slot": "IF21", "amperage": "15A", "type": "micro", "consumer": "Стеклоомыватель (насос лобового и заднего стекла)", "symptom": "Дворники машут, но моторчик омывателя не жужжит" },
+        { "slot": "IF24", "amperage": "25A", "type": "micro", "consumer": "Стеклоподъёмники (водительский и передний правый)", "symptom": "Не опускаются передние стёкла" },
+        { "slot": "IF25", "amperage": "25A", "type": "micro", "consumer": "Стеклоподъёмники задние", "symptom": "Не работают задние стеклоподъёмники" },
+        { "slot": "IF28", "amperage": "10A", "type": "micro", "consumer": "Блок климат-контроля и датчики салона", "symptom": "Нет отклика климата, не дует печка/кондиционер" },
+        { "slot": "IF31", "amperage": "10A", "type": "micro", "consumer": "Плафоны освещения салона, багажника и козырьков", "symptom": "Не горит свет в салоне и багажнике" },
+        { "slot": "IF34", "amperage": "15A", "type": "micro", "consumer": "Электропривод зеркал и повторители поворотников", "symptom": "Не складываются и не регулируются боковые зеркала" },
+        { "slot": "IF38", "amperage": "10A", "type": "micro", "consumer": "Камеры кругового обзора 360° и парктроники", "symptom": "Чёрный экран камеры заднего вида, ошибка парктроников" }
       ]
     },
     {
@@ -458,22 +501,22 @@
       "accessTip": "Нажмите на две защёлки по бокам крышки и снимите её вертикально вверх. Внутри закреплён пластиковый пинцет и запасные предохранители.",
       "imageNote": "Крупные силовые предохранители (30A–60A) проверяйте только при снятой минусовой клемме АКБ.",
       "fuses": [
-        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор охлаждения радиатора (основной)" },
-        { "slot": "EF04", "amperage": "30A", "type": "maxi", "consumer": "Электрообогрев лобового стекла (левая половина)" },
-        { "slot": "EF05", "amperage": "30A", "type": "maxi", "consumer": "Электрообогрев лобового стекла (правая половина)" },
-        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос (бензонасос в баке)" },
-        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания двигателя" },
-        { "slot": "EF12", "amperage": "15A", "type": "micro", "consumer": "Форсунки и клапаны управления фазами" },
-        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)" },
-        { "slot": "EF17", "amperage": "15A", "type": "micro", "consumer": "Фара ближнего/дальнего света (левая, LED)" },
-        { "slot": "EF18", "amperage": "15A", "type": "micro", "consumer": "Фара ближнего/дальнего света (правая, LED)" },
-        { "slot": "EF21", "amperage": "15A", "type": "micro", "consumer": "Звуковой сигнал (клаксон)" },
-        { "slot": "EF23", "amperage": "30A", "type": "std", "consumer": "Обогрев заднего стекла и зеркал" },
-        { "slot": "EF26", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP (насос)" },
-        { "slot": "EF29", "amperage": "25A", "type": "micro", "consumer": "Муфта полного привода 4WD (блок управления)" },
-        { "slot": "EF32", "amperage": "20A", "type": "micro", "consumer": "Передний очиститель лобового стекла (дворники)" },
-        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле системы зажигания (IGN / Main)" },
-        { "slot": "R05", "amperage": "Relay", "type": "relay", "consumer": "Реле муфты компрессора кондиционера" }
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор охлаждения радиатора (основной)", "symptom": "Перегрев ДВС в пробках, вентилятор не крутится" },
+        { "slot": "EF04", "amperage": "30A", "type": "maxi", "consumer": "Электрообогрев лобового стекла (левая половина)", "symptom": "Не оттаивает водительская половина стекла" },
+        { "slot": "EF05", "amperage": "30A", "type": "maxi", "consumer": "Электрообогрев лобового стекла (правая половина)", "symptom": "Не оттаивает пассажирская половина стекла" },
+        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос (бензонасос в баке)", "symptom": "Стартер крутит, но мотор не заводится (нет давления топлива)" },
+        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания двигателя", "symptom": "Троение, нет искры, чек P0300–P0304" },
+        { "slot": "EF12", "amperage": "15A", "type": "micro", "consumer": "Форсунки и клапаны управления фазами", "symptom": "Двигатель глохнет или не запускается" },
+        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)", "symptom": "Гирлянда ошибок, потеря связи U0100, нет пуска" },
+        { "slot": "EF17", "amperage": "15A", "type": "micro", "consumer": "Фара ближнего/дальнего света (левая, LED)", "symptom": "Не горит левая передняя фара" },
+        { "slot": "EF18", "amperage": "15A", "type": "micro", "consumer": "Фара ближнего/дальнего света (правая, LED)", "symptom": "Не горит правая передняя фара" },
+        { "slot": "EF21", "amperage": "15A", "type": "micro", "consumer": "Звуковой сигнал (клаксон)", "symptom": "Нет звукового сигнала при нажатии на руль" },
+        { "slot": "EF23", "amperage": "30A", "type": "std", "consumer": "Обогрев заднего стекла и зеркал", "symptom": "Не греет заднее стекло и полотна зеркал" },
+        { "slot": "EF26", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP (насос)", "symptom": "Горят лампы ABS/ESP, колёса блокируются при торможении" },
+        { "slot": "EF29", "amperage": "25A", "type": "micro", "consumer": "Муфта полного привода 4WD (блок управления)", "symptom": "Ошибка 4WD, работает только передний привод" },
+        { "slot": "EF32", "amperage": "20A", "type": "micro", "consumer": "Передний очиститель лобового стекла (дворники)", "symptom": "Дворники остановились или не реагируют на рычаг" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле системы зажигания (IGN / Main)", "symptom": "Не включается зажигание и питание систем ДВС" },
+        { "slot": "R05", "amperage": "Relay", "type": "relay", "consumer": "Реле муфты компрессора кондиционера", "symptom": "Дует тёплый воздух, муфта компрессора не щёлкает" }
       ]
     }
   ],

@@ -71,6 +71,13 @@ export interface ConsumableItem {
   analogs: AnalogPart[];
 }
 
+export interface FluidProduct {
+  brand: string;
+  name: string;
+  sku: string;
+  approxPriceRub: number;
+}
+
 export interface FluidSpec {
   id: string;
   system: 'Двигатель' | 'Коробка передач' | 'Охлаждение' | 'Тормозная система' | 'Полный привод' | 'Омыватель';
@@ -84,6 +91,7 @@ export interface FluidSpec {
   oemNumber?: string;
   approxPriceRub: number;
   recommendedBrands: string[];
+  recommendedProducts?: FluidProduct[];
   notes?: string;
 }
 
@@ -92,6 +100,7 @@ export interface FuseItem {
   amperage: string; // e.g., "15A", "30A", "Relay"
   type: 'mini' | 'micro' | 'std' | 'relay' | 'maxi';
   consumer: string;
+  symptom?: string;
   notes?: string;
 }
 
@@ -153,6 +162,7 @@ export interface CarModelData {
   assembly: string;
   groundClearanceMm: number;
   tankVolumeL: number;
+  techSpecs?: { label: string; value: string }[];
   seo: {
     overview: SeoMeta;
     to: SeoMeta;

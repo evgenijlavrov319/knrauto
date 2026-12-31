@@ -16,21 +16,35 @@ const { car } = Astro.props as { car: CarModelData };
 const base = `/${car.brand.slug}/${car.slug}/`;
 const fullName = `${car.brand.name} ${car.name}`;
 
-const ampColor = (amp: string) => {
+const isoCellClass = (amp: string) => {
+  if (amp === 'Relay') return 'bg-slate-800 text-white border-slate-900';
+  if (amp === '10A') return 'bg-rose-500 text-white border-rose-600';
+  if (amp === '15A') return 'bg-blue-600 text-white border-blue-700';
+  if (amp === '20A') return 'bg-amber-400 text-slate-950 border-amber-500';
+  if (amp === '25A') return 'bg-slate-200 text-slate-900 border-slate-300';
+  if (amp === '30A') return 'bg-emerald-600 text-white border-emerald-700';
+  if (amp === '40A') return 'bg-orange-500 text-white border-orange-600';
+  return 'bg-purple-600 text-white border-purple-700';
+};
+
+const isoBadgeClass = (amp: string) => {
   if (amp === 'Relay') return 'bg-slate-800 text-white';
   if (amp === '10A') return 'bg-rose-100 text-rose-800';
   if (amp === '15A') return 'bg-blue-100 text-blue-800';
-  if (amp === '20A') return 'bg-amber-100 text-amber-800';
+  if (amp === '20A') return 'bg-amber-100 text-amber-900';
   if (amp === '25A') return 'bg-slate-200 text-slate-800';
   if (amp === '30A') return 'bg-emerald-100 text-emerald-800';
   return 'bg-orange-100 text-orange-800';
 };
+
+const ampOptions = ['all', '10A', '15A', '20A', '25A', '30A', '40A', 'Relay'];
+const firstFuse = car.fuseBoxes[0]?.fuses[0];
 ---
 
-<BaseLayout title={car.seo.predohraniteli.title} description={car.seo.predohraniteli.description}>
+<BaseLayout title={car.seo.predohraniteli.title} description={car.seo.predohraniteli.description} currentModelPath={base}>
   <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="predohraniteli" />
 
-  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6">
     <Breadcrumbs
       items={[
         { label: 'Главная', href: '/' },
@@ -39,146 +53,291 @@ const ampColor = (amp: string) => {
       ]}
     />
 
-    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
-      Предохранители и реле {fullName}
-    </h1>
-    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
-      Расположение блоков в салоне и под капотом с мгновенным поиском по потребителю (например, «прикуриватель», «обогрев», «омыватель», «фары», «бензонасос»).
-    </p>
+    <div class="flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Предохранители и реле {fullName}
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Нажмите на ячейку в интерактивной ISO-схеме, чтобы увидеть цепь и признак неисправности, либо ищите по слоту, амперажу или симптому.
+        </p>
+      </div>
+    </div>
 
-    <!-- Search + Box Switcher -->
-    <div class="mt-6 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-sm">
-      <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+    <!-- Search + Box Tabs + Amperage Pills -->
+    <div class="mt-4 space-y-2.5 rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+      <div class="flex flex-col gap-2.5 md:flex-row md:items-center md:justify-between">
         <div class="relative flex-1">
-          <svg class="pointer-events-none absolute left-3.5 top-3 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <svg class="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="11" cy="11" r="7" />
             <path d="m20 20-3.5-3.5" stroke-linecap="round" />
           </svg>
           <input
             id="fuse-search"
-            type="search"
-            placeholder="Поиск по потребителю или номеру (IF05, прикуриватель, ABS)..."
-            class="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white"
+            type="text"
+            placeholder="Поиск: IF05, прикуриватель, не греет руль, ABS, P0300..."
+            class="w-full rounded-lg border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white"
           />
         </div>
-
-        <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Выбор блока предохранителей">
-          <button type="button" data-box="all" class="box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs sm:text-sm font-semibold text-white cursor-pointer">
+        <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Выбор блока">
+          <button type="button" data-box="all" class="box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs font-semibold text-white cursor-pointer">
             Оба блока
           </button>
           {car.fuseBoxes.map((b) => (
-            <button type="button" data-box={b.id} class="box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
-              {b.id === 'cabin' ? 'Салон' : 'Подкапотка'} ({b.fuses.length})
+            <button type="button" data-box={b.id} class="box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
+              {b.id === 'cabin' ? 'Салон' : 'Подкапотка'} <span class="tech-mono opacity-70">{b.fuses.length}</span>
             </button>
           ))}
         </div>
       </div>
 
-      <!-- Color Legend -->
-      <div class="mt-3 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3 text-[11px]">
-        <span class="text-slate-500 font-medium">Цвета номиналов:</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-rose-100 text-rose-800">10A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-blue-100 text-blue-800">15A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-amber-100 text-amber-800">20A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-slate-200 text-slate-800">25A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-emerald-100 text-emerald-800">30A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-orange-100 text-orange-800">40A</span>
-        <span class="rounded px-2 py-0.5 font-bold bg-slate-800 text-white">Relay</span>
+      <div class="flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-2.5">
+        <span class="text-[11px] font-semibold text-slate-500 mr-1">Номинал (ISO 8820):</span>
+        {ampOptions.map((amp) => (
+          <button
+            type="button"
+            data-amp={amp}
+            class:list={[
+              'amp-btn rounded-md px-2 py-1 tech-mono text-[11px] font-bold cursor-pointer border transition',
+              amp === 'all'
+                ? 'border-blue-600 bg-blue-600 text-white'
+                : 'border-slate-200 bg-white text-slate-700 hover:border-slate-400',
+            ]}
+          >
+            {amp === 'all' ? 'Все' : amp}
+          </button>
+        ))}
       </div>
     </div>
 
-    <!-- Fuse Boxes -->
-    <div class="mt-6 space-y-6">
+    <!-- Interactive ISO Grid + Selected Fuse Detail Card -->
+    <section class="mt-4 grid gap-4 lg:grid-cols-12">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-8">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-slate-600">Интерактивная карта блоков (цвета ISO)</h2>
+          <span class="text-[11px] text-slate-400">Кликните по слоту</span>
+        </div>
+
+        <div class="space-y-4">
+          {car.fuseBoxes.map((box) => (
+            <div data-grid-box={box.id} class="fuse-grid-box">
+              <p class="mb-2 text-xs font-bold text-slate-800">{box.name}</p>
+              <div class="grid grid-cols-5 sm:grid-cols-8 gap-1.5">
+                {box.fuses.map((f, fi) => (
+                  <button
+                    type="button"
+                    data-slot={f.slot}
+                    data-amp={f.amperage}
+                    data-type={f.type}
+                    data-consumer={f.consumer}
+                    data-symptom={f.symptom || ''}
+                    data-notes={f.notes || ''}
+                    data-box-name={box.name}
+                    data-search={`${f.slot} ${f.amperage} ${f.consumer} ${f.symptom || ''} ${f.notes || ''}`.toLowerCase()}
+                    class:list={[
+                      'fuse-cell flex flex-col items-center justify-center rounded-lg border px-1 py-2 text-center shadow-2xs transition cursor-pointer hover:scale-[1.03] hover:ring-2 hover:ring-blue-400',
+                      isoCellClass(f.amperage),
+                      box.id === car.fuseBoxes[0].id && fi === 0 ? 'ring-2 ring-slate-900 ring-offset-1' : '',
+                    ]}
+                  >
+                    <span class="tech-mono text-[11px] font-bold leading-none">{f.slot}</span>
+                    <span class="mt-1 tech-mono text-[9px] opacity-90 leading-none">{f.amperage}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Selected Fuse Detail Panel -->
+      <aside class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-4 lg:sticky lg:top-28 self-start" aria-live="polite">
+        <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Выбранный предохранитель</p>
+        {firstFuse && (
+          <div id="fuse-detail" class="mt-2.5 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span id="fd-slot" class="tech-mono text-2xl font-extrabold text-slate-900">{firstFuse.slot}</span>
+              <span id="fd-amp" class={`rounded-md px-2.5 py-1 tech-mono text-xs font-bold ${isoBadgeClass(firstFuse.amperage)}`}>
+                {firstFuse.amperage}
+              </span>
+            </div>
+            <p id="fd-box" class="text-[11px] font-medium text-slate-500">{car.fuseBoxes[0].name} · тип: <span id="fd-type" class="tech-mono uppercase">{firstFuse.type}</span></p>
+            <div class="rounded-lg bg-slate-50 p-3">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Защищаемая цепь</p>
+              <p id="fd-consumer" class="mt-1 text-sm font-bold text-slate-900">{firstFuse.consumer}</p>
+            </div>
+            <div id="fd-symptom-wrap" class={`rounded-lg border border-amber-200 bg-amber-50 p-3 ${firstFuse.symptom ? '' : 'hidden'}`}>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-amber-800">Признак неисправности</p>
+              <p id="fd-symptom" class="mt-1 text-xs font-medium text-amber-950">{firstFuse.symptom || ''}</p>
+            </div>
+            <p id="fd-notes" class={`text-xs text-slate-600 ${firstFuse.notes ? '' : 'hidden'}`}>{firstFuse.notes || ''}</p>
+          </div>
+        )}
+      </aside>
+    </section>
+
+    <!-- Detailed Tables with Symptom Column -->
+    <div class="mt-5 space-y-5">
       {car.fuseBoxes.map((box) => (
-        <section id={box.id} data-box-section={box.id} class="fuse-section rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm scroll-mt-32">
-          <div class="border-b border-slate-100 pb-4">
-            <h2 class="text-xl font-bold text-slate-900">{box.name}</h2>
-            <p class="mt-1 text-sm text-slate-700"><strong>Где находится:</strong> {box.location}</p>
-            <p class="mt-1 text-xs text-slate-500">{box.accessTip}</p>
-            <p class="mt-2 rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-600">
-              Схема-ориентир: {box.imageNote}
-            </p>
+        <section id={box.id} data-box-section={box.id} class="fuse-section rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32">
+          <div class="border-b border-slate-200 bg-slate-50/70 px-4 py-3.5">
+            <h2 class="text-base font-bold text-slate-900">{box.name}</h2>
+            <p class="mt-1 text-xs text-slate-700"><strong>Где находится:</strong> {box.location}. <span class="text-slate-500">{box.accessTip}</span></p>
           </div>
 
-          <div class="mt-4 overflow-x-auto">
-            <table class="w-full min-w-[560px] text-left text-sm">
-              <thead>
-                <tr class="border-b border-slate-100 text-xs uppercase tracking-wider text-slate-500">
-                  <th class="py-2 pr-3 font-semibold">Слот</th>
-                  <th class="py-2 pr-3 font-semibold">Номинал</th>
-                  <th class="py-2 pr-3 font-semibold">Тип</th>
-                  <th class="py-2 font-semibold">Защищаемая цепь / потребитель</th>
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[700px] text-left text-xs">
+              <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+                <tr>
+                  <th class="px-4 py-2 font-semibold">Слот</th>
+                  <th class="px-3 py-2 font-semibold">Номинал</th>
+                  <th class="px-3 py-2 font-semibold">Тип</th>
+                  <th class="px-3 py-2 font-semibold">Потребитель / цепь</th>
+                  <th class="px-4 py-2 font-semibold">Признак неисправности</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-100">
                 {box.fuses.map((f) => (
                   <tr
                     class="fuse-row hover:bg-blue-50/40"
-                    data-search={`${f.slot} ${f.amperage} ${f.consumer} ${f.notes || ''}`.toLowerCase()}
+                    data-amp={f.amperage}
+                    data-search={`${f.slot} ${f.amperage} ${f.consumer} ${f.symptom || ''} ${f.notes || ''}`.toLowerCase()}
                   >
-                    <td class="py-2.5 pr-3 font-mono text-sm font-bold text-slate-900">{f.slot}</td>
-                    <td class="py-2.5 pr-3">
-                      <span class={`inline-block rounded-md px-2 py-0.5 text-xs font-bold ${ampColor(f.amperage)}`}>
-                        {f.amperage}
-                      </span>
+                    <td class="px-4 py-2.5 tech-mono text-xs font-bold text-slate-900 whitespace-nowrap">{f.slot}</td>
+                    <td class="px-3 py-2.5 whitespace-nowrap">
+                      <span class={`inline-block rounded px-1.5 py-0.5 tech-mono text-[11px] font-bold ${isoBadgeClass(f.amperage)}`}>{f.amperage}</span>
                     </td>
-                    <td class="py-2.5 pr-3 text-xs uppercase text-slate-500">{f.type}</td>
-                    <td class="py-2.5">
-                      <p class="font-medium text-slate-900">{f.consumer}</p>
-                      {f.notes && <p class="text-xs text-slate-500">{f.notes}</p>}
+                    <td class="px-3 py-2.5 tech-mono text-[10px] uppercase text-slate-500">{f.type}</td>
+                    <td class="px-3 py-2.5">
+                      <p class="font-semibold text-slate-900">{f.consumer}</p>
+                      {f.notes && <p class="text-[11px] text-slate-500">{f.notes}</p>}
                     </td>
+                    <td class="px-4 py-2.5 text-slate-600">{f.symptom || '—'}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <p class="no-matches hidden py-4 text-sm text-slate-500">В этом блоке по вашему запросу ничего не найдено.</p>
+          <p class="no-matches hidden px-4 py-4 text-xs text-slate-500">В этом блоке по фильтрам ничего не найдено.</p>
         </section>
       ))}
     </div>
 
-    <p class="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs sm:text-sm text-amber-900">
-      <strong>Правило безопасности:</strong> меняйте перегоревший предохранитель только на новый точно такого же номинала. Постоянное перегорание — повод проверить цепь на короткое замыкание, а не ставить «жучок» или более мощный номинал.
+    <p class="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
+      <strong>Безопасность:</strong> меняйте предохранитель только на точно такой же номинал. Повторное перегорание указывает на короткое замыкание в цепи.
     </p>
   </div>
 
   <script>
     let activeBox = 'all';
+    let activeAmp = 'all';
     const searchInput = document.getElementById('fuse-search') as HTMLInputElement | null;
 
-    function filterFuses() {
+    const badgeClasses: Record<string, string> = {
+      Relay: 'bg-slate-800 text-white',
+      '10A': 'bg-rose-100 text-rose-800',
+      '15A': 'bg-blue-100 text-blue-800',
+      '20A': 'bg-amber-100 text-amber-900',
+      '25A': 'bg-slate-200 text-slate-800',
+      '30A': 'bg-emerald-100 text-emerald-800',
+      '40A': 'bg-orange-100 text-orange-800',
+    };
+
+    function selectFuse(btn: HTMLButtonElement) {
+      document.querySelectorAll('.fuse-cell').forEach((c) => c.classList.remove('ring-2', 'ring-slate-900', 'ring-offset-1'));
+      btn.classList.add('ring-2', 'ring-slate-900', 'ring-offset-1');
+
+      const amp = btn.dataset.amp || '';
+      const slotEl = document.getElementById('fd-slot');
+      const ampEl = document.getElementById('fd-amp');
+      const boxEl = document.getElementById('fd-box');
+      const consumerEl = document.getElementById('fd-consumer');
+      const symWrap = document.getElementById('fd-symptom-wrap');
+      const symEl = document.getElementById('fd-symptom');
+      const notesEl = document.getElementById('fd-notes');
+
+      if (slotEl) slotEl.textContent = btn.dataset.slot || '';
+      if (ampEl) {
+        ampEl.textContent = amp;
+        ampEl.className = `rounded-md px-2.5 py-1 tech-mono text-xs font-bold ${badgeClasses[amp] || 'bg-orange-100 text-orange-800'}`;
+      }
+      if (boxEl) {
+        boxEl.innerHTML = `${btn.dataset.boxName || ''} · тип: <span class="tech-mono uppercase">${btn.dataset.type || ''}</span>`;
+      }
+      if (consumerEl) consumerEl.textContent = btn.dataset.consumer || '';
+      const sym = btn.dataset.symptom || '';
+      if (symWrap && symEl) {
+        symEl.textContent = sym;
+        symWrap.classList.toggle('hidden', !sym);
+      }
+      const notes = btn.dataset.notes || '';
+      if (notesEl) {
+        notesEl.textContent = notes;
+        notesEl.classList.toggle('hidden', !notes);
+      }
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('.fuse-cell').forEach((btn) => {
+      btn.addEventListener('click', () => selectFuse(btn));
+    });
+
+    function applyFilters() {
       const q = (searchInput?.value || '').trim().toLowerCase();
 
+      document.querySelectorAll<HTMLElement>('.fuse-grid-box').forEach((box) => {
+        const visible = activeBox === 'all' || box.dataset.gridBox === activeBox;
+        box.classList.toggle('hidden', !visible);
+      });
+
+      document.querySelectorAll<HTMLElement>('.fuse-cell').forEach((cell) => {
+        const matchQ = !q || (cell.dataset.search || '').includes(q);
+        const matchAmp = activeAmp === 'all' || cell.dataset.amp === activeAmp;
+        cell.classList.toggle('opacity-20', !(matchQ && matchAmp));
+      });
+
       document.querySelectorAll<HTMLElement>('.fuse-section').forEach((sec) => {
-        const boxId = sec.dataset.boxSection || '';
-        const boxVisible = activeBox === 'all' || boxId === activeBox;
+        const boxVisible = activeBox === 'all' || sec.dataset.boxSection === activeBox;
         sec.classList.toggle('hidden', !boxVisible);
         if (!boxVisible) return;
 
-        let visibleCount = 0;
+        let count = 0;
         sec.querySelectorAll<HTMLElement>('.fuse-row').forEach((row) => {
-          const hay = row.dataset.search || '';
-          const match = !q || hay.includes(q);
-          row.classList.toggle('hidden', !match);
-          if (match) visibleCount++;
+          const matchQ = !q || (row.dataset.search || '').includes(q);
+          const matchAmp = activeAmp === 'all' || row.dataset.amp === activeAmp;
+          const ok = matchQ && matchAmp;
+          row.classList.toggle('hidden', !ok);
+          if (ok) count++;
         });
-
-        const emptyMsg = sec.querySelector('.no-matches');
-        if (emptyMsg) emptyMsg.classList.toggle('hidden', visibleCount > 0);
+        const empty = sec.querySelector('.no-matches');
+        if (empty) empty.classList.toggle('hidden', count > 0);
       });
     }
 
-    searchInput?.addEventListener('input', filterFuses);
+    searchInput?.addEventListener('input', applyFilters);
+
     document.querySelectorAll<HTMLButtonElement>('.box-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
         activeBox = btn.dataset.box || 'all';
         document.querySelectorAll<HTMLButtonElement>('.box-tab').forEach((b) => {
           const on = b.dataset.box === activeBox;
           b.className = on
-            ? 'box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs sm:text-sm font-semibold text-white cursor-pointer'
-            : 'box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
+            ? 'box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs font-semibold text-white cursor-pointer'
+            : 'box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
         });
-        filterFuses();
+        applyFilters();
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('.amp-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeAmp = btn.dataset.amp || 'all';
+        document.querySelectorAll<HTMLButtonElement>('.amp-btn').forEach((b) => {
+          const on = b.dataset.amp === activeAmp;
+          b.className = on
+            ? 'amp-btn rounded-md px-2 py-1 tech-mono text-[11px] font-bold cursor-pointer border transition border-blue-600 bg-blue-600 text-white'
+            : 'amp-btn rounded-md px-2 py-1 tech-mono text-[11px] font-bold cursor-pointer border transition border-slate-200 bg-white text-slate-700 hover:border-slate-400';
+        });
+        applyFilters();
       });
     });
   </script>

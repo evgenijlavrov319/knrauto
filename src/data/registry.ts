@@ -78,6 +78,31 @@ export function getSearchIndex(): SearchIndexItem[] {
       }
     }
 
+    for (const fl of m.fluids) {
+      items.push({
+        type: 'part',
+        code: fl.viscosity || fl.system,
+        title: `${fl.name} (${fl.volumeL})`,
+        subtitle: `${fl.specifications.join(', ')} • ~${fl.approxPriceRub.toLocaleString('ru-RU')} ₽`,
+        url: `${baseUrl}maslo/#${fl.id}`,
+        brandName: m.brand.name,
+        modelName: m.name,
+      });
+      if (fl.recommendedProducts) {
+        for (const p of fl.recommendedProducts) {
+          items.push({
+            type: 'analog',
+            code: p.sku,
+            title: `${p.brand} ${p.name}`,
+            subtitle: `${fl.name} • ~${p.approxPriceRub.toLocaleString('ru-RU')} ₽`,
+            url: `${baseUrl}maslo/#${fl.id}`,
+            brandName: m.brand.name,
+            modelName: m.name,
+          });
+        }
+      }
+    }
+
     for (const err of m.errorCodes) {
       items.push({
         type: 'error',
@@ -96,7 +121,7 @@ export function getSearchIndex(): SearchIndexItem[] {
           type: 'fuse',
           code: `${f.slot} (${f.amperage})`,
           title: f.consumer,
-          subtitle: box.name,
+          subtitle: f.symptom ? `${box.name} • ${f.symptom}` : box.name,
           url: `${baseUrl}predohraniteli/#${box.id}`,
           brandName: m.brand.name,
           modelName: m.name,
