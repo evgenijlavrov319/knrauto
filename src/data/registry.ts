@@ -1,14 +1,24 @@
 import havalJolionRaw from './models/haval-jolion.json';
+import havalF7Raw from './models/haval-f7.json';
+import havalDargoRaw from './models/haval-dargo.json';
+import geelyCoolrayRaw from './models/geely-coolray.json';
+import geelyMonjaroRaw from './models/geely-monjaro.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
-export const ALL_MODELS: CarModelData[] = [havalJolionRaw as CarModelData];
+export const ALL_MODELS: CarModelData[] = [
+  havalJolionRaw as CarModelData,
+  havalF7Raw as CarModelData,
+  havalDargoRaw as CarModelData,
+  geelyCoolrayRaw as CarModelData,
+  geelyMonjaroRaw as CarModelData,
+];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'jolion', modelName: 'Jolion', years: '2021–2026', rank: 1, ready: true },
-  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'f7', modelName: 'F7', years: '2019–2026', rank: 2, ready: false },
-  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'dargo', modelName: 'Dargo', years: '2022–2026', rank: 3, ready: false },
-  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'coolray', modelName: 'Coolray', years: '2020–2026', rank: 4, ready: false },
-  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'monjaro', modelName: 'Monjaro', years: '2022–2026', rank: 5, ready: false },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'f7', modelName: 'F7', years: '2019–2026', rank: 2, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'dargo', modelName: 'Dargo', years: '2022–2026', rank: 3, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'coolray', modelName: 'Coolray', years: '2020–2026', rank: 4, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'monjaro', modelName: 'Monjaro', years: '2022–2026', rank: 5, ready: true },
   { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'atlas', modelName: 'Atlas', years: '2018–2026', rank: 6, ready: false },
   { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-4-pro', modelName: 'Tiggo 4 Pro', years: '2022–2026', rank: 7, ready: false },
   { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7-pro-max', modelName: 'Tiggo 7 Pro Max', years: '2023–2026', rank: 8, ready: false },

@@ -1,0 +1,563 @@
+{
+  "id": "geely-monjaro",
+  "brand": {
+    "slug": "geely",
+    "name": "Geely",
+    "nameRu": "Джили",
+    "country": "Китай"
+  },
+  "slug": "monjaro",
+  "name": "Monjaro",
+  "nameRu": "Монджаро",
+  "generation": "I поколение (KX11)",
+  "years": "2022–2026",
+  "bodyType": "Крупный кроссовер",
+  "popularityRank": 5,
+  "updatedAt": "2026-12-31",
+  "summary": "Флагманский кроссовер Geely на шведской платформе CMA (родственник Volvo XC40 / Lynk & Co). Оснащается проверенным 2-литровым турбомотором JLH-4G20TDB (238 л.с., Drive-E), классическим 8-ступенчатым автоматом Aisin TG-81SC и полным приводом BorgWarner (Haldex 6-го поколения).",
+  "assembly": "Китай (официальные поставки и параллельный импорт)",
+  "groundClearanceMm": 210,
+  "tankVolumeL": 62,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "JLH-4G20TDB 2.0T (238 л.с.)" },
+    { "label": "Коробка передач", "value": "Aisin 8AT (TG-81SC)" },
+    { "label": "Масло ДВС", "value": "0W-20 VCC RBS0-2AE (5.6 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "140 Н·м" },
+    { "label": "Разболтовка", "value": "5×108, ЦО 63.4 мм" },
+    { "label": "Шины (штатные)", "value": "235/50 R19 / 245/45 R20" },
+    { "label": "Давление в шинах", "value": "2.4–2.5 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "70 А·ч L3 AGM/EFB (обр. пол.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (8.5–9.0 л)" },
+    { "label": "Клиренс", "value": "210 мм" },
+    { "label": "Топливный бак", "value": "62 л" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "63.4 мм",
+    "fasteners": "Болт M14×1.5 (ключ 19)",
+    "wheelTorqueNm": "140 Н·м",
+    "tirePressureBar": "2.4 бар (обычная загрузка) / 2.6 бар (полная)",
+    "spareWheel": "Докатка T145/80 R18",
+    "sizes": [
+      { "rim": "7.5J × R19", "tire": "235/50 R19", "width": "7.5J", "offsetEt": "ET48", "type": "Штатный" },
+      { "rim": "8.0J × R20", "tire": "245/45 R20", "width": "8.0J", "offsetEt": "ET48", "type": "Штатный" },
+      { "rim": "7.5J × R18", "tire": "235/55 R18", "width": "7.5J", "offsetEt": "ET45", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3)",
+      "capacityAh": "70 А·ч",
+      "ccaA": "680–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 (AGM / EFB)",
+      "notes": "На Geely Monjaro (особенно с 3 экранами, панорамой и всеми обогревами) крайне рекомендуется AGM-батарея 70 А·ч.",
+      "analogs": [
+        { "brand": "Varta", "model": "Silver Dynamic AGM 70 А·ч 760A", "sku": "570901076", "approxPriceRub": 19500 },
+        { "brand": "Exide", "model": "AGM 70 А·ч 760A (L3)", "sku": "EK700", "approxPriceRub": 16800 },
+        { "brand": "Topla", "model": "EFB Stop&Go 70 А·ч 680A", "sku": "118070", "approxPriceRub": 12200 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED (матричная оптика в старших версиях)", "note": "Неразборная блок-фара" },
+      { "position": "ДХО и поворотники", "type": "LED", "note": "Интегрированные светодиоды" },
+      { "position": "Задние фонари / стоп-сигнал", "type": "LED-монобровь", "note": "Замена секции целиком" },
+      { "position": "Подсветка салона / багажника", "type": "LED-модуль", "note": "Контурная подсветка" }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Geely Monjaro (2022–2026): ТО-0…ТО-10, расходники, масла, шины, предохранители и ошибки",
+      "description": "Полный справочник владельца Geely Monjaro (JLH-4G20TDB 238 л.с., Aisin 8AT, 4WD): регламент ТО, артикулы, масло 0W-20 VCC RBS0-2AE, ремень ГРМ, шины R19/R20 и ошибки OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО Geely Monjaro (ТО-0 — ТО-10, до 100 000 км) + калькулятор и CSV",
+      "description": "График обслуживания Джили Монджаро: замена масла, Aisin 8AT, Haldex 6, редукторы и ремень ГРМ. Калькулятор стоимости ТО и экспорт в CSV."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Geely Monjaro: фильтры, колодки, диски, свечи, комплект ГРМ",
+      "description": "OEM-артикулы и проверенные аналоги на Geely Monjaro 2.0T (платформа Volvo CMA) с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в Geely Monjaro: 0W-20 VCC RBS0-2AE (5.6 л), Aisin 8AT, Haldex 6",
+      "description": "Заправочные объёмы и допуски жидкостей Джили Монджаро: двигатель JLH-4G20TDB, автомат Aisin AW-1, муфта Haldex 6, угловой и задний редукторы, антифриз."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Geely Monjaro: схемы и таблицы блоков (салон / подкапотка)",
+      "description": "Интерактивная ISO-карта предохранителей и реле Джили Монджаро с поиском по потребителю и описанием признаков неисправности."
+    },
+    "oshibki": {
+      "title": "Коды ошибок OBD-II и детские болячки Geely Monjaro: расшифровка и решения",
+      "description": "Частые коды ошибок Джили Монджаро (P0300, P0171, P0299, P0420, P0700, C0035, U0100, U0121) и типовые особенности эксплуатации."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×108, ЦО 63.4, ET48), давление, АКБ AGM и лампы Geely Monjaro",
+      "description": "Размеры шин и дисков Джили Монджаро (R18, R19, R20), разболтовка 5×108 (как у Volvo), ЦО 63.4 мм, момент затяжки 140 Н·м, подбор АКБ AGM L3."
+    }
+  },
+  "engines": [
+    {
+      "id": "jlh-4g20tdb",
+      "code": "JLH-4G20TDB",
+      "name": "2.0T (238 л.с., 4WD, Aisin 8AT)",
+      "displacement": "2.0 л (1969 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 238,
+      "torqueNm": 350,
+      "drive": "4WD",
+      "transmission": "Aisin 8AT (TG-81SC)",
+      "oilVolumeL": 5.6,
+      "notes": "Двигатель Volvo Drive-E B4204T23 с прямым впрыском и ременным приводом ГРМ. Строго требует АИ-95/98 и масло 0W-20 с допуском VCC RBS0-2AE. Ремень ГРМ рекомендуется менять каждые 90 000–120 000 км."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Рекомендованная замена масла после притирки деталей.", "estimatedDealerWorkRub": 4200, "estimatedIndependentWorkRub": 2400, "tasks": [
+      { "name": "Моторное масло 0W-20 (5.6 л)", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Осмотр ходовой и диагностика", "action": "check" }
+    ]},
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ежегодное ТО", "description": "Плановая замена масла, масляного и салонного фильтров.", "estimatedDealerWorkRub": 8500, "estimatedIndependentWorkRub": 4000, "tasks": [
+      { "name": "Моторное масло 0W-20 (5.6 л)", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" },
+      { "name": "Диагностика тормозов и подвески", "action": "check" }
+    ]},
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "Расширенное ТО (воздушный фильтр)", "description": "Обязательная замена воздушного фильтра и ревизия тормозных механизмов.", "estimatedDealerWorkRub": 10500, "estimatedIndependentWorkRub": 4900, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр двигателя", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Обслуживание суппортов", "action": "service" }
+    ]},
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "Среднее ТО (свечи и тормозная жидкость)", "description": "Замена свечей зажигания и тормозной жидкости DOT-4 Class 6.", "estimatedDealerWorkRub": 15200, "estimatedIndependentWorkRub": 7400, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Свечи зажигания (4 шт.)", "action": "replace", "consumableId": "spark-plugs" },
+      { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }
+    ]},
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (Haldex 6 и редукторы)", "description": "Первая обязательная замена масла в муфте полного привода и редукторах.", "estimatedDealerWorkRub": 19500, "estimatedIndependentWorkRub": 9800, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Масло в муфте Haldex 6 (с чисткой сетки)", "action": "replace", "fluidId": "haldex-oil" },
+      { "name": "Масло в угловом и заднем редукторах", "action": "replace", "fluidId": "gear-oil" }
+    ]},
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "Плановое ТО + проверка дисков и АКБ", "description": "Стандартный сервис и ревизия тормозной системы.", "estimatedDealerWorkRub": 11500, "estimatedIndependentWorkRub": 5400, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Осмотр тормозных дисков и колодок", "action": "check", "consumableId": "front-discs" }
+    ]},
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (Aisin 8AT, антифриз, свечи)", "description": "Ключевое обслуживание автомата Aisin TG-81SC (частичная замена масла), обновление антифриза и свечей.", "estimatedDealerWorkRub": 27500, "estimatedIndependentWorkRub": 13800, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" },
+      { "name": "Масло в АКПП Aisin 8AT (частичная замена 4 л)", "action": "replace", "fluidId": "atf-oil" },
+      { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" },
+      { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }
+    ]},
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "Плановое ТО + диагностика ходовой", "description": "Замена базовых расходников и осмотр стоек стабилизатора и сайлентблоков.", "estimatedDealerWorkRub": 11800, "estimatedIndependentWorkRub": 5600, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Диагностика подвески", "action": "check", "consumableId": "stab-links" }
+    ]},
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (Haldex 6, редукторы)", "description": "Повторное обслуживание системы полного привода и мойка радиаторов.", "estimatedDealerWorkRub": 22000, "estimatedIndependentWorkRub": 11200, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Масло в Haldex 6 и редукторах", "action": "replace", "fluidId": "haldex-oil" },
+      { "name": "Мойка радиаторов с разбором", "action": "service" }
+    ]},
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи, тормозная, проверка ГРМ)", "description": "Плановая замена свечей и тормозной жидкости, контроль ремня ГРМ.", "estimatedDealerWorkRub": 17500, "estimatedIndependentWorkRub": 8600, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" },
+      { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" },
+      { "name": "Ревизия ремня ГРМ", "action": "check", "consumableId": "timing-belt-kit" }
+    ]},
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Большой рубеж ТО-100 (комплект ГРМ + помпа)", "description": "Обязательная профилактическая замена комплекта ремня ГРМ (аналогично Volvo Drive-E) и приводного ремня.", "estimatedDealerWorkRub": 34000, "estimatedIndependentWorkRub": 16800, "tasks": [
+      { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+      { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+      { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+      { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+      { "name": "Комплект ремня ГРМ с роликами", "action": "replace", "consumableId": "timing-belt-kit" },
+      { "name": "Приводной ремень навесного", "action": "replace", "consumableId": "drive-belt" }
+    ]}
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр двигателя (картридж)",
+      "oemNumber": "1056025900",
+      "oemBrand": "Geely / Volvo",
+      "approxOemPriceRub": 980,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 10000,
+      "notes": "Общий стандарт для серии Drive-E (Volvo 32140029).",
+      "analogs": [
+        { "brand": "MANN-FILTER", "partNumber": "HU 8014 z", "tier": "premium", "approxPriceRub": 1250 },
+        { "brand": "MAHLE / Knecht", "partNumber": "OX 1094D", "tier": "premium", "approxPriceRub": 1050 },
+        { "brand": "Filtron", "partNumber": "OE 672/5", "tier": "optimal", "approxPriceRub": 590 }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "2032049600",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 1350,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 20000,
+      "analogs": [
+        { "brand": "MANN-FILTER", "partNumber": "C 25 024", "tier": "premium", "approxPriceRub": 1850 },
+        { "brand": "BIG Filter", "partNumber": "GB-95092", "tier": "optimal", "approxPriceRub": 720 },
+        { "brand": "Goodwill", "partNumber": "AG 988", "tier": "budget", "approxPriceRub": 560 }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный, антиаллергенный)",
+      "oemNumber": "8025530500",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 1450,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 10000,
+      "analogs": [
+        { "brand": "MANN-FILTER", "partNumber": "FP 24 003", "tier": "premium", "approxPriceRub": 2150 },
+        { "brand": "RAF Filter", "partNumber": "RF001GEE", "tier": "optimal", "approxPriceRub": 860 },
+        { "brand": "BIG Filter", "partNumber": "GB-9995C", "tier": "budget", "approxPriceRub": 540 }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "4048063800",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 6900,
+      "unit": "компл.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 35000,
+      "analogs": [
+        { "brand": "ATE", "partNumber": "13.0460-7331.2", "tier": "premium", "approxPriceRub": 7600 },
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SP4401", "tier": "optimal", "approxPriceRub": 3650 },
+        { "brand": "NIBK", "partNumber": "PN0725", "tier": "premium", "approxPriceRub": 5400 }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "4050074100",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 4900,
+      "unit": "компл.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 50000,
+      "notes": "Разведение суппортов EPB через сканер.",
+      "analogs": [
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SP4402", "tier": "optimal", "approxPriceRub": 2850 },
+        { "brand": "TRW", "partNumber": "GDB2214", "tier": "premium", "approxPriceRub": 4800 }
+      ]
+    },
+    {
+      "id": "front-discs",
+      "category": "Тормозная система",
+      "name": "Передние тормозные диски (1 шт.)",
+      "oemNumber": "4048063600",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 9800,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 65000,
+      "analogs": [
+        { "brand": "Zimmermann", "partNumber": "610.3718.20", "tier": "premium", "approxPriceRub": 10200 },
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SD4401", "tier": "optimal", "approxPriceRub": 6400 }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (комплект 4 шт.)",
+      "oemNumber": "1056026100",
+      "oemBrand": "Geely / Volvo",
+      "approxOemPriceRub": 5900,
+      "unit": "компл. 4 шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 30000,
+      "analogs": [
+        { "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 5400 },
+        { "brand": "Denso", "partNumber": "IXEH22TT", "tier": "premium", "approxPriceRub": 5200 }
+      ]
+    },
+    {
+      "id": "timing-belt-kit",
+      "category": "Трансмиссия и ремни",
+      "name": "Комплект ремня ГРМ с роликами (Drive-E)",
+      "oemNumber": "31401425",
+      "oemBrand": "Volvo / Geely",
+      "approxOemPriceRub": 18500,
+      "unit": "компл.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 100000,
+      "notes": "Подбирается по VIN / номеру двигателя — совместим с Volvo B4204T.",
+      "analogs": [
+        { "brand": "Contitech", "partNumber": "CT1186K1", "tier": "premium", "approxPriceRub": 14200 },
+        { "brand": "INA", "partNumber": "530 0695 10", "tier": "premium", "approxPriceRub": 15400 }
+      ]
+    },
+    {
+      "id": "drive-belt",
+      "category": "Трансмиссия и ремни",
+      "name": "Приводной ремень навесного оборудования",
+      "oemNumber": "31401426",
+      "oemBrand": "Volvo / Geely",
+      "approxOemPriceRub": 3200,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 100000,
+      "analogs": [
+        { "brand": "Contitech", "partNumber": "6PK1200", "tier": "premium", "approxPriceRub": 2100 },
+        { "brand": "Gates", "partNumber": "6PK1200", "tier": "premium", "approxPriceRub": 2250 }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 + 450 мм)",
+      "oemNumber": "6050004900",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 2400,
+      "unit": "пара",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 15000,
+      "analogs": [
+        { "brand": "Bosch Aerotwin", "partNumber": "A 864 S", "tier": "premium", "approxPriceRub": 2550 },
+        { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }
+      ]
+    },
+    {
+      "id": "stab-links",
+      "category": "Подвеска и рулевое",
+      "name": "Стойка переднего стабилизатора",
+      "oemNumber": "4013041200",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 2450,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 60000,
+      "analogs": [
+        { "brand": "Lemförder", "partNumber": "39912 01", "tier": "premium", "approxPriceRub": 2850 },
+        { "brand": "CTR", "partNumber": "CL0715", "tier": "optimal", "approxPriceRub": 1650 }
+      ]
+    },
+    {
+      "id": "battery-70ah-agm",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор AGM 70 А·ч (L3, обр. пол.)",
+      "oemNumber": "8014004500",
+      "oemBrand": "Geely",
+      "approxOemPriceRub": 21500,
+      "unit": "шт.",
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "intervalKm": 70000,
+      "analogs": [
+        { "brand": "Exide", "partNumber": "EK700", "tier": "optimal", "approxPriceRub": 16800 },
+        { "brand": "Varta", "partNumber": "570901076", "tier": "premium", "approxPriceRub": 19500 }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло",
+      "viscosity": "0W-20",
+      "specifications": ["Volvo VCC RBS0-2AE", "ACEA C5"],
+      "volumeL": "5.6 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 6800,
+      "recommendedBrands": ["LUKOIL Genesis Special VL 0W-20", "Valvoline SynPower FE 0W-20", "Rolf Ultra 0W-20 C5"],
+      "recommendedProducts": [
+        { "brand": "Valvoline", "name": "SynPower FE 0W-20 RBS0-2AE (5 л)", "sku": "872551", "approxPriceRub": 6800 },
+        { "brand": "LUKOIL", "name": "Genesis Special VL 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 4100 },
+        { "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }
+      ],
+      "notes": "Строго допуск Volvo VCC RBS0-2AE (или ACEA C5 API SP). Объём заправки 5.6 л — берите минимум 6 л."
+    },
+    {
+      "id": "atf-oil",
+      "system": "Коробка передач",
+      "name": "Масло для АКПП Aisin 8AT (TG-81SC)",
+      "viscosity": "ATF AW-1 / AW-2",
+      "specifications": ["Aisin AW-1", "Volvo 31256774", "Toyota WS"],
+      "volumeL": "4.0 л (частичная) / 8.0–9.0 л (полная)",
+      "intervalKm": 60000,
+      "intervalMonths": 60,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 8200,
+      "recommendedBrands": ["Aisin AFW+", "ZIC ATF Multi LF", "Toyota ATF WS"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "ATF Multi LF (4 л)", "sku": "162664", "approxPriceRub": 3850 },
+        { "brand": "Aisin", "name": "AFW+ (4 л)", "sku": "ATF6004", "approxPriceRub": 4950 }
+      ],
+      "notes": "Оптимально делать частичную замену (около 4 л) каждые 50 000–60 000 км с выставлением уровня по температуре."
+    },
+    {
+      "id": "haldex-oil",
+      "system": "Полный привод",
+      "name": "Масло в муфте Haldex 6 (BorgWarner)",
+      "viscosity": "AWD Coupling Oil",
+      "specifications": ["Haldex Gen 5/6", "Volvo 31367940", "VAG G060175A2"],
+      "volumeL": "0.65–0.85 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 4200,
+      "recommendedBrands": ["VAG G060175A2", "Febi 101172", "Ravenol AWD-H"],
+      "recommendedProducts": [
+        { "brand": "VAG / Haldex", "name": "G060175A2 (0.85 л)", "sku": "G060175A2", "approxPriceRub": 4200 },
+        { "brand": "Febi", "name": "101172 (0.85 л)", "sku": "101172", "approxPriceRub": 2650 }
+      ],
+      "notes": "Обязательно снимайте насос и промывайте защитную сетку — частая профилактика продлевает ресурс муфты в разы."
+    },
+    {
+      "id": "gear-oil",
+      "system": "Полный привод",
+      "name": "Масло в угловом и заднем редукторах",
+      "viscosity": "75W-90",
+      "specifications": ["API GL-5"],
+      "volumeL": "0.55 л (угловой) / 0.65 л (задний)",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 2100,
+      "recommendedBrands": ["ZIC GFT 75W-90", "Castrol Transmax Axle"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "GFT 75W-90 (1 л)", "sku": "132629", "approxPriceRub": 1050 }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Антифриз",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": ["G12+", "OAT"],
+      "volumeL": "8.5–9.0 л",
+      "intervalKm": 60000,
+      "intervalMonths": 60,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 3100,
+      "recommendedBrands": ["Coolstream Premium", "Sintec Lux G12+"],
+      "recommendedProducts": [
+        { "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4",
+      "specifications": ["DOT-4 Class 6"],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": ["jlh-4g20tdb"],
+      "approxPriceRub": 1150,
+      "recommendedBrands": ["ATE SL.6", "TRW PFB401"],
+      "recommendedProducts": [
+        { "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Блок предохранителей в салоне",
+      "location": "Слева под приборной панелью над педальным узлом",
+      "accessTip": "Отстегните сервисную панель для доступа к микропредохранителям.",
+      "imageNote": "Сверяйте маркировку с наклейкой на обратной стороне крышки.",
+      "fuses": [
+        { "slot": "F04", "amperage": "10A", "type": "micro", "consumer": "Разъём OBD-II", "symptom": "Сканер не включается" },
+        { "slot": "F11", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В (передняя консоль)", "symptom": "Нет питания 12В" },
+        { "slot": "F15", "amperage": "10A", "type": "micro", "consumer": "USB-порты и беспроводная зарядка", "symptom": "Не заряжаются гаджеты" },
+        { "slot": "F19", "amperage": "20A", "type": "micro", "consumer": "Обогрев передних сидений", "symptom": "Не греют сиденья" },
+        { "slot": "F21", "amperage": "15A", "type": "micro", "consumer": "Обогрев рулевого колеса", "symptom": "Руль не нагревается" },
+        { "slot": "F24", "amperage": "15A", "type": "micro", "consumer": "Трёхэкранный кластер мультимедиа (IHU)", "symptom": "Чёрные экраны, нет звука" },
+        { "slot": "F27", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не подаётся омывайка" },
+        { "slot": "F30", "amperage": "20A", "type": "micro", "consumer": "Панорамная крыша / шторка", "symptom": "Не работает люк" },
+        { "slot": "F33", "amperage": "10A", "type": "micro", "consumer": "Блок климат-контроля (3 зоны)", "symptom": "Нет отклика климата" },
+        { "slot": "F37", "amperage": "10A", "type": "micro", "consumer": "Камеры 360° и автопарковщик", "symptom": "Не включаются камеры" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Блок предохранителей под капотом",
+      "location": "Слева в моторном отсеке рядом с фильтром воздуха",
+      "accessTip": "Освободите фиксаторы и снимите крышку вертикально вверх.",
+      "imageNote": "Высокотоковые предохранители проверяйте при снятой клемме АКБ.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Вентилятор охлаждения", "symptom": "Перегрев двигателя" },
+        { "slot": "EF04", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла (левый)", "symptom": "Не греет водительская часть" },
+        { "slot": "EF05", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла (правый)", "symptom": "Не греет пассажирская часть" },
+        { "slot": "EF06", "amperage": "40A", "type": "maxi", "consumer": "Электроусилитель руля (EPS)", "symptom": "Тяжёлый руль" },
+        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Нет запуска двигателя" },
+        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троение, P0300–P0304" },
+        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)", "symptom": "U0100, не запускается" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "EF28", "amperage": "25A", "type": "micro", "consumer": "Блок муфты Haldex 6 (4WD)", "symptom": "Ошибка полного привода" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле зажигания", "symptom": "Нет питания ЭБУ" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация", "Мигает Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["Проверка катушек и свечей"] },
+    { "code": "P0301", "title": "Пропуск зажигания в цилиндре №1", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Троение"], "causes": ["Свеча/катушка №1"], "solutions": ["Перестановка катушки"] },
+    { "code": "P0302", "title": "Пропуск зажигания в цилиндре №2", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация"], "causes": ["Свеча/катушка №2"], "solutions": ["Замена свечи/катушки"] },
+    { "code": "P0303", "title": "Пропуск зажигания в цилиндре №3", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Провалы тяги"], "causes": ["Свеча/катушка №3"], "solutions": ["Проверка катушки"] },
+    { "code": "P0304", "title": "Пропуск зажигания в цилиндре №4", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Троение"], "causes": ["Свеча/катушка №4"], "solutions": ["Замена катушки"] },
+    { "code": "P0171", "title": "Бедная смесь (Банк 1)", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Расход выше нормы"], "causes": ["Подсос воздуха"], "solutions": ["Опрессовка дымогенератором"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбина", "severity": "medium", "canDrive": true, "symptoms": ["Потеря тяги"], "causes": ["Патрубок наддува, клапан"], "solutions": ["Проверка герметичности"] },
+    { "code": "P0420", "title": "Низкая эффективность катализатора", "system": "Двигатель / выхлоп", "severity": "low", "canDrive": true, "symptoms": ["Check Engine"], "causes": ["Возраст катализатора, топливо"], "solutions": ["Эндоскопия"] },
+    { "code": "P0700", "title": "Ошибка от блока Aisin 8AT", "system": "КПП / 8AT", "severity": "high", "canDrive": false, "symptoms": ["Аварийный режим АКПП"], "causes": ["Сопутствующий код TCM"], "solutions": ["Диагностика TCM и уровня ATF"] },
+    { "code": "C0035", "title": "Датчик ABS переднего левого колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["ABS/ESP на панели"], "causes": ["Грязь или обрыв"], "solutions": ["Очистить ступицу"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Гирлянда ошибок"], "causes": ["Просадка АКБ"], "solutions": ["Проверить АКБ AGM и EF14"] },
+    { "code": "U0121", "title": "Потеря связи с ABS/ESP", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["ABS/ESP"], "causes": ["Слабый АКБ, EF25"], "solutions": ["Проверить EF25 и заряд"] }
+  ],
+  "commonIssues": [
+    { "id": "screens-freeze", "title": "Подвисания трёхэкранной мультимедиа (IHU)", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Мультимедиа", "description": "Встречается при старых версиях прошивки или неофициальной русификации.", "fix": "Аккуратное обновление проверенной прошивки у профильных специалистов.", "approxCostRub": "5 000–15 000 ₽" },
+    { "id": "brake-warp", "title": "Биение передних тормозных дисков", "mileageRange": "25 000–55 000 км", "frequency": "Средняя", "system": "Тормоза", "description": "Тяжёлый и быстрый кроссовер (238 л.с.) перегревает штатные диски при активном стиле езды.", "fix": "Замена на Zimmermann или Sangsin SD4401 с колодками ATE/NIBK.", "approxCostRub": "16 000–28 000 ₽" },
+    { "id": "agm-discharge", "title": "Разряд штатного АКБ при долгой стоянке", "mileageRange": "Зимой", "frequency": "Средняя", "system": "Электрика", "description": "Постоянное энергопотребление блоков и телематики.", "fix": "Зарядка AGM-режимом или замена на Exide EK700 / Varta AGM.", "approxCostRub": "16 800–20 000 ₽" },
+    { "id": "haldex-oil-dark", "title": "Потемнение масла в муфте Haldex 6 уже к 35 000 км", "mileageRange": "35 000–50 000 км", "frequency": "Частая", "system": "Полный привод", "description": "При активной езде и пробуксовках на сетке насоса скапливаются отложения.", "fix": "Своевременная замена масла раз в 40 000 км с чисткой сетки.", "approxCostRub": "5 500–8 000 ₽" },
+    { "id": "windshield-cracks", "title": "Чувствительность крупного лобового стекла с обогревом к сколам", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Кузов", "description": "Замена оригинала на авто с проекцией и камерой ADAS стоит дорого.", "fix": "Оклейка атермальной защитной плёнкой или КАСКО со стеклянной опцией.", "approxCostRub": "15 000–25 000 ₽" }
+  ],
+  "faq": [
+    { "question": "Какое масло лучше лить в Geely Monjaro?", "answer": "Строго синтетику 0W-20 с допуском Volvo VCC RBS0-2AE / ACEA C5. Заправочный объём при замене — 5.6 л." },
+    { "question": "Какой бензин заливать в Джили Монджаро?", "answer": "Рекомендуется строго АИ-95 (в жару и при активной езде допустим АИ-98). АИ-92 для мотора 238 л.с. не рекомендуется." },
+    { "question": "Когда менять масло в АКПП Aisin 8AT на Monjaro?", "answer": "Частичную замену (~4 л жидкости AW-1/WS) рекомендуется делать каждые 50 000–60 000 км." },
+    { "question": "Когда менять ремень ГРМ на Geely Monjaro?", "answer": "Двигатель JLH-4G20TDB (Drive-E) имеет ременной привод ГРМ. Профилактическая замена комплекта с роликами — на 90 000–120 000 км." },
+    { "question": "Какая разболтовка и вылет дисков на Geely Monjaro?", "answer": "5×108 (как у Volvo), ЦО 63.4 мм, штатный вылет ET48, момент затяжки колёсных болтов 140 Н·м." },
+    { "question": "Какой аккумулятор ставить на Монджаро?", "answer": "Европейский корпус L3 (278×175×190 мм), обратная полярность (-/+), строго AGM 70 А·ч (или качественный EFB)." },
+    { "question": "Где находится предохранитель прикуривателя на Geely Monjaro?", "answer": "В салонном блоке слева под приборной панелью, позиция F11 (15A, micro)." }
+  ]
+}

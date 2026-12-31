@@ -1,0 +1,681 @@
+{
+  "id": "haval-dargo",
+  "brand": {
+    "slug": "haval",
+    "name": "Haval",
+    "nameRu": "Хавейл",
+    "country": "Китай"
+  },
+  "slug": "dargo",
+  "name": "Dargo",
+  "nameRu": "Дарго",
+  "generation": "I поколение (включая версию Dargo X)",
+  "years": "2022–2026",
+  "bodyType": "Кроссовер повышенной проходимости",
+  "popularityRank": 3,
+  "updatedAt": "2026-12-31",
+  "summary": "Популярный брутальный кроссовер Haval локальной сборки в Туле на платформе L.E.M.O.N. Оснащается новым двухлитровым турбомотором GW4N20 (192 л.с., цикл Миллера, прямой впрыск) в паре с 7-ступенчатым мокрым роботом 7DCT и полным приводом с муфтой Haldex (в версии X — блокировка заднего дифференциала).",
+  "assembly": "РФ (завод «Хавейл Мотор Мануфэкчуринг Рус», Тульская обл.)",
+  "groundClearanceMm": 200,
+  "tankVolumeL": 60,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "GW4N20 2.0T (192 л.с.)" },
+    { "label": "Коробка передач", "value": "7DCT (7DCT450, мокрый робот)" },
+    { "label": "Масло ДВС", "value": "0W-20 API SP / C5 (5.2 л)" },
+    { "label": "Свечной зазор", "value": "0.8–0.9 мм" },
+    { "label": "Момент колёс", "value": "120 Н·м" },
+    { "label": "Разболтовка", "value": "5×114.3, ЦО 66.6 мм" },
+    { "label": "Шины (штатные)", "value": "235/65 R18 / 235/60 R19" },
+    { "label": "Давление в шинах", "value": "2.4 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (Pinch Tab)" },
+    { "label": "АКБ", "value": "70 А·ч L3 (EFB / AGM, обр.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (8.5–9.0 л)" },
+    { "label": "Клиренс", "value": "200 мм" },
+    { "label": "Топливный бак", "value": "60 л" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×114.3",
+    "centerBoreMm": "66.6 мм",
+    "fasteners": "Гайка/болт M14×1.5 (ключ 19)",
+    "wheelTorqueNm": "120 Н·м",
+    "tirePressureBar": "2.4 бар (допускается снижение на бездорожье)",
+    "spareWheel": "Докатка R18 / полноразмерное (по комплектации)",
+    "sizes": [
+      { "rim": "7.5J × R18", "tire": "235/65 R18", "width": "7.5J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.5J × R19", "tire": "235/60 R19", "width": "7.5J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.0J × R17", "tire": "235/70 R17", "width": "7.0J", "offsetEt": "ET42", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3)",
+      "capacityAh": "70 А·ч",
+      "ccaA": "640–720 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 (EFB / AGM)",
+      "notes": "Из-за системы Start/Stop, обогрева лобового и большого числа электронных блоков рекомендуется устанавливать только EFB или AGM батареи.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 70 А·ч 660A (L3)", "sku": "L3.70.066.A", "approxPriceRub": 10800 },
+        { "brand": "Topla", "model": "EFB Stop&Go 70 А·ч 680A", "sku": "118070", "approxPriceRub": 12200 },
+        { "brand": "Varta", "model": "Blue Dynamic EFB 70 А·ч", "sku": "570500065", "approxPriceRub": 15400 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED (круглая оптика)", "note": "Неразборная блок-фара" },
+      { "position": "Передние ПТФ", "type": "LED", "note": "В нижней части бампера" },
+      { "position": "Задний ход", "type": "LED / W16W", "note": "Зависит от партии" },
+      { "position": "Подсветка номера", "type": "LED-модуль", "note": "Штатная светодиодная" },
+      { "position": "Салон / багажник", "type": "W5W (T10) / LED", "note": "Освещение плафонов" }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Haval Dargo (2022–2026): ТО-0…ТО-10, расходники, масла, шины, предохранители и ошибки",
+      "description": "Подробный справочник владельца Haval Dargo и Dargo X (2.0T GW4N20 192 л.с.): регламент ТО, OEM-артикулы и аналоги, допуски масел 0W-20, шины R18/R19, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО Haval Dargo (ТО-0 — ТО-10, до 100 000 км) + калькулятор и CSV",
+      "description": "Полный график обслуживания Хавейл Дарго с онлайн-калькулятором цены (оригинал vs аналоги, дилер vs сервис), чек-листом и выгрузкой в CSV."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Haval Dargo: фильтры, колодки, диски, свечи, 7DCT, подвеска",
+      "description": "OEM-артикулы и проверенные аналоги для Haval Dargo 2.0T GW4N20 с расчётом экономии % и быстрым поиском на Ozon, Яндекс Маркете и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в Haval Dargo (GW4N20): объёмы, допуски, 7DCT, Haldex, редукторы",
+      "description": "Объёмы и допуски тех. жидкостей Хавейл Дарго: моторное масло 0W-20 API SP/C5 (5.2 л), робот 7DCT, антифриз G12+, тормозная DOT-4, муфта 4WD и редукторы."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Haval Dargo: схемы и таблицы блоков (салон / подкапотка)",
+      "description": "Интерактивная ISO-сетка и расшифровка всех предохранителей и реле Хавейл Дарго с поиском по потребителю и признаками неисправности."
+    },
+    "oshibki": {
+      "title": "Коды ошибок OBD-II и детские болячки Haval Dargo: расшифровка и решения",
+      "description": "Частые коды ошибок Хавейл Дарго (P0300, P0171, P0299, P0420, P0700, C0035, U0100) и список типовых проблем кроссовера."
+    },
+    "shiny": {
+      "title": "Шины, диски (ET45, 5×114.3), давление, АКБ и лампы Haval Dargo",
+      "description": "Размеры шин и дисков Хавейл Дарго и Дарго X (R17, R18, R19), разболтовка 5×114.3, вылет ET45, ЦО 66.6, подбор АКБ L3 EFB и лампы."
+    }
+  },
+  "engines": [
+    {
+      "id": "gw4n20",
+      "code": "GW4N20",
+      "name": "2.0T (2WD / 4WD)",
+      "displacement": "2.0 л (1998 см³)",
+      "fuel": "Бензин АИ-92/95",
+      "powerHp": 192,
+      "torqueNm": 320,
+      "drive": "2WD / 4WD",
+      "transmission": "7DCT (7DCT450)",
+      "oilVolumeL": 5.2,
+      "notes": "Алюминиевый блок, степень сжатия 12:1, цикл Миллера, прямой впрыск (GDI). Допускается АИ-92, но для безопасной работы без детонации и сохранения катализатора рекомендуется АИ-95. Масло — строго 0W-20 API SP / ACEA C5."
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после притирки деталей и контрольный осмотр ходовой.",
+      "estimatedDealerWorkRub": 3800,
+      "estimatedIndependentWorkRub": 2000,
+      "tasks": [
+        { "name": "Моторное масло 0W-20 (5.2 л)", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Протяжка колёсных болтов и осмотр снизу", "action": "check" },
+        { "name": "Компьютерная диагностика", "action": "check" }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ежегодное ТО",
+      "description": "Первое обязательное плановое обслуживание.",
+      "estimatedDealerWorkRub": 7500,
+      "estimatedIndependentWorkRub": 3600,
+      "tasks": [
+        { "name": "Моторное масло (5.2 л)", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Шайба сливной пробки", "action": "replace", "consumableId": "drain-plug" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" },
+        { "name": "Диагностика тормозов и подвески", "action": "check" }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "Расширенное ТО (воздушный фильтр + тормоза)",
+      "description": "Добавляется обязательная замена воздушного фильтра и смазка суппортов.",
+      "estimatedDealerWorkRub": 9800,
+      "estimatedIndependentWorkRub": 4700,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр двигателя", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Обслуживание направляющих суппортов", "action": "service" }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "Среднее ТО (свечи и тормозная жидкость)",
+      "description": "Замена свечей зажигания и тормозной жидкости.",
+      "estimatedDealerWorkRub": 13900,
+      "estimatedIndependentWorkRub": 6800,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Свечи зажигания (4 шт.)", "action": "replace", "consumableId": "spark-plugs" },
+        { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (7DCT, муфта 4WD, редукторы)",
+      "description": "Комплексное обслуживание полноприводной трансмиссии и робота 7DCT.",
+      "estimatedDealerWorkRub": 21500,
+      "estimatedIndependentWorkRub": 10800,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Масло и фильтр КПП 7DCT", "action": "replace", "fluidId": "dct-oil", "consumableId": "dct-filter" },
+        { "name": "Масло в муфте Haldex (для 4WD)", "action": "replace", "fluidId": "haldex-oil" },
+        { "name": "Масло в редукторах (перед/зад, 4WD)", "action": "replace", "fluidId": "gear-oil" }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "Плановое ТО + диагностика подвески",
+      "description": "Замена расходников и проверка ходовой после бездорожья.",
+      "estimatedDealerWorkRub": 10800,
+      "estimatedIndependentWorkRub": 5200,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Проверка стоек стабилизатора и колодок", "action": "check", "consumableId": "stab-links" }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (свечи, антифриз, тормозная)",
+      "description": "Плановая замена антифриза, тормозной жидкости и свечей зажигания.",
+      "estimatedDealerWorkRub": 23000,
+      "estimatedIndependentWorkRub": 11600,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" },
+        { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" },
+        { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" },
+        { "name": "Мойка радиаторов с разбором", "action": "service" }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "Плановое ТО + ревизия тормозных дисков",
+      "description": "Базовый сервис и измерение толщины тормозных дисков.",
+      "estimatedDealerWorkRub": 11400,
+      "estimatedIndependentWorkRub": 5500,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Проверка передних и задних дисков", "action": "check", "consumableId": "front-discs" }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (7DCT, Haldex, приводной ремень)",
+      "description": "Повторное обслуживание трансмиссии и замена приводного ремня.",
+      "estimatedDealerWorkRub": 25500,
+      "estimatedIndependentWorkRub": 12800,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Масло и фильтр КПП 7DCT", "action": "replace", "fluidId": "dct-oil", "consumableId": "dct-filter" },
+        { "name": "Масло в муфте Haldex и редукторах", "action": "replace", "fluidId": "haldex-oil" },
+        { "name": "Приводной ремень навесного оборудования", "action": "replace", "consumableId": "drive-belt" }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "Среднее ТО-90 (свечи и тормозная жидкость)",
+      "description": "Очередная замена свечей и тормозной жидкости.",
+      "estimatedDealerWorkRub": 14800,
+      "estimatedIndependentWorkRub": 7400,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" },
+        { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (проверка ГРМ и катализатора)",
+      "description": "Диагностика цепи ГРМ, эндоскопия цилиндров, ревизия топливной сетки.",
+      "estimatedDealerWorkRub": 19800,
+      "estimatedIndependentWorkRub": 9900,
+      "tasks": [
+        { "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" },
+        { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" },
+        { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" },
+        { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" },
+        { "name": "Контроль вытяжения цепи ГРМ", "action": "check" },
+        { "name": "Чистка дросселя и топливной сетки", "action": "service" }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр двигателя (картридж / корпус)",
+      "oemNumber": "1017100XEN01",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 820,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 10000,
+      "notes": "На двигателе GW4N20 используется свой фильтр — проверяйте применяемость именно по VIN.",
+      "analogs": [
+        { "brand": "MANN-FILTER", "partNumber": "W 712/95", "tier": "premium", "approxPriceRub": 980, "notes": "Сверяйте резьбу и высоту перед заказом" },
+        { "brand": "Filtron", "partNumber": "OP 575", "tier": "optimal", "approxPriceRub": 490 },
+        { "brand": "Miles", "partNumber": "AFOS185", "tier": "budget", "approxPriceRub": 380 }
+      ]
+    },
+    {
+      "id": "drain-plug",
+      "category": "Фильтры",
+      "name": "Шайба сливной пробки поддона",
+      "oemNumber": "1009301XEN01",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 290,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 10000,
+      "analogs": [
+        { "brand": "Elring", "partNumber": "115.100", "tier": "optimal", "approxPriceRub": 120 },
+        { "brand": "Masuma", "partNumber": "M-42", "tier": "optimal", "approxPriceRub": 240 }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "1109110XGW01A",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 1050,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 20000,
+      "analogs": [
+        { "brand": "Filtron", "partNumber": "AP 196/7", "tier": "optimal", "approxPriceRub": 720 },
+        { "brand": "BIG Filter", "partNumber": "GB-95079", "tier": "optimal", "approxPriceRub": 590 }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "8104400XGW01A",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 1200,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 10000,
+      "analogs": [
+        { "brand": "RAF Filter", "partNumber": "RF003HAV", "tier": "optimal", "approxPriceRub": 850 },
+        { "brand": "BIG Filter", "partNumber": "GB-9997C", "tier": "budget", "approxPriceRub": 540 }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "3501110XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 5100,
+      "unit": "компл.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 35000,
+      "analogs": [
+        { "brand": "NIBK", "partNumber": "PN0688", "tier": "premium", "approxPriceRub": 4650 },
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SP4391", "tier": "optimal", "approxPriceRub": 3100 },
+        { "brand": "Miles", "partNumber": "E410512", "tier": "budget", "approxPriceRub": 2250 }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "3502110XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 4100,
+      "unit": "компл.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 50000,
+      "notes": "Разведение суппортов EPB выполняется сканером.",
+      "analogs": [
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SP4392", "tier": "optimal", "approxPriceRub": 2550 },
+        { "brand": "Miles", "partNumber": "E410513", "tier": "budget", "approxPriceRub": 1890 }
+      ]
+    },
+    {
+      "id": "front-discs",
+      "category": "Тормозная система",
+      "name": "Передние тормозные диски (1 шт.)",
+      "oemNumber": "3501105XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 8200,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 70000,
+      "analogs": [
+        { "brand": "Sangsin (Hi-Q)", "partNumber": "SD4391", "tier": "optimal", "approxPriceRub": 5700 },
+        { "brand": "Miles", "partNumber": "K002210", "tier": "budget", "approxPriceRub": 4600 }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (комплект 4 шт.)",
+      "oemNumber": "3707100XEN01",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 5200,
+      "unit": "компл. 4 шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 30000,
+      "analogs": [
+        { "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 5400 },
+        { "brand": "TORCH", "partNumber": "LD7RIU", "tier": "optimal", "approxPriceRub": 2300 }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 + 450 мм)",
+      "oemNumber": "5205120XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 2350,
+      "unit": "пара",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 15000,
+      "analogs": [
+        { "brand": "Bosch Aerotwin", "partNumber": "A 864 S", "tier": "premium", "approxPriceRub": 2550 },
+        { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }
+      ]
+    },
+    {
+      "id": "dct-filter",
+      "category": "Трансмиссия и ремни",
+      "name": "Фильтр-картридж КПП 7DCT450",
+      "oemNumber": "1701405XGW01A",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 2600,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 40000,
+      "analogs": [
+        { "brand": "Miles", "partNumber": "AFG085", "tier": "optimal", "approxPriceRub": 1650 },
+        { "brand": "SAT", "partNumber": "ST-1701405XGW01A", "tier": "budget", "approxPriceRub": 1350 }
+      ]
+    },
+    {
+      "id": "drive-belt",
+      "category": "Трансмиссия и ремни",
+      "name": "Приводной ремень навесного оборудования",
+      "oemNumber": "1025100XEN01",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 2400,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 80000,
+      "analogs": [
+        { "brand": "Gates", "partNumber": "6PK1240", "tier": "premium", "approxPriceRub": 1850 },
+        { "brand": "Contitech", "partNumber": "6PK1240", "tier": "optimal", "approxPriceRub": 1750 }
+      ]
+    },
+    {
+      "id": "stab-links",
+      "category": "Подвеска и рулевое",
+      "name": "Стойка переднего стабилизатора",
+      "oemNumber": "2906110XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 2100,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 45000,
+      "analogs": [
+        { "brand": "CTR", "partNumber": "CL0680", "tier": "premium", "approxPriceRub": 1450 },
+        { "brand": "Lynxauto", "partNumber": "C7618LR", "tier": "optimal", "approxPriceRub": 1150 }
+      ]
+    },
+    {
+      "id": "battery-70ah",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор EFB 70 А·ч (L3, обр. пол.)",
+      "oemNumber": "3703100XKV3AA",
+      "oemBrand": "Great Wall / Haval",
+      "approxOemPriceRub": 13900,
+      "unit": "шт.",
+      "compatibleEngines": ["gw4n20"],
+      "intervalKm": 60000,
+      "analogs": [
+        { "brand": "Topla", "partNumber": "118070", "tier": "premium", "approxPriceRub": 12200 },
+        { "brand": "Mutlu", "partNumber": "L3.70.066.A", "tier": "optimal", "approxPriceRub": 10800 }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло",
+      "viscosity": "0W-20",
+      "specifications": ["API SP", "ACEA C5", "ILSAC GF-6A"],
+      "volumeL": "5.2 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 5900,
+      "recommendedBrands": ["LUKOIL Genesis Armortech JP 0W-20", "ZIC Zero 20 0W-20", "Rolf Ultra 0W-20 C5"],
+      "recommendedProducts": [
+        { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 },
+        { "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 },
+        { "brand": "S-Oil", "name": "7 Red #9 SP 0W-20 (4 л)", "sku": "E108280", "approxPriceRub": 3100 }
+      ],
+      "notes": "Двигатель GW4N20 рассчитан строго на маловязкое масло 0W-20 API SP / ACEA C5 (защита от LSPI и корректная работа фазовращателей). Покупайте 4 л + 2×1 л."
+    },
+    {
+      "id": "dct-oil",
+      "system": "Коробка передач",
+      "name": "Масло для робота 7DCT450",
+      "viscosity": "DCTF",
+      "specifications": ["Great Wall DCTF", "BOT 351 C4"],
+      "volumeL": "5.5–6.0 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 8200,
+      "recommendedBrands": ["ZIC DCTF Multi", "LUKOIL DCTF", "Ravenol DCT/DSG"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "DCTF Multi (4 л)", "sku": "162665", "approxPriceRub": 4600 },
+        { "brand": "LUKOIL", "name": "DCTF (4 л)", "sku": "3689578", "approxPriceRub": 4200 }
+      ]
+    },
+    {
+      "id": "haldex-oil",
+      "system": "Полный привод",
+      "name": "Масло в муфте 4WD (Haldex)",
+      "viscosity": "AWD Coupling Oil",
+      "specifications": ["Haldex Gen 5"],
+      "volumeL": "0.65–0.85 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 3600,
+      "recommendedBrands": ["VAG G060175A2", "Febi 101172"],
+      "recommendedProducts": [
+        { "brand": "VAG / Haldex", "name": "G060175A2 (0.85 л)", "sku": "G060175A2", "approxPriceRub": 4200 },
+        { "brand": "Febi", "name": "101172 (0.85 л)", "sku": "101172", "approxPriceRub": 2650 }
+      ]
+    },
+    {
+      "id": "gear-oil",
+      "system": "Полный привод",
+      "name": "Масло в угловом и заднем редукторах",
+      "viscosity": "75W-90",
+      "specifications": ["API GL-5"],
+      "volumeL": "0.5 л / 0.65 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 1950,
+      "recommendedBrands": ["ZIC GFT 75W-90", "LUKOIL Gear GL-5"],
+      "recommendedProducts": [
+        { "brand": "ZIC", "name": "GFT 75W-90 (1 л)", "sku": "132629", "approxPriceRub": 1050 }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Антифриз",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": ["G12+", "OAT"],
+      "volumeL": "8.5–9.0 л",
+      "intervalKm": 60000,
+      "intervalMonths": 60,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 2900,
+      "recommendedBrands": ["Coolstream Premium", "Sintec Lux G12+"],
+      "recommendedProducts": [
+        { "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4",
+      "specifications": ["DOT-4 Class 6"],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": ["gw4n20"],
+      "approxPriceRub": 1050,
+      "recommendedBrands": ["ATE SL.6", "Rosdot 6"],
+      "recommendedProducts": [
+        { "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Блок предохранителей в салоне",
+      "location": "Слева под рулевой колонкой, за съёмной крышкой",
+      "accessTip": "Потяните крышку на себя, используйте пинцет из моторного отсека.",
+      "imageNote": "Нумерация слотов совпадает с табличкой на внутренней стороне крышки.",
+      "fuses": [
+        { "slot": "IF02", "amperage": "10A", "type": "micro", "consumer": "Разъём OBD-II", "symptom": "Нет питания диагностического сканера" },
+        { "slot": "IF05", "amperage": "15A", "type": "micro", "consumer": "Розетка 12В / прикуриватель", "symptom": "Не работают зарядка и компрессор" },
+        { "slot": "IF06", "amperage": "10A", "type": "micro", "consumer": "USB-порты", "symptom": "Не заряжает смартфон, нет CarPlay" },
+        { "slot": "IF09", "amperage": "20A", "type": "micro", "consumer": "Обогрев передних сидений", "symptom": "Не греют сиденья" },
+        { "slot": "IF12", "amperage": "15A", "type": "micro", "consumer": "Обогрев руля", "symptom": "Нет нагрева руля" },
+        { "slot": "IF15", "amperage": "10A", "type": "micro", "consumer": "Цифровая панель приборов", "symptom": "Тёмный экран приборки" },
+        { "slot": "IF17", "amperage": "15A", "type": "micro", "consumer": "Мультимедийная система", "symptom": "Не включается экран ГУ" },
+        { "slot": "IF21", "amperage": "15A", "type": "micro", "consumer": "Стеклоомыватель", "symptom": "Не подаётся омывающая жидкость" },
+        { "slot": "IF22", "amperage": "20A", "type": "micro", "consumer": "Панорамная крыша / люк", "symptom": "Люк не открывается" },
+        { "slot": "IF28", "amperage": "10A", "type": "micro", "consumer": "Климат-контроль", "symptom": "Не работает вентилятор печки" },
+        { "slot": "IF35", "amperage": "15A", "type": "micro", "consumer": "Обогрев форсунок омывателя", "symptom": "Замерзают форсунки" },
+        { "slot": "IF38", "amperage": "10A", "type": "micro", "consumer": "Камеры 360° и парктроники", "symptom": "Нет изображения с камер" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Блок предохранителей под капотом",
+      "location": "Слева в моторном отсеке рядом с аккумулятором",
+      "accessTip": "Нажмите боковые фиксаторы и снимите крышку вертикально вверх.",
+      "imageNote": "Крупные предохранители 30–40A проверяйте при отключённой клемме «−» АКБ.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Вентилятор охлаждения радиатора", "symptom": "Перегрев двигателя" },
+        { "slot": "EF04", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла (левый)", "symptom": "Не греет левая зона" },
+        { "slot": "EF05", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла (правый)", "symptom": "Не греет правая зона" },
+        { "slot": "EF06", "amperage": "40A", "type": "maxi", "consumer": "ЭУР (EPS)", "symptom": "Тяжёлый руль, индикатор EPS" },
+        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Нет пуска, нет давления топлива" },
+        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троение, P0300–P0304" },
+        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)", "symptom": "Ошибка U0100, не заводится" },
+        { "slot": "EF17", "amperage": "15A", "type": "micro", "consumer": "Левая фара LED", "symptom": "Не горит левая фара" },
+        { "slot": "EF18", "amperage": "15A", "type": "micro", "consumer": "Правая фара LED", "symptom": "Не горит правая фара" },
+        { "slot": "EF24", "amperage": "20A", "type": "micro", "consumer": "Электроручник EPB", "symptom": "Ошибка ручника" },
+        { "slot": "EF26", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "EF29", "amperage": "25A", "type": "micro", "consumer": "Блок муфты 4WD и блокировки", "symptom": "Ошибка 4WD" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле зажигания", "symptom": "Нет питания ЭБУ" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Троение", "Мигает Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["Считать по цилиндрам", "Проверить свечи и катушки"] },
+    { "code": "P0301", "title": "Пропуск зажигания в цилиндре №1", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация ДВС"], "causes": ["Катушка или свеча №1"], "solutions": ["Перестановка катушки для локализации"] },
+    { "code": "P0302", "title": "Пропуск зажигания в цилиндре №2", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Троение под нагрузкой"], "causes": ["Катушка или свеча №2"], "solutions": ["Проверка катушки и свечи"] },
+    { "code": "P0303", "title": "Пропуск зажигания в цилиндре №3", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Провалы тяги"], "causes": ["Катушка или свеча №3"], "solutions": ["Проверка свечи/катушки"] },
+    { "code": "P0304", "title": "Пропуск зажигания в цилиндре №4", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация"], "causes": ["Катушка или свеча №4"], "solutions": ["Осмотр разъёма и замена"] },
+    { "code": "P0171", "title": "Бедная смесь (Банк 1)", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Вырос расход топлива"], "causes": ["Подсос воздуха", "Датчик MAP"], "solutions": ["Дымогенератор впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбина", "severity": "medium", "canDrive": true, "symptoms": ["Потеря мощности"], "causes": ["Хомут интеркулера", "Актуатор турбины"], "solutions": ["Опрессовка впуска"] },
+    { "code": "P0420", "title": "Низкая эффективность катализатора", "system": "Двигатель / выхлоп", "severity": "low", "canDrive": true, "symptoms": ["Check Engine"], "causes": ["Износ катализатора", "Лямбда-зонд"], "solutions": ["Эндоскопия сот"] },
+    { "code": "P0700", "title": "Ошибка от блока управления 7DCT", "system": "КПП / 7DCT", "severity": "high", "canDrive": false, "symptoms": ["Аварийный режим коробки"], "causes": ["Сопутствующий код в блоке TCM"], "solutions": ["Считать коды TCM", "Проверить масло DCTF"] },
+    { "code": "C0035", "title": "Датчик скорости переднего левого колеса ABS", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят ABS/ESP"], "causes": ["Грязь после бездорожья", "Обрыв провода"], "solutions": ["Очистить ступицу и разъём"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Гирлянда ошибок"], "causes": ["Просадка АКБ", "Предохранитель EF14"], "solutions": ["Зарядить АКБ, проверить EF14"] },
+    { "code": "U0121", "title": "Потеря связи с блоком ABS/ESP", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["ABS/ESP на приборке"], "causes": ["Слабый АКБ", "Влага в разъёме"], "solutions": ["Проверить EF26 и жгут"] }
+  ],
+  "commonIssues": [
+    { "id": "brake-dust", "title": "Скрип и быстрый износ передних колодок", "mileageRange": "20 000–35 000 км", "frequency": "Частая", "system": "Тормоза", "description": "Тяжёлый кроссовер быстро съедает мягкие штатные колодки.", "fix": "Замена на Sangsin SP4391 или NIBK PN0688.", "approxCostRub": "4 500–7 000 ₽" },
+    { "id": "battery-winter", "title": "Просадка АКБ зимой и плавающие ошибки", "mileageRange": "1–2 зима", "frequency": "Средняя", "system": "Электрика", "description": "Короткие поездки с обогревами быстро разряжают батарею.", "fix": "Периодическая дозарядка или замена на EFB 70 А·ч.", "approxCostRub": "10 800–15 500 ₽" },
+    { "id": "multimedia-glitches", "title": "Подвисания ГУ и потери CarPlay", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Мультимедиа", "description": "Временные зависания экрана или сброс подключения телефона.", "fix": "Обновление прошивки у дилера и качественный USB-кабель.", "approxCostRub": "0–2 000 ₽" },
+    { "id": "mud-abs", "title": "Налипание грязи на датчики ABS после бездорожья", "mileageRange": "После выездов", "frequency": "Средняя", "system": "ABS / ESP", "description": "После глубоких луж и глины загораются ошибки ABS/ESP.", "fix": "Тщательная мойка колёсных арок и ступиц.", "approxCostRub": "0–800 ₽" },
+    { "id": "windshield-stone", "title": "Склонность почти вертикального лобового к сколам", "mileageRange": "Любой пробег", "frequency": "Частая", "system": "Кузов", "description": "Геометрия стекла делает его уязвимым к камням на трассе.", "fix": "Своевременный ремонт сколов или защитная плёнка.", "approxCostRub": "1 500–3 500 ₽" }
+  ],
+  "faq": [
+    { "question": "Какое масло заливать в Haval Dargo 2.0T GW4N20?", "answer": "Завод требует маловязкое синтетическое масло 0W-20 с допуском API SP и ACEA C5 (объём при замене — 5.2 л)." },
+    { "question": "Какой бензин лить в Хавейл Дарго?", "answer": "Формально допустим АИ-92, но из-за высокой степени сжатия (12:1) и турбины в жару и на трассе рекомендуется АИ-95." },
+    { "question": "Когда менять масло в роботе 7DCT и муфте 4WD на Dargo?", "answer": "Оптимально менять каждые 40 000 км: 5.5–6.0 л масла DCTF + фильтр 1701405XGW01A и ~0.75 л масла в муфте Haldex с промывкой сетки." },
+    { "question": "Какие размеры шин и дисков подходят на Haval Dargo?", "answer": "Штатные: 235/65 R18 и 235/60 R19 (диск 7.5J ET45). Разболтовка 5×114.3, ЦО 66.6 мм, момент затяжки 120 Н·м." },
+    { "question": "Какой аккумулятор ставить на Haval Dargo?", "answer": "Европейский корпус L3 (278×175×190 мм), обратная полярность (-/+), 70 А·ч типа EFB или AGM." },
+    { "question": "Где находится предохранитель прикуривателя в Dargo?", "answer": "В салонном блоке слева под рулевой колонкой, слот IF05 номиналом 15A (micro)." },
+    { "question": "Сколько стоит ТО-1 на Haval Dargo?", "answer": "В профильном сервисе с аналогами около 10 500–13 500 ₽, у дилера — 17 000–22 000 ₽." }
+  ]
+}

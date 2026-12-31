@@ -25,13 +25,13 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
 
 function getSystemGroup(sys: string): string {
   const s = sys.toLowerCase();
-  if (s.includes('7dct') || s.includes('кпп')) return '7DCT';
+  if (s.includes('7dct') || s.includes('кпп') || s.includes('8at') || s.includes('акпп')) return 'КПП';
   if (s.includes('abs') || s.includes('esp')) return 'ABS / ESP';
   if (s.includes('can') || s.includes('электр')) return 'CAN / электрика';
   return 'Двигатель';
 }
 
-const groupNames = ['all', 'Двигатель', '7DCT', 'ABS / ESP', 'CAN / электрика'];
+const groupNames = ['all', 'Двигатель', 'КПП', 'ABS / ESP', 'CAN / электрика'];
 const groupLabels: Record<string, string> = { all: 'Все системы' };
 ---
 
