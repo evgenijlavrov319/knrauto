@@ -1,0 +1,109 @@
+import havalJolionRaw from './models/haval-jolion.json';
+import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
+
+export const ALL_MODELS: CarModelData[] = [havalJolionRaw as CarModelData];
+
+export const MVP_ROADMAP: RoadmapModel[] = [
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'jolion', modelName: 'Jolion', years: '2021–2026', rank: 1, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'f7', modelName: 'F7', years: '2019–2026', rank: 2, ready: false },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'dargo', modelName: 'Dargo', years: '2022–2026', rank: 3, ready: false },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'coolray', modelName: 'Coolray', years: '2020–2026', rank: 4, ready: false },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'monjaro', modelName: 'Monjaro', years: '2022–2026', rank: 5, ready: false },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'atlas', modelName: 'Atlas', years: '2018–2026', rank: 6, ready: false },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-4-pro', modelName: 'Tiggo 4 Pro', years: '2022–2026', rank: 7, ready: false },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7-pro-max', modelName: 'Tiggo 7 Pro Max', years: '2023–2026', rank: 8, ready: false },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-8-pro-max', modelName: 'Tiggo 8 Pro Max', years: '2022–2026', rank: 9, ready: false },
+  { brandSlug: 'omoda', brandName: 'Omoda', modelSlug: 'c5', modelName: 'C5', years: '2022–2026', rank: 10, ready: false },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'uni-k', modelName: 'Uni-K', years: '2022–2026', rank: 11, ready: false },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs55-plus', modelName: 'CS55 Plus', years: '2022–2026', rank: 12, ready: false },
+  { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'txl', modelName: 'TXL', years: '2021–2026', rank: 13, ready: false },
+  { brandSlug: 'tank', brandName: 'Tank', modelSlug: '300', modelName: '300', years: '2023–2026', rank: 14, ready: false },
+  { brandSlug: 'lixiang', brandName: 'LiXiang', modelSlug: 'l7', modelName: 'L7', years: '2023–2026', rank: 15, ready: false },
+];
+
+export function getModelBySlugs(brandSlug: string, modelSlug: string): CarModelData | undefined {
+  return ALL_MODELS.find((m) => m.brand.slug === brandSlug && m.slug === modelSlug);
+}
+
+export function getUniqueBrands(): { slug: string; name: string; readyModels: RoadmapModel[]; allModels: RoadmapModel[] }[] {
+  const map = new Map<string, { slug: string; name: string; readyModels: RoadmapModel[]; allModels: RoadmapModel[] }>();
+  for (const item of MVP_ROADMAP) {
+    let entry = map.get(item.brandSlug);
+    if (!entry) {
+      entry = { slug: item.brandSlug, name: item.brandName, readyModels: [], allModels: [] };
+      map.set(item.brandSlug, entry);
+    }
+    entry.allModels.push(item);
+    if (item.ready) entry.readyModels.push(item);
+  }
+  return Array.from(map.values());
+}
+
+export function getSearchIndex(): SearchIndexItem[] {
+  const items: SearchIndexItem[] = [];
+
+  for (const m of ALL_MODELS) {
+    const baseUrl = `/${m.brand.slug}/${m.slug}/`;
+    items.push({
+      type: 'model',
+      code: `${m.brand.name} ${m.name}`,
+      title: `${m.brand.name} ${m.name} (${m.years})`,
+      subtitle: `${m.generation} • ${m.engines.map((e) => e.code).join(', ')}`,
+      url: baseUrl,
+      brandName: m.brand.name,
+      modelName: m.name,
+    });
+
+    for (const c of m.consumables) {
+      items.push({
+        type: 'part',
+        code: c.oemNumber,
+        title: c.name,
+        subtitle: `OEM ${c.oemBrand} • ~${c.approxOemPriceRub.toLocaleString('ru-RU')} ₽`,
+        url: `${baseUrl}rashodniki/#${c.id}`,
+        brandName: m.brand.name,
+        modelName: m.name,
+      });
+
+      for (const a of c.analogs) {
+        items.push({
+          type: 'analog',
+          code: a.partNumber,
+          title: `${a.brand} — аналог (${c.name})`,
+          subtitle: `Замена для OEM ${c.oemNumber} • ~${a.approxPriceRub.toLocaleString('ru-RU')} ₽`,
+          url: `${baseUrl}rashodniki/#${c.id}`,
+          brandName: m.brand.name,
+          modelName: m.name,
+        });
+      }
+    }
+
+    for (const err of m.errorCodes) {
+      items.push({
+        type: 'error',
+        code: err.code,
+        title: err.title,
+        subtitle: `Ошибка OBD-II • ${err.system}`,
+        url: `${baseUrl}oshibki/#${err.code.toLowerCase()}`,
+        brandName: m.brand.name,
+        modelName: m.name,
+      });
+    }
+
+    for (const box of m.fuseBoxes) {
+      for (const f of box.fuses) {
+        items.push({
+          type: 'fuse',
+          code: `${f.slot} (${f.amperage})`,
+          title: f.consumer,
+          subtitle: box.name,
+          url: `${baseUrl}predohraniteli/#${box.id}`,
+          brandName: m.brand.name,
+          modelName: m.name,
+        });
+      }
+    }
+  }
+
+  return items;
+}

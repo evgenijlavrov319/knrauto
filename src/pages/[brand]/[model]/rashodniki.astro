@@ -1,0 +1,276 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ModelNav from '../../../components/ModelNav.astro';
+import { ALL_MODELS } from '../../../data/registry';
+import { buildPartLinks, formatRub } from '../../../utils/affiliate';
+import type { CarModelData } from '../../../types/car';
+
+export function getStaticPaths() {
+  return ALL_MODELS.map((car) => ({
+    params: { brand: car.brand.slug, model: car.slug },
+    props: { car },
+  }));
+}
+
+const { car } = Astro.props as { car: CarModelData };
+const base = `/${car.brand.slug}/${car.slug}/`;
+const fullName = `${car.brand.name} ${car.name}`;
+const categories = Array.from(new Set(car.consumables.map((c) => c.category)));
+
+const tierMeta: Record<string, { label: string; cls: string }> = {
+  premium: { label: 'Премиум', cls: 'bg-indigo-50 text-indigo-700' },
+  optimal: { label: 'Оптимум', cls: 'bg-emerald-50 text-emerald-700' },
+  budget: { label: 'Бюджет', cls: 'bg-amber-50 text-amber-800' },
+};
+
+const productsJsonLd = car.consumables.map((c) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: `${c.name} для ${fullName}`,
+  sku: c.oemNumber,
+  mpn: c.oemNumber,
+  brand: { '@type': 'Brand', name: c.oemBrand },
+  category: c.category,
+  offers: {
+    '@type': 'Offer',
+    priceCurrency: 'RUB',
+    price: String(c.approxOemPriceRub),
+    availability: 'https://schema.org/InStock',
+  },
+}));
+---
+
+<BaseLayout
+  title={car.seo.rashodniki.title}
+  description={car.seo.rashodniki.description}
+  jsonLd={productsJsonLd}
+>
+  <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="rashodniki" />
+
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: fullName, href: base },
+        { label: 'Расходники и аналоги' },
+      ]}
+    />
+
+    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+      Расходники и аналоги запчастей {fullName}
+    </h1>
+    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
+      Оригинальные артикулы (OEM) и проверенные аналоги с ориентировочными ценами. Нажмите на артикул, чтобы скопировать, или откройте поиск сразу на маркетплейсе.
+    </p>
+
+    <!-- Filters -->
+    <div class="mt-6 flex flex-col gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" data-cat="all" class="cat-btn rounded-lg bg-blue-600 px-3 py-1.5 text-xs sm:text-sm font-semibold text-white cursor-pointer">
+          Все ({car.consumables.length})
+        </button>
+        {categories.map((cat) => (
+          <button type="button" data-cat={cat} class="cat-btn rounded-lg bg-slate-100 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
+            {cat}
+          </button>
+        ))}
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs font-medium text-slate-500">Двигатель:</span>
+        <button type="button" data-eng="all" class="eng-btn rounded-md border border-blue-300 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700 cursor-pointer">
+          Все модификации
+        </button>
+        {car.engines.map((eng) => (
+          <button type="button" data-eng={eng.id} class="eng-btn rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-blue-300 cursor-pointer">
+            {eng.code} ({eng.powerHp} л.с.)
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <!-- Consumables Cards -->
+    <div id="parts-list" class="mt-6 space-y-5">
+      {car.consumables.map((item) => {
+        const oemLinks = buildPartLinks(item.oemNumber, item.oemBrand);
+        return (
+          <article
+            id={item.id}
+            data-category={item.category}
+            data-engines={item.compatibleEngines.join(',')}
+            class="part-card rounded-2xl border border-slate-200 bg-white p-5 shadow-sm scroll-mt-32"
+          >
+            <div class="flex flex-col gap-3 border-b border-slate-100 pb-4 md:flex-row md:items-start md:justify-between">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">{item.category}</span>
+                  {item.intervalKm && (
+                    <span class="text-xs text-slate-500">Интервал: ~{item.intervalKm.toLocaleString('ru-RU')} км</span>
+                  )}
+                </div>
+                <h2 class="mt-1.5 text-lg sm:text-xl font-bold text-slate-900">{item.name}</h2>
+                {item.notes && <p class="mt-1 text-xs sm:text-sm text-slate-600">{item.notes}</p>}
+              </div>
+
+              <!-- OEM Block -->
+              <div class="shrink-0 rounded-xl border border-blue-200 bg-blue-50/50 p-3 md:min-w-[290px]">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Оригинал ({item.oemBrand})</span>
+                  <span class="text-sm font-bold text-slate-900">~{formatRub(item.approxOemPriceRub)}</span>
+                </div>
+                <button
+                  type="button"
+                  data-copy={item.oemNumber}
+                  title="Скопировать артикул"
+                  class="copy-btn mt-1.5 inline-flex items-center gap-1.5 rounded-lg bg-white px-2.5 py-1 font-mono text-sm font-bold text-slate-900 ring-1 ring-inset ring-slate-200 hover:ring-blue-400 cursor-pointer"
+                >
+                  <span>{item.oemNumber}</span>
+                  <span class="copy-label text-[10px] font-sans font-semibold text-blue-600">Копировать</span>
+                </button>
+                <div class="mt-2.5 flex flex-wrap gap-1.5">
+                  {oemLinks.map((lnk) => (
+                    <a
+                      href={lnk.url}
+                      target="_blank"
+                      rel="nofollow sponsored noopener"
+                      class={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
+                    >
+                      {lnk.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <!-- Analogs Table -->
+            <div class="mt-4">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-wider text-slate-500">Проверенные аналоги</p>
+              <div class="overflow-x-auto">
+                <table class="w-full min-w-[600px] text-left text-sm">
+                  <thead>
+                    <tr class="border-b border-slate-100 text-xs text-slate-500">
+                      <th class="py-2 pr-3 font-medium">Бренд и уровень</th>
+                      <th class="py-2 pr-3 font-medium">Артикул</th>
+                      <th class="py-2 pr-3 font-medium">Цена ({item.unit})</th>
+                      <th class="py-2 font-medium text-right">Найти в магазине</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100">
+                    {item.analogs.map((analog) => {
+                      const tier = tierMeta[analog.tier] || tierMeta.optimal;
+                      const links = buildPartLinks(analog.partNumber, analog.brand);
+                      return (
+                        <tr>
+                          <td class="py-2.5 pr-3">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                              <span class="font-semibold text-slate-900">{analog.brand}</span>
+                              <span class={`rounded px-1.5 py-0.5 text-[10px] font-semibold ${tier.cls}`}>{tier.label}</span>
+                            </div>
+                            {analog.notes && <p class="mt-0.5 text-xs text-slate-500">{analog.notes}</p>}
+                          </td>
+                          <td class="py-2.5 pr-3">
+                            <button
+                              type="button"
+                              data-copy={analog.partNumber}
+                              class="copy-btn inline-flex items-center gap-1 rounded-md bg-slate-50 px-2 py-1 font-mono text-xs font-semibold text-slate-800 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
+                            >
+                              <span>{analog.partNumber}</span>
+                              <span class="copy-label text-[10px] font-sans text-slate-400">копир.</span>
+                            </button>
+                          </td>
+                          <td class="py-2.5 pr-3 font-semibold text-slate-900 whitespace-nowrap">
+                            ~{formatRub(analog.approxPriceRub)}
+                          </td>
+                          <td class="py-2.5 text-right whitespace-nowrap">
+                            <div class="inline-flex gap-1">
+                              {links.map((lnk) => (
+                                <a
+                                  href={lnk.url}
+                                  target="_blank"
+                                  rel="nofollow sponsored noopener"
+                                  class={`rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
+                                >
+                                  {lnk.label}
+                                </a>
+                              ))}
+                            </div>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </article>
+        );
+      })}
+    </div>
+
+    <p class="mt-6 rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs sm:text-sm text-amber-900">
+      <strong>Важно:</strong> перед покупкой расходников обязательно сверяйте применимость по VIN-номеру автомобиля. Партнёрские кнопки ведут на поиск нужного артикула на Ozon, Яндекс Маркете и Autodoc.
+    </p>
+  </div>
+
+  <script>
+    let activeCat = 'all';
+    let activeEng = 'all';
+
+    function applyFilters() {
+      document.querySelectorAll<HTMLElement>('.part-card').forEach((card) => {
+        const cat = card.dataset.category || '';
+        const engines = (card.dataset.engines || '').split(',');
+        const catOk = activeCat === 'all' || cat === activeCat;
+        const engOk = activeEng === 'all' || engines.includes('all') || engines.includes(activeEng);
+        card.classList.toggle('hidden', !(catOk && engOk));
+      });
+    }
+
+    document.querySelectorAll<HTMLButtonElement>('.cat-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat || 'all';
+        document.querySelectorAll<HTMLButtonElement>('.cat-btn').forEach((b) => {
+          const on = b.dataset.cat === activeCat;
+          b.className = on
+            ? 'cat-btn rounded-lg bg-blue-600 px-3 py-1.5 text-xs sm:text-sm font-semibold text-white cursor-pointer'
+            : 'cat-btn rounded-lg bg-slate-100 px-3 py-1.5 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
+        });
+        applyFilters();
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('.eng-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeEng = btn.dataset.eng || 'all';
+        document.querySelectorAll<HTMLButtonElement>('.eng-btn').forEach((b) => {
+          const on = b.dataset.eng === activeEng;
+          b.className = on
+            ? 'eng-btn rounded-md border border-blue-300 bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-700 cursor-pointer'
+            : 'eng-btn rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:border-blue-300 cursor-pointer';
+        });
+        applyFilters();
+      });
+    });
+
+    document.querySelectorAll<HTMLButtonElement>('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy || '';
+        try {
+          await navigator.clipboard.writeText(text);
+          const lbl = btn.querySelector('.copy-label');
+          if (lbl) {
+            const orig = lbl.textContent;
+            lbl.textContent = 'Скопировано!';
+            lbl.classList.add('text-emerald-600');
+            setTimeout(() => {
+              lbl.textContent = orig;
+              lbl.classList.remove('text-emerald-600');
+            }, 1400);
+          }
+        } catch {
+          // clipboard unavailable
+        }
+      });
+    });
+  </script>
+</BaseLayout>

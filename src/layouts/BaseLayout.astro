@@ -1,0 +1,104 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  jsonLd?: Record<string, unknown>[];
+}
+
+const { title, description, canonicalPath = Astro.url.pathname, jsonLd = [] } = Astro.props;
+const canonicalUrl = new URL(canonicalPath, Astro.site).toString();
+const siteName = 'КНР.Авто';
+---
+
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="robots" content="index, follow" />
+    {jsonLd.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
+  </head>
+  <body class="font-sans text-slate-900 bg-slate-50 antialiased">
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <a href="/" class="flex items-center gap-2.5 text-slate-900 no-underline">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600 text-xs font-bold text-white shadow-sm">
+            КНР
+          </span>
+          <span class="flex flex-col leading-tight">
+            <span class="text-base font-bold tracking-tight">КНР<span class="text-blue-600">.Авто</span></span>
+            <span class="hidden text-[11px] font-medium text-slate-500 sm:block">ТО, расходники и ошибки авто из КНР</span>
+          </span>
+        </a>
+
+        <nav class="flex items-center gap-1 sm:gap-2 text-sm font-medium" aria-label="Основная навигация">
+          <a href="/haval/jolion/" class="rounded-lg px-3 py-1.5 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
+            Haval Jolion
+          </a>
+          <a href="/#models" class="hidden sm:inline-flex rounded-lg px-3 py-1.5 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
+            Все модели
+          </a>
+          <a href="/#search" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-700 hover:border-blue-300 hover:text-blue-700 transition">
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <span class="hidden sm:inline">Поиск</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="mt-16 border-t border-slate-200 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <div class="grid gap-8 md:grid-cols-3">
+          <div>
+            <p class="text-sm font-bold text-slate-900">КНР.Авто</p>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Быстрый интерактивный справочник владельцев китайских автомобилей в РФ: регламент ТО, OEM-артикулы, аналоги, масла, предохранители и коды ошибок OBD-II.
+            </p>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-slate-900">Разделы (пример: Haval Jolion)</p>
+            <ul class="mt-2 space-y-1.5 text-sm text-slate-600">
+              <li><a href="/haval/jolion/to/" class="hover:text-blue-600">Регламент ТО и калькулятор</a></li>
+              <li><a href="/haval/jolion/rashodniki/" class="hover:text-blue-600">Расходники и аналоги</a></li>
+              <li><a href="/haval/jolion/maslo/" class="hover:text-blue-600">Масла и тех. жидкости</a></li>
+              <li><a href="/haval/jolion/predohraniteli/" class="hover:text-blue-600">Предохранители и реле</a></li>
+              <li><a href="/haval/jolion/oshibki/" class="hover:text-blue-600">Коды ошибок и болячки</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-sm font-semibold text-slate-900">Дисклеймер</p>
+            <p class="mt-2 text-xs leading-relaxed text-slate-500">
+              Информация носит справочный характер. Перед заказом запчастей проверяйте применимость по VIN-номеру автомобиля, так как производитель может менять ревизии деталей. Цены являются ориентировочными.
+            </p>
+          </div>
+        </div>
+        <div class="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-6 text-xs text-slate-500">
+          <p>© {new Date().getFullYear()} КНР.Авто</p>
+          <p>Статическая сборка Astro SSG • <a href="/sitemap-index.xml" class="hover:text-blue-600">Sitemap</a> • <a href="/robots.txt" class="hover:text-blue-600">Robots.txt</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

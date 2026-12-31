@@ -1,0 +1,43 @@
+---
+import type { FaqItem } from '../types/car';
+
+interface Props {
+  items: FaqItem[];
+  heading?: string;
+}
+
+const { items, heading = 'Частые вопросы владельцев (FAQ)' } = Astro.props;
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.answer,
+    },
+  })),
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+<section class="mt-10 rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+  <h2 class="text-xl font-bold text-slate-900">{heading}</h2>
+  <div class="mt-4 divide-y divide-slate-200">
+    {items.map((item, index) => (
+      <details class="group py-3.5" open={index === 0}>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-sm sm:text-base font-semibold text-slate-900 hover:text-blue-700">
+          <span>{item.question}</span>
+          <span class="shrink-0 text-slate-400 transition group-open:rotate-180" aria-hidden="true">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path d="m6 9 6 6 6-6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+        </summary>
+        <p class="mt-2.5 text-sm leading-relaxed text-slate-600">{item.answer}</p>
+      </details>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://knrauto.ru/schemas/car-model.schema.json",
+  "title": "CarModelData",
+  "description": "Единая JSON-схема справочника китайского автомобиля (ТО, расходники, масла, предохранители, ошибки)",
+  "type": "object",
+  "required": [
+    "id",
+    "brand",
+    "slug",
+    "name",
+    "nameRu",
+    "generation",
+    "years",
+    "bodyType",
+    "popularityRank",
+    "updatedAt",
+    "summary",
+    "assembly",
+    "groundClearanceMm",
+    "tankVolumeL",
+    "seo",
+    "engines",
+    "maintenance",
+    "consumables",
+    "fluids",
+    "fuseBoxes",
+    "errorCodes",
+    "commonIssues",
+    "faq"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "brand": {
+      "type": "object",
+      "required": ["slug", "name", "nameRu", "country"],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string" },
+        "nameRu": { "type": "string" },
+        "country": { "type": "string" }
+      }
+    },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "nameRu": { "type": "string" },
+    "generation": { "type": "string" },
+    "years": { "type": "string" },
+    "bodyType": { "type": "string" },
+    "popularityRank": { "type": "integer", "minimum": 1 },
+    "updatedAt": { "type": "string", "format": "date" },
+    "summary": { "type": "string" },
+    "assembly": { "type": "string" },
+    "groundClearanceMm": { "type": "number" },
+    "tankVolumeL": { "type": "number" },
+    "seo": {
+      "type": "object",
+      "required": ["overview", "to", "rashodniki", "maslo", "predohraniteli", "oshibki"],
+      "additionalProperties": false,
+      "patternProperties": {
+        "^(overview|to|rashodniki|maslo|predohraniteli|oshibki)$": {
+          "type": "object",
+          "required": ["title", "description"],
+          "properties": {
+            "title": { "type": "string", "maxLength": 110 },
+            "description": { "type": "string", "maxLength": 220 }
+          }
+        }
+      }
+    },
+    "engines": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "code", "name", "displacement", "fuel", "powerHp", "torqueNm", "drive", "transmission", "oilVolumeL"],
+        "properties": {
+          "id": { "type": "string" },
+          "code": { "type": "string" },
+          "name": { "type": "string" },
+          "displacement": { "type": "string" },
+          "fuel": { "type": "string" },
+          "powerHp": { "type": "integer" },
+          "torqueNm": { "type": "integer" },
+          "drive": { "enum": ["2WD", "4WD", "2WD / 4WD"] },
+          "transmission": { "type": "string" },
+          "oilVolumeL": { "type": "number" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "maintenance": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["code", "mileageKm", "months", "title", "description", "estimatedDealerWorkRub", "estimatedIndependentWorkRub", "tasks"],
+        "properties": {
+          "code": { "type": "string" },
+          "mileageKm": { "type": "integer" },
+          "months": { "type": "integer" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "estimatedDealerWorkRub": { "type": "number" },
+          "estimatedIndependentWorkRub": { "type": "number" },
+          "tasks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "action"],
+              "properties": {
+                "name": { "type": "string" },
+                "action": { "enum": ["replace", "check", "service"] },
+                "consumableId": { "type": "string" },
+                "fluidId": { "type": "string" },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "consumables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "name", "oemNumber", "oemBrand", "approxOemPriceRub", "unit", "compatibleEngines", "analogs"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": { "type": "string" },
+          "name": { "type": "string" },
+          "oemNumber": { "type": "string" },
+          "oemBrand": { "type": "string" },
+          "approxOemPriceRub": { "type": "number" },
+          "unit": { "type": "string" },
+          "compatibleEngines": { "type": "array", "items": { "type": "string" } },
+          "intervalKm": { "type": "integer" },
+          "notes": { "type": "string" },
+          "analogs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["brand", "partNumber", "tier", "approxPriceRub"],
+              "properties": {
+                "brand": { "type": "string" },
+                "partNumber": { "type": "string" },
+                "tier": { "enum": ["premium", "optimal", "budget"] },
+                "approxPriceRub": { "type": "number" },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "fluids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "system", "name", "specifications", "volumeL", "intervalKm", "intervalMonths", "compatibleEngines", "approxPriceRub", "recommendedBrands"],
+        "properties": {
+          "id": { "type": "string" },
+          "system": { "type": "string" },
+          "name": { "type": "string" },
+          "viscosity": { "type": "string" },
+          "specifications": { "type": "array", "items": { "type": "string" } },
+          "volumeL": { "type": "string" },
+          "intervalKm": { "type": "integer" },
+          "intervalMonths": { "type": "integer" },
+          "compatibleEngines": { "type": "array", "items": { "type": "string" } },
+          "oemNumber": { "type": "string" },
+          "approxPriceRub": { "type": "number" },
+          "recommendedBrands": { "type": "array", "items": { "type": "string" } },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "fuseBoxes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "location", "accessTip", "imageNote", "fuses"],
+        "properties": {
+          "id": { "enum": ["cabin", "engine"] },
+          "name": { "type": "string" },
+          "location": { "type": "string" },
+          "accessTip": { "type": "string" },
+          "imageNote": { "type": "string" },
+          "fuses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["slot", "amperage", "type", "consumer"],
+              "properties": {
+                "slot": { "type": "string" },
+                "amperage": { "type": "string" },
+                "type": { "enum": ["mini", "micro", "std", "relay", "maxi"] },
+                "consumer": { "type": "string" },
+                "notes": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "errorCodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "title", "system", "severity", "symptoms", "causes", "solutions", "canDrive"],
+        "properties": {
+          "code": { "type": "string" },
+          "title": { "type": "string" },
+          "system": { "type": "string" },
+          "severity": { "enum": ["low", "medium", "high"] },
+          "symptoms": { "type": "array", "items": { "type": "string" } },
+          "causes": { "type": "array", "items": { "type": "string" } },
+          "solutions": { "type": "array", "items": { "type": "string" } },
+          "canDrive": { "type": "boolean" }
+        }
+      }
+    },
+    "commonIssues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "mileageRange", "frequency", "system", "description", "fix", "approxCostRub"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "mileageRange": { "type": "string" },
+          "frequency": { "enum": ["Частая", "Средняя", "Редкая"] },
+          "system": { "type": "string" },
+          "description": { "type": "string" },
+          "fix": { "type": "string" },
+          "approxCostRub": { "type": "string" }
+        }
+      }
+    },
+    "faq": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question", "answer"],
+        "properties": {
+          "question": { "type": "string" },
+          "answer": { "type": "string" }
+        }
+      }
+    }
+  }
+}

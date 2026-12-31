@@ -1,0 +1,26 @@
+---
+interface Props {
+  slotId: string;
+  format?: 'horizontal' | 'in-content';
+  label?: string;
+}
+
+const { slotId, format = 'horizontal', label = 'Реклама РСЯ' } = Astro.props;
+const heightClass = format === 'horizontal' ? 'min-h-[100px] sm:min-h-[120px]' : 'min-h-[160px]';
+---
+
+<aside
+  aria-label="Рекламный блок"
+  data-rsya-slot={slotId}
+  class:list={[
+    'my-6 flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-300 bg-slate-100/70 px-4 py-4 text-center',
+    heightClass,
+  ]}
+>
+  <span class="rounded-full bg-slate-200 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-slate-600">
+    {label}
+  </span>
+  <p class="mt-2 text-xs text-slate-500">
+    Зарезервированный слот <code class="rounded bg-white px-1.5 py-0.5 text-[11px] text-slate-700">{slotId}</code> (фиксированная высота, CLS = 0)
+  </p>
+</aside>

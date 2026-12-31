@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ModelNav from '../../../components/ModelNav.astro';
+import { ALL_MODELS } from '../../../data/registry';
+import type { CarModelData } from '../../../types/car';
+
+export function getStaticPaths() {
+  return ALL_MODELS.map((car) => ({
+    params: { brand: car.brand.slug, model: car.slug },
+    props: { car },
+  }));
+}
+
+const { car } = Astro.props as { car: CarModelData };
+const base = `/${car.brand.slug}/${car.slug}/`;
+const fullName = `${car.brand.name} ${car.name}`;
+
+const ampColor = (amp: string) => {
+  if (amp === 'Relay') return 'bg-slate-800 text-white';
+  if (amp === '10A') return 'bg-rose-100 text-rose-800';
+  if (amp === '15A') return 'bg-blue-100 text-blue-800';
+  if (amp === '20A') return 'bg-amber-100 text-amber-800';
+  if (amp === '25A') return 'bg-slate-200 text-slate-800';
+  if (amp === '30A') return 'bg-emerald-100 text-emerald-800';
+  return 'bg-orange-100 text-orange-800';
+};
+---
+
+<BaseLayout title={car.seo.predohraniteli.title} description={car.seo.predohraniteli.description}>
+  <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="predohraniteli" />
+
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: fullName, href: base },
+        { label: 'Предохранители и реле' },
+      ]}
+    />
+
+    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+      Предохранители и реле {fullName}
+    </h1>
+    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
+      Расположение блоков в салоне и под капотом с мгновенным поиском по потребителю (например, «прикуриватель», «обогрев», «омыватель», «фары», «бензонасос»).
+    </p>
+
+    <!-- Search + Box Switcher -->
+    <div class="mt-6 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-sm">
+      <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+        <div class="relative flex-1">
+          <svg class="pointer-events-none absolute left-3.5 top-3 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+          </svg>
+          <input
+            id="fuse-search"
+            type="search"
+            placeholder="Поиск по потребителю или номеру (IF05, прикуриватель, ABS)..."
+            class="w-full rounded-xl border border-slate-300 bg-slate-50 py-2.5 pl-10 pr-4 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white"
+          />
+        </div>
+
+        <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Выбор блока предохранителей">
+          <button type="button" data-box="all" class="box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs sm:text-sm font-semibold text-white cursor-pointer">
+            Оба блока
+          </button>
+          {car.fuseBoxes.map((b) => (
+            <button type="button" data-box={b.id} class="box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer">
+              {b.id === 'cabin' ? 'Салон' : 'Подкапотка'} ({b.fuses.length})
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <!-- Color Legend -->
+      <div class="mt-3 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3 text-[11px]">
+        <span class="text-slate-500 font-medium">Цвета номиналов:</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-rose-100 text-rose-800">10A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-blue-100 text-blue-800">15A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-amber-100 text-amber-800">20A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-slate-200 text-slate-800">25A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-emerald-100 text-emerald-800">30A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-orange-100 text-orange-800">40A</span>
+        <span class="rounded px-2 py-0.5 font-bold bg-slate-800 text-white">Relay</span>
+      </div>
+    </div>
+
+    <!-- Fuse Boxes -->
+    <div class="mt-6 space-y-6">
+      {car.fuseBoxes.map((box) => (
+        <section id={box.id} data-box-section={box.id} class="fuse-section rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm scroll-mt-32">
+          <div class="border-b border-slate-100 pb-4">
+            <h2 class="text-xl font-bold text-slate-900">{box.name}</h2>
+            <p class="mt-1 text-sm text-slate-700"><strong>Где находится:</strong> {box.location}</p>
+            <p class="mt-1 text-xs text-slate-500">{box.accessTip}</p>
+            <p class="mt-2 rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-600">
+              Схема-ориентир: {box.imageNote}
+            </p>
+          </div>
+
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full min-w-[560px] text-left text-sm">
+              <thead>
+                <tr class="border-b border-slate-100 text-xs uppercase tracking-wider text-slate-500">
+                  <th class="py-2 pr-3 font-semibold">Слот</th>
+                  <th class="py-2 pr-3 font-semibold">Номинал</th>
+                  <th class="py-2 pr-3 font-semibold">Тип</th>
+                  <th class="py-2 font-semibold">Защищаемая цепь / потребитель</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                {box.fuses.map((f) => (
+                  <tr
+                    class="fuse-row hover:bg-blue-50/40"
+                    data-search={`${f.slot} ${f.amperage} ${f.consumer} ${f.notes || ''}`.toLowerCase()}
+                  >
+                    <td class="py-2.5 pr-3 font-mono text-sm font-bold text-slate-900">{f.slot}</td>
+                    <td class="py-2.5 pr-3">
+                      <span class={`inline-block rounded-md px-2 py-0.5 text-xs font-bold ${ampColor(f.amperage)}`}>
+                        {f.amperage}
+                      </span>
+                    </td>
+                    <td class="py-2.5 pr-3 text-xs uppercase text-slate-500">{f.type}</td>
+                    <td class="py-2.5">
+                      <p class="font-medium text-slate-900">{f.consumer}</p>
+                      {f.notes && <p class="text-xs text-slate-500">{f.notes}</p>}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="no-matches hidden py-4 text-sm text-slate-500">В этом блоке по вашему запросу ничего не найдено.</p>
+        </section>
+      ))}
+    </div>
+
+    <p class="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-4 text-xs sm:text-sm text-amber-900">
+      <strong>Правило безопасности:</strong> меняйте перегоревший предохранитель только на новый точно такого же номинала. Постоянное перегорание — повод проверить цепь на короткое замыкание, а не ставить «жучок» или более мощный номинал.
+    </p>
+  </div>
+
+  <script>
+    let activeBox = 'all';
+    const searchInput = document.getElementById('fuse-search') as HTMLInputElement | null;
+
+    function filterFuses() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+
+      document.querySelectorAll<HTMLElement>('.fuse-section').forEach((sec) => {
+        const boxId = sec.dataset.boxSection || '';
+        const boxVisible = activeBox === 'all' || boxId === activeBox;
+        sec.classList.toggle('hidden', !boxVisible);
+        if (!boxVisible) return;
+
+        let visibleCount = 0;
+        sec.querySelectorAll<HTMLElement>('.fuse-row').forEach((row) => {
+          const hay = row.dataset.search || '';
+          const match = !q || hay.includes(q);
+          row.classList.toggle('hidden', !match);
+          if (match) visibleCount++;
+        });
+
+        const emptyMsg = sec.querySelector('.no-matches');
+        if (emptyMsg) emptyMsg.classList.toggle('hidden', visibleCount > 0);
+      });
+    }
+
+    searchInput?.addEventListener('input', filterFuses);
+    document.querySelectorAll<HTMLButtonElement>('.box-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeBox = btn.dataset.box || 'all';
+        document.querySelectorAll<HTMLButtonElement>('.box-tab').forEach((b) => {
+          const on = b.dataset.box === activeBox;
+          b.className = on
+            ? 'box-tab rounded-lg bg-blue-600 px-3 py-2 text-xs sm:text-sm font-semibold text-white cursor-pointer'
+            : 'box-tab rounded-lg bg-slate-100 px-3 py-2 text-xs sm:text-sm font-medium text-slate-700 hover:bg-slate-200 cursor-pointer';
+        });
+        filterFuses();
+      });
+    });
+  </script>
+</BaseLayout>

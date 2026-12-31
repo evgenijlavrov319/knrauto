@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ModelNav from '../../../components/ModelNav.astro';
+import { ALL_MODELS } from '../../../data/registry';
+import { buildPartLinks, formatRub } from '../../../utils/affiliate';
+import type { CarModelData } from '../../../types/car';
+
+export function getStaticPaths() {
+  return ALL_MODELS.map((car) => ({
+    params: { brand: car.brand.slug, model: car.slug },
+    props: { car },
+  }));
+}
+
+const { car } = Astro.props as { car: CarModelData };
+const base = `/${car.brand.slug}/${car.slug}/`;
+const fullName = `${car.brand.name} ${car.name}`;
+---
+
+<BaseLayout title={car.seo.maslo.title} description={car.seo.maslo.description}>
+  <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="maslo" />
+
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 sm:py-8">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: fullName, href: base },
+        { label: 'Масла и тех. жидкости' },
+      ]}
+    />
+
+    <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+      Масла и технические жидкости {fullName}
+    </h1>
+    <p class="mt-2 max-w-3xl text-sm sm:text-base text-slate-600">
+      Сводная таблица допусков, вязкости, заправочных объёмов и рекомендуемых интервалов замены для двигателя, КПП, системы охлаждения, тормозов и муфты полного привода.
+    </p>
+
+    <!-- Summary Table -->
+    <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <table class="w-full min-w-[680px] text-left text-sm">
+        <thead class="bg-slate-50 text-xs uppercase tracking-wider text-slate-500">
+          <tr>
+            <th class="px-4 py-3 font-semibold">Система</th>
+            <th class="px-4 py-3 font-semibold">Вязкость / тип</th>
+            <th class="px-4 py-3 font-semibold">Допуски</th>
+            <th class="px-4 py-3 font-semibold">Объём</th>
+            <th class="px-4 py-3 font-semibold">Интервал</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100">
+          {car.fluids.map((fl) => (
+            <tr class="hover:bg-slate-50/70">
+              <td class="px-4 py-3 font-semibold text-slate-900">
+                <a href={`#${fl.id}`} class="hover:text-blue-600">{fl.system}</a>
+                <p class="text-xs font-normal text-slate-500">{fl.name}</p>
+              </td>
+              <td class="px-4 py-3 font-mono text-xs sm:text-sm font-semibold text-blue-700">{fl.viscosity || '—'}</td>
+              <td class="px-4 py-3">
+                <div class="flex flex-wrap gap-1">
+                  {fl.specifications.map((s) => (
+                    <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-700">{s}</span>
+                  ))}
+                </div>
+              </td>
+              <td class="px-4 py-3 font-medium text-slate-900">{fl.volumeL}</td>
+              <td class="px-4 py-3 text-slate-600 whitespace-nowrap">
+                {fl.intervalKm.toLocaleString('ru-RU')} км / {fl.intervalMonths} мес.
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Detailed Fluid Cards -->
+    <div class="mt-6 grid gap-4 md:grid-cols-2">
+      {car.fluids.map((fl) => {
+        const links = buildPartLinks(fl.recommendedBrands[0] || `${fl.name} ${fl.viscosity || ''}`);
+        return (
+          <article id={fl.id} class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm scroll-mt-32">
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="rounded-md bg-blue-50 px-2 py-0.5 text-[11px] font-bold text-blue-700">{fl.system}</span>
+                  <h2 class="mt-1.5 text-lg font-bold text-slate-900">{fl.name}</h2>
+                </div>
+                <span class="shrink-0 text-sm font-bold text-slate-900">~{formatRub(fl.approxPriceRub)}</span>
+              </div>
+
+              <dl class="mt-4 grid grid-cols-2 gap-3 text-sm">
+                <div class="rounded-lg bg-slate-50 p-2.5">
+                  <dt class="text-[11px] text-slate-500">Объём</dt>
+                  <dd class="font-semibold text-slate-900">{fl.volumeL}</dd>
+                </div>
+                <div class="rounded-lg bg-slate-50 p-2.5">
+                  <dt class="text-[11px] text-slate-500">Интервал</dt>
+                  <dd class="font-semibold text-slate-900">{fl.intervalKm.toLocaleString('ru-RU')} км / {fl.intervalMonths} мес.</dd>
+                </div>
+              </dl>
+
+              <div class="mt-3">
+                <p class="text-xs font-semibold text-slate-500">Проверенные варианты:</p>
+                <ul class="mt-1.5 flex flex-wrap gap-1.5">
+                  {fl.recommendedBrands.map((brand) => (
+                    <li class="rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-medium text-slate-800">{brand}</li>
+                  ))}
+                </ul>
+              </div>
+
+              {fl.notes && (
+                <p class="mt-3 rounded-xl bg-amber-50 p-3 text-xs leading-relaxed text-amber-900">{fl.notes}</p>
+              )}
+            </div>
+
+            <div class="mt-4 flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-3">
+              <span class="mr-1 text-[11px] font-medium text-slate-500">Найти:</span>
+              {links.map((lnk) => (
+                <a
+                  href={lnk.url}
+                  target="_blank"
+                  rel="nofollow sponsored noopener"
+                  class={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${lnk.badgeClass}`}
+                >
+                  {lnk.label}
+                </a>
+              ))}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </div>
+</BaseLayout>
