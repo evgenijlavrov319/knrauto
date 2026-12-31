@@ -1,0 +1,411 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Калькулятор утильсбора и растаможки авто из Китая в РФ (2026)',
+  url: new URL('/tools/rastamozhka-kitaj/', Astro.site).toString(),
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="Калькулятор растаможки и утильсбора авто из Китая в РФ (2026) | КНР.Авто"
+  description="Расчёт пошлины, акциза, НДС и утильсбора 2026 при ввозе автомобиля из Китая в Россию: ДВС, гибриды (EREV/PHEV) и электромобили (BEV). Льготный и коммерческий утильсбор."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Растаможка и утильсбор (Китай → РФ)' },
+      ]}
+    />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+        <span class="rounded bg-blue-50 px-2 py-0.5 text-blue-700 ring-1 ring-inset ring-blue-200">2026</span>
+        <span class="tech-mono text-slate-500">ДВС • Гибрид (EREV/PHEV) • Электро (BEV)</span>
+      </div>
+      <h1 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Калькулятор утильсбора и растаможки авто из Китая в РФ
+      </h1>
+      <p class="mt-1.5 text-xs sm:text-sm text-slate-600 max-w-3xl">
+        Выберите одну из 320 моделей каталога (объём, мощность и тип силовой установки подтянутся автоматически) или введите параметры вручную.
+        Сравнение <strong>льготного</strong> и <strong>коммерческого</strong> утильсбора, ориентировочной пошлины, НДС и итоговой цены «под ключ».
+      </p>
+    </header>
+
+    <div class="grid gap-5 lg:grid-cols-12">
+      <!-- Form -->
+      <section class="lg:col-span-7 rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
+        <div class="grid gap-3 sm:grid-cols-2">
+          <label class="block sm:col-span-2">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Модель из базы (необязательно)</span>
+            <select id="cu-model" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+              <option value="">Загрузка каталога...</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Схема ввоза</span>
+            <select id="cu-mode" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+              <option value="personal">Физлицо «для себя» (льготный утиль)</option>
+              <option value="commercial">Физлицо на перепродажу (комм. утиль)</option>
+              <option value="legal">Юрлицо (пошлина + акциз + НДС 20%)</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Тип силовой установки</span>
+            <select id="cu-pt" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+              <option value="ice">Бензин / Дизель (ДВС)</option>
+              <option value="hybrid">Последовательный / PHEV гибрид</option>
+              <option value="ev">Чистый электромобиль (BEV)</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Возраст автомобиля</span>
+            <select id="cu-age" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+              <option value="new">До 3 лет (новый)</option>
+              <option value="mid" selected>От 3 до 5 лет (проходной)</option>
+              <option value="old">Старше 5 лет</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Объём двигателя (см³)</span>
+            <input id="cu-cc" type="number" min="0" max="8000" step="50" value="1498" class="w-full rounded-lg border border-slate-300 px-3 py-2 tech-mono text-sm font-bold text-slate-900" />
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Мощность по ЭПТС (л.с.)</span>
+            <input id="cu-hp" type="number" min="1" max="1500" step="1" value="150" class="w-full rounded-lg border border-slate-300 px-3 py-2 tech-mono text-sm font-bold text-slate-900" />
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Цена в Китае</span>
+            <div class="flex gap-2">
+              <input id="cu-price" type="number" min="1000" max="20000000" step="1000" value="150000" class="w-full rounded-lg border border-slate-300 px-3 py-2 tech-mono text-sm font-bold text-slate-900" />
+              <select id="cu-cur" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-900">
+                <option value="CNY" selected>CNY ¥</option>
+                <option value="USD">USD $</option>
+                <option value="RUB">RUB ₽</option>
+              </select>
+            </div>
+          </label>
+        </div>
+
+        <div class="rounded-lg border border-slate-200 bg-slate-50 p-3.5 space-y-2.5">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Курсы валют и доп. расходы (можно править)</p>
+          <div class="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+            <label class="block">
+              <span class="text-[10px] text-slate-500">CNY → ₽</span>
+              <input id="cu-cny" type="number" step="0.1" value="13.5" class="mt-0.5 w-full rounded border border-slate-300 bg-white px-2 py-1 tech-mono text-xs font-semibold" />
+            </label>
+            <label class="block">
+              <span class="text-[10px] text-slate-500">EUR → ₽</span>
+              <input id="cu-eur" type="number" step="0.5" value="105" class="mt-0.5 w-full rounded border border-slate-300 bg-white px-2 py-1 tech-mono text-xs font-semibold" />
+            </label>
+            <label class="block">
+              <span class="text-[10px] text-slate-500">USD → ₽</span>
+              <input id="cu-usd" type="number" step="0.5" value="96" class="mt-0.5 w-full rounded border border-slate-300 bg-white px-2 py-1 tech-mono text-xs font-semibold" />
+            </label>
+            <label class="block">
+              <span class="text-[10px] text-slate-500">Логистика/СБКТС, ₽</span>
+              <input id="cu-log" type="number" step="5000" value="180000" class="mt-0.5 w-full rounded border border-slate-300 bg-white px-2 py-1 tech-mono text-xs font-semibold" />
+            </label>
+          </div>
+        </div>
+
+        <div id="cu-note" class="rounded-lg border border-amber-200 bg-amber-50 p-3 text-xs leading-relaxed text-amber-900"></div>
+      </section>
+
+      <!-- Result -->
+      <aside class="lg:col-span-5 space-y-4">
+        <div class="rounded-xl border border-blue-200 bg-white p-5 shadow-xs space-y-4">
+          <div class="border-b border-slate-100 pb-3">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Итого в РФ «под ключ»</p>
+            <p id="cu-total" class="mt-1 tech-mono text-3xl font-extrabold text-slate-900">—</p>
+            <p id="cu-car-rub" class="mt-0.5 text-xs text-slate-500"></p>
+          </div>
+
+          <dl class="space-y-2 text-xs">
+            <div class="flex justify-between gap-2"><dt class="text-slate-600">Цена автомобиля в ₽</dt><dd id="r-car" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div class="flex justify-between gap-2"><dt class="text-slate-600">Таможенный сбор</dt><dd id="r-fee" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div class="flex justify-between gap-2"><dt id="r-duty-lbl" class="text-slate-600">Таможенная пошлина</dt><dd id="r-duty" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div id="row-excise" class="hidden flex justify-between gap-2"><dt class="text-slate-600">Акциз (по л.с.)</dt><dd id="r-excise" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div id="row-vat" class="hidden flex justify-between gap-2"><dt class="text-slate-600">НДС 20%</dt><dd id="r-vat" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div class="flex justify-between gap-2"><dt id="r-util-lbl" class="text-slate-600">Утилизационный сбор</dt><dd id="r-util" class="tech-mono font-bold text-blue-700">—</dd></div>
+            <div class="flex justify-between gap-2 border-t border-slate-100 pt-2"><dt class="text-slate-600">Логистика, брокер, СБКТС/ЭПТС</dt><dd id="r-log" class="tech-mono font-bold text-slate-900">—</dd></div>
+          </dl>
+
+          <div id="cu-delta" class="rounded-lg border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700"></div>
+
+          <div class="flex flex-wrap gap-2 print:hidden">
+            <button id="cu-copy-link" type="button" class="flex-1 rounded-lg bg-blue-600 px-3 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition cursor-pointer">
+              Скопировать ссылку
+            </button>
+            <button id="cu-copy-txt" type="button" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 transition cursor-pointer">
+              Текст сметы
+            </button>
+            <button type="button" onclick="window.print()" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 transition cursor-pointer">
+              PDF
+            </button>
+          </div>
+          <p id="cu-status" class="hidden text-[11px] font-semibold text-emerald-700"></p>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-4 text-[11px] leading-relaxed text-slate-600 space-y-1.5">
+          <p class="font-bold text-slate-900">Важно о методике расчёта</p>
+          <p>• Ориентировочные ставки ЕТС и утильсбора РФ (база 20 000 ₽ × коэффициент 2026 года). С 2025–2026 гг. для коммерческого ввоза, EV/гибридов и ДВС &gt;3.0 л действуют повышенные коэффициенты.</p>
+          <p>• При льготном утильсборе нельзя продавать авто в течение 12 месяцев после выпуска, иначе ФТС доначислит коммерческий утильсбор.</p>
+          <p>• Для последовательных гибридов и BEV уточняйте методику ФТС (30-минутная мощность в ЭПТС) у таможенного брокера перед покупкой.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const fmt = (n) => Math.round(n).toLocaleString('ru-RU') + ' ₽';
+      const el = (id) => document.getElementById(id);
+      let catalog = [];
+      let lastReport = '';
+
+      function customsFee(carRub) {
+        if (carRub <= 200000) return 1067;
+        if (carRub <= 450000) return 2134;
+        if (carRub <= 1200000) return 4269;
+        if (carRub <= 2700000) return 11746;
+        if (carRub <= 4200000) return 16524;
+        if (carRub <= 5500000) return 21344;
+        if (carRub <= 7000000) return 27540;
+        return 30000;
+      }
+
+      function excisePerHp(hp) {
+        if (hp <= 90) return 0;
+        if (hp <= 150) return 61;
+        if (hp <= 200) return 583;
+        if (hp <= 300) return 955;
+        if (hp <= 400) return 1628;
+        if (hp <= 500) return 1685;
+        return 1740;
+      }
+
+      // Commercial/2026 baseline coefficients (x 20 000 RUB)
+      function utilCommercial(pt, age, cc) {
+        const isNew = age === 'new';
+        if (pt === 'ev' || pt === 'hybrid') {
+          return 20000 * (isNew ? 33.37 : 58.7);
+        }
+        if (cc <= 1000) return 20000 * (isNew ? 9.01 : 23.0);
+        if (cc <= 2000) return 20000 * (isNew ? 33.37 : 58.7);
+        if (cc <= 3000) return 20000 * (isNew ? 93.77 : 141.97);
+        if (cc <= 3500) return 20000 * (isNew ? 107.67 : 164.84);
+        return 20000 * (isNew ? 137.11 : 180.24);
+      }
+
+      function utilPersonal(pt, age, cc, hp) {
+        if (pt === 'ev' || pt === 'hybrid') {
+          // 2026 rule sensitivity: note elevated util for EV/EREV >= 160 hp or commercial import
+          return hp <= 160 ? 20000 * (age === 'new' ? 0.17 : 0.26) : utilCommercial(pt, age, cc);
+        }
+        if (cc <= 3000) {
+          return 20000 * (age === 'new' ? 0.17 : 0.26);
+        }
+        return utilCommercial(pt, age, cc);
+      }
+
+      function calcDutyPersonalIce(carRub, cc, age, eur) {
+        const carEur = carRub / eur;
+        if (age === 'new') {
+          let pct = 0.48, minPerCc = 2.5;
+          if (carEur <= 8500) { pct = 0.54; minPerCc = 2.5; }
+          else if (carEur <= 16700) { pct = 0.48; minPerCc = 3.5; }
+          else if (carEur <= 42300) { pct = 0.48; minPerCc = 5.5; }
+          else if (carEur <= 84500) { pct = 0.48; minPerCc = 7.5; }
+          else if (carEur <= 169000) { pct = 0.48; minPerCc = 15; }
+          else { pct = 0.48; minPerCc = 20; }
+          return Math.max(carRub * pct, cc * minPerCc * eur);
+        }
+        if (age === 'mid') {
+          let rate = 1.5;
+          if (cc <= 1000) rate = 1.5;
+          else if (cc <= 1500) rate = 1.7;
+          else if (cc <= 1800) rate = 2.5;
+          else if (cc <= 2300) rate = 2.7;
+          else if (cc <= 3000) rate = 3.0;
+          else rate = 3.6;
+          return cc * rate * eur;
+        }
+        let rate = 3.0;
+        if (cc <= 1000) rate = 3.0;
+        else if (cc <= 1500) rate = 3.2;
+        else if (cc <= 1800) rate = 3.5;
+        else if (cc <= 2300) rate = 4.8;
+        else if (cc <= 3000) rate = 5.0;
+        else rate = 5.7;
+        return cc * rate * eur;
+      }
+
+      function compute() {
+        const mode = el('cu-mode').value;
+        const pt = el('cu-pt').value;
+        const age = el('cu-age').value;
+        const cc = Math.max(0, Number(el('cu-cc').value) || 0);
+        const hp = Math.max(1, Number(el('cu-hp').value) || 1);
+        const price = Math.max(0, Number(el('cu-price').value) || 0);
+        const cur = el('cu-cur').value;
+        const cny = Math.max(1, Number(el('cu-cny').value) || 13.5);
+        const eur = Math.max(1, Number(el('cu-eur').value) || 105);
+        const usd = Math.max(1, Number(el('cu-usd').value) || 96);
+        const log = Math.max(0, Number(el('cu-log').value) || 0);
+
+        const carRub = cur === 'CNY' ? price * cny : cur === 'USD' ? price * usd : price;
+        const fee = customsFee(carRub);
+
+        let duty = 0, excise = 0, vat = 0;
+        let dutyLbl = 'Таможенная пошлина';
+        const useEvOrLegal = mode === 'legal' || pt === 'ev' || pt === 'hybrid';
+        if (useEvOrLegal) {
+          duty = carRub * (pt === 'ev' ? 0.15 : age === 'new' ? 0.15 : 0.2);
+          excise = hp * excisePerHp(hp);
+          vat = (carRub + duty + excise) * 0.2;
+          dutyLbl = pt === 'ev' ? 'Пошлина (EV 15%)' : 'Пошлина (15–20%)';
+        } else {
+          duty = calcDutyPersonalIce(carRub, cc, age, eur);
+          dutyLbl = age === 'new' ? 'Пошлина ЕТС (48% / мин. €/см³)' : 'Пошлина ЕТС (фикс €/см³)';
+        }
+
+        const uPers = utilPersonal(pt, age, cc, hp);
+        const uComm = utilCommercial(pt, age, cc);
+        const util = mode === 'personal' ? uPers : uComm;
+        const total = carRub + fee + duty + excise + vat + util + log;
+
+        el('cu-total').textContent = fmt(total);
+        el('cu-car-rub').textContent = `Таможня + утиль: ${fmt(fee + duty + excise + vat + util)}`;
+        el('r-car').textContent = fmt(carRub);
+        el('r-fee').textContent = fmt(fee);
+        el('r-duty-lbl').textContent = dutyLbl;
+        el('r-duty').textContent = fmt(duty);
+        el('row-excise').classList.toggle('hidden', !useEvOrLegal);
+        el('row-vat').classList.toggle('hidden', !useEvOrLegal);
+        el('r-excise').textContent = fmt(excise);
+        el('r-vat').textContent = fmt(vat);
+        el('r-util-lbl').textContent = mode === 'personal' && util === uPers && uPers < uComm
+          ? 'Утильсбор (льготный физлицу)'
+          : 'Утильсбор (коммерческий)';
+        el('r-util').textContent = fmt(util);
+        el('r-log').textContent = fmt(log);
+
+        const diff = uComm - uPers;
+        el('cu-delta').innerHTML = diff > 0
+          ? `Экономия на льготном утильсборе: <strong class="tech-mono text-emerald-700">${fmt(diff)}</strong> (${fmt(uPers)} vs ${fmt(uComm)}).`
+          : `Для этой конфигурации применяется повышенный утильсбор <strong class="tech-mono text-slate-900">${fmt(uComm)}</strong>.`;
+
+        let note = '';
+        if (pt === 'ev' || pt === 'hybrid') {
+          note = 'Для гибридов и BEV таможня часто считает пошлину 15%, акциз по мощности и НДС 20%. В 2026 году мощные электромобили/гибриды (>160 л.с. по ЭПТС) могут попадать под коммерческий утильсбор.';
+        } else if (cc > 3000) {
+          note = 'Объём двигателя более 3 000 см³ не подпадает под льготный утильсбор — применяется коммерческая ставка.';
+        } else if (mode === 'personal') {
+          note = 'Льготный утильсбор доступен при ввозе физлицом для личного пользования (не более 1 авто в год) без продажи 12 месяцев.';
+        } else {
+          note = 'Коммерческий режим / перепродажа: заложен полный коэффициент утильсбора без ограничения срока владения.';
+        }
+        el('cu-note').textContent = note;
+
+        const mText = el('cu-model').selectedOptions[0]?.textContent || 'Свой расчёт';
+        lastReport = `Расчёт ввоза из Китая (КНР.Авто)\nМодель: ${mText}\nРежим: ${mode} | Тип: ${pt} | Возраст: ${age} | ${cc} см³ | ${hp} л.с.\nЦена в Китае: ${fmt(carRub)}\nСбор: ${fmt(fee)}\nПошлина: ${fmt(duty)}${useEvOrLegal ? `\nАкциз: ${fmt(excise)}\nНДС 20%: ${fmt(vat)}` : ''}\nУтильсбор: ${fmt(util)}\nЛогистика/СБКТС: ${fmt(log)}\nИТОГО: ${fmt(total)}\nhttps://knrauto.ru/tools/rastamozhka-kitaj/`;
+      }
+
+      function applyModel(id) {
+        const m = catalog.find((x) => x.id === id);
+        if (!m) return;
+        el('cu-pt').value = m.pt === 'ev' ? 'ev' : m.pt === 'hybrid' ? 'hybrid' : 'ice';
+        el('cu-cc').value = String(m.pt === 'ev' ? 0 : (m.disp || 1500));
+        el('cu-hp').value = String(m.thp || m.hp || 150);
+        compute();
+      }
+
+      function buildShareUrl() {
+        const p = new URLSearchParams({
+          model: el('cu-model').value || '',
+          mode: el('cu-mode').value,
+          pt: el('cu-pt').value,
+          age: el('cu-age').value,
+          cc: el('cu-cc').value,
+          hp: el('cu-hp').value,
+          price: el('cu-price').value,
+          cur: el('cu-cur').value,
+        });
+        return `${location.origin}${location.pathname}?${p.toString()}`;
+      }
+
+      function flash(msg) {
+        const st = el('cu-status');
+        st.textContent = msg;
+        st.classList.remove('hidden');
+        setTimeout(() => st.classList.add('hidden'), 2500);
+      }
+
+      el('cu-copy-link').addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(buildShareUrl()); flash('Ссылка на расчёт скопирована!'); } catch {}
+      });
+      el('cu-copy-txt').addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(lastReport); flash('Смета скопирована текстом!'); } catch {}
+      });
+
+      ['cu-mode', 'cu-pt', 'cu-age', 'cu-cc', 'cu-hp', 'cu-price', 'cu-cur', 'cu-cny', 'cu-eur', 'cu-usd', 'cu-log'].forEach((id) => {
+        el(id).addEventListener('input', compute);
+        el(id).addEventListener('change', compute);
+      });
+      el('cu-model').addEventListener('change', (e) => applyModel(e.target.value));
+
+      const params = new URLSearchParams(location.search);
+      if (params.get('mode')) el('cu-mode').value = params.get('mode');
+      if (params.get('pt')) el('cu-pt').value = params.get('pt');
+      if (params.get('age')) el('cu-age').value = params.get('age');
+      if (params.get('cc')) el('cu-cc').value = params.get('cc');
+      if (params.get('hp')) el('cu-hp').value = params.get('hp');
+      if (params.get('price')) el('cu-price').value = params.get('price');
+      if (params.get('cur')) el('cu-cur').value = params.get('cur');
+
+      compute();
+
+      fetch('/tools-catalog.json')
+        .then((r) => r.json())
+        .then((data) => {
+          catalog = data;
+          const sel = el('cu-model');
+          const frag = document.createDocumentFragment();
+          const blank = document.createElement('option');
+          blank.value = '';
+          blank.textContent = '— Ввести параметры вручную —';
+          frag.appendChild(blank);
+          for (const m of catalog) {
+            const opt = document.createElement('option');
+            opt.value = m.id;
+            opt.textContent = `${m.b} ${m.n} (${m.pt === 'ev' ? 'BEV' : m.disp + ' см³'}, ${m.thp} л.с.)`;
+            frag.appendChild(opt);
+          }
+          sel.innerHTML = '';
+          sel.appendChild(frag);
+          const qModel = params.get('model');
+          if (qModel && catalog.some((x) => x.id === qModel)) {
+            sel.value = qModel;
+            if (!params.get('cc') && !params.get('hp')) applyModel(qModel);
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
+</BaseLayout>

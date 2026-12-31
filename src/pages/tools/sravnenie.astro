@@ -1,0 +1,233 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { TAX_REGIONS } from '../../data/tax-regions';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Сравнение китайских авто по владению и ТТХ',
+  url: new URL('/tools/sravnenie/', Astro.site).toString(),
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="Сравнение китайских авто по стоимости владения, ТО, налогу и ТТХ | КНР.Авто"
+  description="Интерактивное сравнение 2–3 китайских автомобилей из 320 моделей: стоимость ТО за 3 года, транспортный налог, клиренс, объём бака, масло, шины, АКБ и детские болячки."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Сравнение 2–3 авто' },
+      ]}
+    />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Сравнение 2–3 китайских авто по владению
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Подсветка победителя по каждой строке, расчёт «Кто дешевле за 3 года (ТО + налог)» и ссылка для отправки в чат.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" data-preset="haval-jolion,geely-coolray,chery-tiggo-7-pro-max" class="cmp-preset rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-blue-400 hover:text-blue-700 cursor-pointer">Jolion vs Coolray vs Tiggo 7 Pro Max</button>
+        <button type="button" data-preset="geely-monjaro,exeed-txl,changan-uni-k" class="cmp-preset rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-blue-400 hover:text-blue-700 cursor-pointer">Monjaro vs TXL vs Uni-K</button>
+        <button type="button" data-preset="tank-300,haval-dargo,jetour-t2" class="cmp-preset rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-blue-400 hover:text-blue-700 cursor-pointer">Tank 300 vs Dargo vs T2</button>
+        <button type="button" data-preset="lixiang-l7,voyah-free,zeekr-001" class="cmp-preset rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700 hover:border-blue-400 hover:text-blue-700 cursor-pointer">LiXiang L7 vs Voyah Free vs Zeekr 001</button>
+      </div>
+    </header>
+
+    <section class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+      <div class="grid gap-3 md:grid-cols-4">
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">Авто #1</span>
+          <select id="cmp-m1" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-900"></select>
+        </label>
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">Авто #2</span>
+          <select id="cmp-m2" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-900"></select>
+        </label>
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">Авто #3 (опционально)</span>
+          <select id="cmp-m3" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-900"></select>
+        </label>
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">Регион налога</span>
+          <select id="cmp-region" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-900">
+            {TAX_REGIONS.map((r) => (
+              <option value={r.id}>{r.name}</option>
+            ))}
+          </select>
+        </label>
+      </div>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
+        <div id="cmp-winner" class="text-xs sm:text-sm font-semibold text-slate-800">Загрузка каталога 320 моделей…</div>
+        <div class="flex items-center gap-2">
+          <button id="cmp-share" type="button" class="rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 transition cursor-pointer">
+            Скопировать ссылку
+          </button>
+          <span id="cmp-status" class="hidden text-xs font-semibold text-emerald-700">Скопировано!</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+      <table class="w-full min-w-[640px] text-left text-xs border-collapse">
+        <thead id="cmp-head" class="bg-slate-50 border-b border-slate-200"></thead>
+        <tbody id="cmp-body" class="divide-y divide-slate-100"></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script define:vars={{ taxRegions: TAX_REGIONS }}>
+    (() => {
+      const fmt = (n) => Math.round(n).toLocaleString('ru-RU') + ' ₽';
+      const el = (id) => document.getElementById(id);
+      let catalog = [];
+
+      function getRate(region, hp) {
+        if (hp <= 100) return region.rates[0];
+        if (hp <= 125) return region.rates[1];
+        if (hp <= 150) return region.rates[2];
+        if (hp <= 175) return region.rates[3];
+        if (hp <= 200) return region.rates[4];
+        if (hp <= 225) return region.rates[5];
+        if (hp <= 250) return region.rates[6];
+        return region.rates[7];
+      }
+
+      function render() {
+        if (!catalog.length) return;
+        const ids = [el('cmp-m1').value, el('cmp-m2').value, el('cmp-m3').value].filter(Boolean);
+        const cars = ids.map((id) => catalog.find((x) => x.id === id)).filter(Boolean);
+        if (!cars.length) return;
+
+        const region = taxRegions.find((r) => r.id === el('cmp-region').value) || taxRegions[0];
+        const taxes = cars.map((c) => {
+          if (c.pt === 'ev' && (region.id === 'moscow' || region.id === 'mo')) return 0;
+          return Math.round(c.thp * getRate(region, c.thp));
+        });
+        const total3y = cars.map((c, i) => c.to3a + taxes[i] * 3);
+        const minTotal = Math.min(...total3y);
+        const winnerIdx = total3y.indexOf(minTotal);
+        el('cmp-winner').innerHTML = `Выгоднее за 3 года (ТО аналоги + 3×налог): <span class="rounded bg-emerald-50 px-2 py-0.5 font-bold text-emerald-700">${cars[winnerIdx].b} ${cars[winnerIdx].n} — ${fmt(minTotal)}</span>`;
+
+        el('cmp-head').innerHTML = `
+          <tr>
+            <th class="w-44 px-4 py-3 text-[11px] font-bold uppercase tracking-wider text-slate-500">Параметр</th>
+            ${cars.map((c, i) => `
+              <th class="px-4 py-3 align-top">
+                <a href="${c.u}" class="text-sm font-extrabold text-slate-900 hover:text-blue-700">${c.b} ${c.n}</a>
+                <p class="tech-mono text-[10px] font-medium text-slate-500">${c.yr} · ${c.bt}</p>
+                ${i === winnerIdx && cars.length > 1 ? '<span class="mt-1 inline-block rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">Выгоднее по владению</span>' : ''}
+              </th>
+            `).join('')}
+          </tr>
+        `;
+
+        const rows = [
+          { lbl: 'Владение за 3 года (аналоги + налог)', vals: total3y, f: fmt, best: 'min' },
+          { lbl: 'ТО за 3 года / 60 тыс. км (дилер)', vals: cars.map((c) => c.to3d), f: fmt, best: 'min' },
+          { lbl: 'ТО за 3 года / 60 тыс. км (аналоги)', vals: cars.map((c) => c.to3a), f: fmt, best: 'min' },
+          { lbl: 'ТО-1 (дилер / аналоги)', vals: cars.map((c) => `${fmt(c.to1d)} / ${fmt(c.to1a)}`) },
+          { lbl: `Транспортный налог/год (${region.name})`, vals: taxes, f: (v) => (v === 0 ? '0 ₽ (льгота BEV)' : fmt(v)), best: 'min' },
+          { lbl: 'Двигатель / установка', vals: cars.map((c) => `${c.eng} (${c.fuel})`) },
+          { lbl: 'Мощность (пик / ЭПТС)', vals: cars.map((c) => `${c.hp} / ${c.thp} л.с.`) },
+          { lbl: 'КПП и привод', vals: cars.map((c) => `${c.tr} · ${c.dr}`) },
+          { lbl: 'Масло ДВС', vals: cars.map((c) => c.oil) },
+          { lbl: 'Клиренс', vals: cars.map((c) => c.clr), f: (v) => `${v} мм`, best: 'max' },
+          { lbl: 'Объём бака', vals: cars.map((c) => c.tank), f: (v) => (v ? `${v} л` : 'EV (нет бака)'), best: 'max' },
+          { lbl: 'Разболтовка / ЦО / вылет', vals: cars.map((c) => `${c.pcd} · ${c.cb} · ${c.et}`) },
+          { lbl: 'Штатные шины', vals: cars.map((c) => `${c.tire} (${c.rim})`) },
+          { lbl: 'АКБ 12В', vals: cars.map((c) => c.bat || '—') },
+          { lbl: 'Типовые нюансы', vals: cars.map((c) => (c.iss || []).join('; ') || '—') },
+          { lbl: 'Разделы', vals: cars.map((c) => `<div class="flex flex-wrap gap-1.5"><a href="${c.u}to/" class="text-blue-600 font-semibold hover:underline">ТО</a><a href="${c.u}rashodniki/" class="text-blue-600 font-semibold hover:underline">Артикулы</a><a href="/tools/korzina-to/?model=${c.id}" class="text-blue-600 font-semibold hover:underline">Корзина</a><a href="${c.u}shiny/" class="text-blue-600 font-semibold hover:underline">Шины</a></div>`) },
+        ];
+
+        el('cmp-body').innerHTML = rows.map((r) => {
+          let bestVal = null;
+          if (r.best && cars.length > 1) {
+            const nums = r.vals.filter((v) => typeof v === 'number');
+            if (nums.length) bestVal = r.best === 'min' ? Math.min(...nums) : Math.max(...nums);
+          }
+          return `
+            <tr class="hover:bg-slate-50/70">
+              <td class="px-4 py-2.5 font-semibold text-slate-600 bg-slate-50/40">${r.lbl}</td>
+              ${r.vals.map((v) => {
+                const isBest = bestVal !== null && v === bestVal;
+                const txt = r.f ? r.f(v) : v;
+                return `<td class="px-4 py-2.5 ${isBest ? 'bg-emerald-50/70 font-bold text-emerald-900' : 'text-slate-900'} ${r.f ? 'tech-mono' : ''}">${txt}</td>`;
+              }).join('')}
+            </tr>
+          `;
+        }).join('');
+
+        const u = new URL(location.href);
+        u.searchParams.set('models', ids.join(','));
+        history.replaceState(null, '', u.pathname + u.search);
+      }
+
+      function populateSelect(sel, allowEmpty) {
+        const frag = document.createDocumentFragment();
+        if (allowEmpty) {
+          const opt = document.createElement('option');
+          opt.value = '';
+          opt.textContent = '— Не выбрано —';
+          frag.appendChild(opt);
+        }
+        for (const m of catalog) {
+          const opt = document.createElement('option');
+          opt.value = m.id;
+          opt.textContent = `${m.b} ${m.n} (${m.hp} л.с., ${m.dr})`;
+          frag.appendChild(opt);
+        }
+        sel.innerHTML = '';
+        sel.appendChild(frag);
+      }
+
+      document.querySelectorAll('.cmp-preset').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const ids = (btn.dataset.preset || '').split(',');
+          el('cmp-m1').value = ids[0] || '';
+          el('cmp-m2').value = ids[1] || '';
+          el('cmp-m3').value = ids[2] || '';
+          render();
+        });
+      });
+
+      ['cmp-m1', 'cmp-m2', 'cmp-m3', 'cmp-region'].forEach((id) => el(id).addEventListener('change', render));
+      el('cmp-share').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(location.href);
+          const s = el('cmp-status');
+          s.classList.remove('hidden');
+          setTimeout(() => s.classList.add('hidden'), 2000);
+        } catch {}
+      });
+
+      fetch('/tools-catalog.json')
+        .then((r) => r.json())
+        .then((data) => {
+          catalog = data;
+          populateSelect(el('cmp-m1'), false);
+          populateSelect(el('cmp-m2'), false);
+          populateSelect(el('cmp-m3'), true);
+          const q = (new URLSearchParams(location.search).get('models') || 'haval-jolion,geely-coolray,chery-tiggo-7-pro-max').split(',');
+          const valid = (id) => catalog.some((x) => x.id === id);
+          el('cmp-m1').value = valid(q[0]) ? q[0] : catalog[0]?.id;
+          el('cmp-m2').value = valid(q[1]) ? q[1] : catalog[1]?.id;
+          el('cmp-m3').value = valid(q[2]) ? q[2] : '';
+          render();
+        })
+        .catch(() => { el('cmp-winner').textContent = 'Не удалось загрузить каталог моделей.'; });
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,231 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Совместимость дисков по разболтовке (PCD), ЦО и вылету (ET)',
+  url: new URL('/tools/sovmestimost-diskov/', Astro.site).toString(),
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="От чего подходят диски на китайские авто: подбор по PCD, ЦО и ET | КНР.Авто"
+  description="Проверка совместимости колёсных дисков между 320 китайскими авто и 25 популярными иномарками (Toyota, Kia, Hyundai, Mazda, VW, Volvo, Nissan). Болт-он или через центровочные кольца."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Совместимость дисков' },
+      ]}
+    />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Совместимость дисков (PCD / ЦО / ET)
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Узнайте, от каких китайцев, японцев, корейцев и европейцев подойдут диски на ваш автомобиль — болт-он или через центровочные кольца.
+        </p>
+      </div>
+      <div class="flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 w-fit text-xs font-semibold">
+        <button id="tab-find" type="button" class="wf-tab rounded-md bg-blue-600 px-3 py-1.5 text-white cursor-pointer">От каких авто подойдут</button>
+        <button id="tab-pair" type="button" class="wf-tab rounded-md px-3 py-1.5 text-slate-700 cursor-pointer">Сравнить 2 авто</button>
+      </div>
+    </header>
+
+    <!-- Tab 1: Find Donors -->
+    <section id="panel-find" class="space-y-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs grid gap-3 sm:grid-cols-3">
+        <label class="block sm:col-span-2">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">Ваш автомобиль</span>
+          <select id="wf-target" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold"></select>
+        </label>
+        <div id="wf-target-spec" class="rounded-lg bg-slate-50 px-3 py-2 text-xs"></div>
+      </div>
+
+      <div id="wf-results" class="space-y-4"></div>
+    </section>
+
+    <!-- Tab 2: Pair Check -->
+    <section id="panel-pair" class="hidden space-y-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs grid gap-3 sm:grid-cols-2">
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">На какой авто ставим (цель)</span>
+          <select id="wf-a" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold"></select>
+        </label>
+        <label class="block">
+          <span class="mb-1 block text-[10px] font-bold uppercase tracking-wider text-slate-500">От какого авто диски (донор)</span>
+          <select id="wf-b" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold"></select>
+        </label>
+      </div>
+      <div id="wf-pair-out" class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs"></div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const DONORS = [
+        { b: 'Toyota', n: 'RAV4 (XA40/XA50)', pcd: '5×114.3', cb: 60.1, et: 39 },
+        { b: 'Toyota', n: 'Camry (XV50/XV70)', pcd: '5×114.3', cb: 60.1, et: 45 },
+        { b: 'Toyota', n: 'Land Cruiser Prado 150', pcd: '6×139.7', cb: 106.1, et: 25 },
+        { b: 'Lexus', n: 'RX / NX', pcd: '5×114.3', cb: 60.1, et: 35 },
+        { b: 'Kia', n: 'Sportage / Optima / K5', pcd: '5×114.3', cb: 67.1, et: 48 },
+        { b: 'Kia', n: 'Rio / Ceed (4×100)', pcd: '4×100', cb: 54.1, et: 46 },
+        { b: 'Hyundai', n: 'Tucson / Santa Fe / Sonata', pcd: '5×114.3', cb: 67.1, et: 49 },
+        { b: 'Hyundai', n: 'Creta / Elantra', pcd: '5×114.3', cb: 67.1, et: 47 },
+        { b: 'Mazda', n: 'CX-5 / 6', pcd: '5×114.3', cb: 67.1, et: 45 },
+        { b: 'Mitsubishi', n: 'Outlander / ASX', pcd: '5×114.3', cb: 67.1, et: 38 },
+        { b: 'Mitsubishi', n: 'Pajero Sport / L200', pcd: '6×139.7', cb: 67.1, et: 38 },
+        { b: 'Nissan', n: 'Qashqai / X-Trail', pcd: '5×114.3', cb: 66.1, et: 40 },
+        { b: 'Honda', n: 'CR-V / Accord', pcd: '5×114.3', cb: 64.1, et: 45 },
+        { b: 'Volkswagen', n: 'Tiguan / Passat / Octavia', pcd: '5×112', cb: 57.1, et: 43 },
+        { b: 'Skoda', n: 'Kodiaq / Karoq', pcd: '5×112', cb: 57.1, et: 43 },
+        { b: 'Volvo', n: 'XC60 / XC40 / S60', pcd: '5×108', cb: 63.4, et: 50 },
+        { b: 'Ford', n: 'Focus / Kuga / Mondeo', pcd: '5×108', cb: 63.4, et: 52 },
+        { b: 'Peugeot', n: '3008 / 408', pcd: '5×108', cb: 65.1, et: 44 },
+        { b: 'BMW', n: 'X5 / 3 Series (F30)', pcd: '5×120', cb: 72.6, et: 37 },
+        { b: 'Subaru', n: 'Forester / XV', pcd: '5×100', cb: 56.1, et: 48 },
+        { b: 'Skoda', n: 'Rapid / VW Polo', pcd: '5×100', cb: 57.1, et: 40 },
+        { b: 'Renault', n: 'Duster / Arkana / Kaptur', pcd: '5×114.3', cb: 66.1, et: 50 },
+        { b: 'Peugeot', n: '206 / 308 (4×108)', pcd: '4×108', cb: 65.1, et: 32 },
+        { b: 'Isuzu', n: 'D-Max', pcd: '6×139.7', cb: 100.1, et: 33 },
+        { b: 'Mercedes', n: 'GLC / E-Class', pcd: '5×112', cb: 66.6, et: 38 },
+      ];
+
+      const num = (s) => parseFloat(String(s || '').replace(',', '.').replace(/[^0-9.-]/g, '')) || 0;
+      const el = (id) => document.getElementById(id);
+      let catalog = [];
+      let allList = [];
+
+      function checkFit(target, donor) {
+        if (target.pcd !== donor.pcd) return { status: 'no', msg: `Разная разболтовка (${donor.pcd} ≠ ${target.pcd})` };
+        const etDiff = Math.abs(donor.et - target.et);
+        if (donor.cb < target.cb) return { status: 'no', msg: `ЦО донора меньше (${donor.cb} < ${target.cb} мм) — не наденется без расточки` };
+        if (etDiff > 10) return { status: 'warn', msg: `Большая разница вылета ET (${donor.et} vs ${target.et}, Δ${etDiff} мм)` };
+        if (donor.cb === target.cb) return { status: 'exact', msg: etDiff <= 5 ? 'Болт-он!' : `Подойдут (ΔET ${etDiff} мм)` };
+        return { status: 'ring', msg: `Через кольца ЦО ${donor.cb} → ${target.cb} мм` };
+      }
+
+      function renderFind() {
+        const t = catalog.find((x) => x.id === el('wf-target').value);
+        if (!t) return;
+        const tObj = { pcd: t.pcd, cb: num(t.cb), et: num(t.et) };
+        el('wf-target-spec').innerHTML = `<p class="text-[10px] font-bold uppercase text-slate-500">Штатные параметры</p><p class="tech-mono font-bold text-slate-900">${t.pcd} · ЦО ${t.cb} · ${t.et}</p><p class="text-[11px] text-slate-500">${t.tire} (${t.fast})</p>`;
+
+        const extExact = [], extRing = [], cnExact = [], cnRing = [];
+        for (const d of DONORS) {
+          const r = checkFit(tObj, d);
+          if (r.status === 'exact') extExact.push({ ...d, note: r.msg });
+          else if (r.status === 'ring') extRing.push({ ...d, note: r.msg });
+        }
+        for (const m of catalog) {
+          if (m.id === t.id) continue;
+          const d = { b: m.b, n: m.n, u: m.u, pcd: m.pcd, cb: num(m.cb), et: num(m.et) };
+          const r = checkFit(tObj, d);
+          if (r.status === 'exact') cnExact.push({ ...d, note: r.msg });
+          else if (r.status === 'ring') cnRing.push({ ...d, note: r.msg });
+        }
+
+        const block = (title, cls, arr) => `
+          <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs space-y-2.5">
+            <h2 class="text-sm font-bold ${cls}">${title} (${arr.length})</h2>
+            ${arr.length === 0 ? '<p class="text-xs text-slate-400">Точных совпадений не найдено.</p>' : `
+              <div class="grid gap-1.5 sm:grid-cols-2 lg:grid-cols-3 text-xs">
+                ${arr.slice(0, 36).map((x) => `
+                  <div class="flex items-center justify-between gap-2 rounded-lg bg-slate-50 px-2.5 py-1.5">
+                    <span class="truncate font-semibold text-slate-800">${x.u ? `<a href="${x.u}shiny/" class="hover:text-blue-700">${x.b} ${x.n}</a>` : `${x.b} ${x.n}`}</span>
+                    <span class="shrink-0 tech-mono text-[10px] text-slate-500">ЦО ${x.cb} · ET${x.et}</span>
+                  </div>
+                `).join('')}
+              </div>
+            `}
+          </div>
+        `;
+
+        el('wf-results').innerHTML =
+          block('Иномарки (болт-он, без колец)', 'text-emerald-700', extExact) +
+          block('Иномарки (через центровочные кольца)', 'text-blue-700', extRing) +
+          block('Другие китайские авто (болт-он)', 'text-emerald-700', cnExact) +
+          block('Другие китайские авто (через кольца ЦО)', 'text-blue-700', cnRing);
+      }
+
+      function renderPair() {
+        const a = allList.find((x) => x.key === el('wf-a').value);
+        const b = allList.find((x) => x.key === el('wf-b').value);
+        if (!a || !b) return;
+        const r = checkFit(a, b);
+        const cls = r.status === 'exact' ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
+          : r.status === 'ring' || r.status === 'warn' ? 'bg-amber-50 border-amber-200 text-amber-800'
+          : 'bg-rose-50 border-rose-200 text-rose-800';
+        const title = r.status === 'exact' ? 'Подойдут болт-он!'
+          : r.status === 'ring' ? 'Подойдут с центровочными кольцами'
+          : r.status === 'warn' ? 'Условно подойдут (проверьте вылет ET)'
+          : 'Не подойдут';
+
+        el('wf-pair-out').innerHTML = `
+          <div class="rounded-lg border p-4 ${cls}">
+            <p class="text-lg font-extrabold">${title}</p>
+            <p class="mt-1 text-xs font-semibold">${r.msg}</p>
+          </div>
+          <div class="mt-4 grid gap-3 sm:grid-cols-3 text-xs">
+            <div class="rounded-lg bg-slate-50 p-3"><p class="text-slate-500">Разболтовка (PCD)</p><p class="tech-mono font-bold text-slate-900">${a.pcd} vs ${b.pcd}</p></div>
+            <div class="rounded-lg bg-slate-50 p-3"><p class="text-slate-500">Ступица (ЦО)</p><p class="tech-mono font-bold text-slate-900">${a.cb} мм vs ${b.cb} мм</p></div>
+            <div class="rounded-lg bg-slate-50 p-3"><p class="text-slate-500">Вылет (ET)</p><p class="tech-mono font-bold text-slate-900">ET${a.et} vs ET${b.et} (Δ${Math.abs(a.et - b.et)} мм)</p></div>
+          </div>
+        `;
+      }
+
+      el('tab-find').addEventListener('click', () => {
+        el('panel-find').classList.remove('hidden'); el('panel-pair').classList.add('hidden');
+        el('tab-find').className = 'wf-tab rounded-md bg-blue-600 px-3 py-1.5 text-white cursor-pointer';
+        el('tab-pair').className = 'wf-tab rounded-md px-3 py-1.5 text-slate-700 cursor-pointer';
+      });
+      el('tab-pair').addEventListener('click', () => {
+        el('panel-pair').classList.remove('hidden'); el('panel-find').classList.add('hidden');
+        el('tab-pair').className = 'wf-tab rounded-md bg-blue-600 px-3 py-1.5 text-white cursor-pointer';
+        el('tab-find').className = 'wf-tab rounded-md px-3 py-1.5 text-slate-700 cursor-pointer';
+      });
+
+      el('wf-target').addEventListener('change', renderFind);
+      el('wf-a').addEventListener('change', renderPair);
+      el('wf-b').addEventListener('change', renderPair);
+
+      fetch('/tools-catalog.json')
+        .then((r) => r.json())
+        .then((data) => {
+          catalog = data.filter((m) => m.pcd);
+          allList = [
+            ...catalog.map((m) => ({ key: `cn:${m.id}`, label: `${m.b} ${m.n}`, pcd: m.pcd, cb: num(m.cb), et: num(m.et) })),
+            ...DONORS.map((d, i) => ({ key: `ext:${i}`, label: `${d.b} ${d.n} (иномарка)`, pcd: d.pcd, cb: d.cb, et: d.et })),
+          ];
+          const fill = (sel, items, valKey, txtFn) => {
+            const frag = document.createDocumentFragment();
+            for (const x of items) {
+              const opt = document.createElement('option');
+              opt.value = x[valKey];
+              opt.textContent = txtFn(x);
+              frag.appendChild(opt);
+            }
+            sel.innerHTML = ''; sel.appendChild(frag);
+          };
+          fill(el('wf-target'), catalog, 'id', (m) => `${m.b} ${m.n} (${m.pcd}, ЦО ${m.cb})`);
+          fill(el('wf-a'), allList, 'key', (x) => `${x.label} — ${x.pcd}`);
+          fill(el('wf-b'), allList, 'key', (x) => `${x.label} — ${x.pcd}`);
+          el('wf-a').value = 'cn:haval-jolion';
+          el('wf-b').value = 'ext:4';
+          renderFind();
+          renderPair();
+        })
+        .catch(() => {});
+    })();
+  </script>
+</BaseLayout>

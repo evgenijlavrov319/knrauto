@@ -1,0 +1,319 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Личный гараж и сервисная книжка',
+  url: new URL('/tools/garazh/', Astro.site).toString(),
+  applicationCategory: 'LifestyleApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="Мой гараж: цифровая сервисная книжка и напоминания о ТО | КНР.Авто"
+  description="Личный гараж в браузере без регистрации (localStorage): добавьте свой китайский авто, ведите журнал ТО и расходов (₽/км), следите за обратным отсчётом до замены масла, КПП и тормозной, выгружайте PDF при продаже."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Мой гараж / Сервисная книжка' },
+      ]}
+    />
+
+    <header class="flex flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 shadow-xs sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Мой гараж — сервисная книжка
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Хранится локально в вашем браузере (`localStorage`). Можно вести несколько авто, считать ₽/км и распечатать историю обслуживания для покупателя.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-2 print:hidden">
+        <button id="g-add-toggle" type="button" class="rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer">+ Добавить авто</button>
+        <button id="g-export" type="button" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">Экспорт JSON</button>
+        <label class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">
+          Импорт
+          <input id="g-import" type="file" accept="application/json" class="hidden" />
+        </label>
+        <button type="button" onclick="window.print()" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">PDF</button>
+      </div>
+    </header>
+
+    <!-- Add Car Form -->
+    <section id="g-add-panel" class="hidden rounded-xl border border-blue-200 bg-blue-50/40 p-4 space-y-3 print:hidden">
+      <h2 class="text-sm font-bold text-slate-900">Добавить автомобиль в гараж</h2>
+      <div class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+        <select id="g-new-model" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold lg:col-span-2"></select>
+        <input id="g-new-km" type="number" min="0" step="100" value="15000" placeholder="Пробег, км" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 tech-mono text-xs font-bold" />
+        <input id="g-new-year" type="number" min="2005" max="2027" value="2024" placeholder="Год" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 tech-mono text-xs font-bold" />
+      </div>
+      <div class="flex gap-2">
+        <button id="g-new-save" type="button" class="rounded-lg bg-blue-600 px-4 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer">Сохранить в гараж</button>
+        <button id="g-new-cancel" type="button" class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 cursor-pointer">Отмена</button>
+      </div>
+    </section>
+
+    <div id="g-tabs" class="flex flex-wrap gap-2 print:hidden"></div>
+    <div id="g-workspace" class="space-y-4"></div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const KEY = 'knrauto_garage_v1';
+      const fmt = (n) => Math.round(n).toLocaleString('ru-RU') + ' ₽';
+      const el = (id) => document.getElementById(id);
+      const esc = (s) => String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+      let catalog = [];
+      let state = loadState();
+      let activeId = state.cars[0]?.id || '';
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (raw) {
+            const p = JSON.parse(raw);
+            if (Array.isArray(p?.cars)) return p;
+          }
+        } catch {}
+        return { cars: [] };
+      }
+
+      function save() {
+        try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {}
+      }
+
+      const INTERVALS = [
+        { type: 'Масло ДВС + фильтр', every: 10000 },
+        { type: 'Салонный фильтр', every: 10000 },
+        { type: 'Воздушный фильтр', every: 20000 },
+        { type: 'Тормозная жидкость', every: 30000 },
+        { type: 'Масло КПП / 4WD / редукторы', every: 40000 },
+        { type: 'Антифриз', every: 60000 },
+      ];
+
+      function render() {
+        const tabs = el('g-tabs');
+        const ws = el('g-workspace');
+
+        if (!state.cars.length) {
+          tabs.innerHTML = '';
+          ws.innerHTML = `
+            <div class="rounded-xl border border-dashed border-slate-300 bg-white p-8 text-center space-y-3">
+              <p class="text-base font-bold text-slate-900">В гараже пока нет автомобилей</p>
+              <p class="text-xs text-slate-500">Добавьте вашу машину, чтобы видеть обратный отсчёт до следующего ТО и вести историю расходов.</p>
+              <button type="button" onclick="document.getElementById('g-add-toggle').click()" class="rounded-lg bg-blue-600 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer">+ Добавить первый автомобиль</button>
+            </div>
+          `;
+          return;
+        }
+
+        if (!state.cars.some((c) => c.id === activeId)) activeId = state.cars[0].id;
+        tabs.innerHTML = state.cars.map((c) => `
+          <button type="button" data-gid="${c.id}" class="g-tab rounded-lg px-3 py-1.5 text-xs font-bold cursor-pointer ${c.id === activeId ? 'bg-slate-900 text-white' : 'border border-slate-200 bg-white text-slate-700 hover:border-blue-400'}">
+            ${esc(c.name)} (${Number(c.currentKm).toLocaleString('ru-RU')} км)
+          </button>
+        `).join('');
+        tabs.querySelectorAll('.g-tab').forEach((b) => b.addEventListener('click', () => { activeId = b.dataset.gid; render(); }));
+
+        const car = state.cars.find((c) => c.id === activeId);
+        const totalSpent = car.logs.reduce((s, l) => s + (Number(l.cost) || 0), 0);
+        const rubPerKm = car.currentKm > 0 ? (totalSpent / car.currentKm).toFixed(2) : '0.00';
+
+        const reminders = INTERVALS.map((iv) => {
+          const lastLog = car.logs
+            .filter((l) => l.type === iv.type)
+            .sort((a, b) => Number(b.km) - Number(a.km))[0];
+          const baseKm = lastLog ? Number(lastLog.km) : Math.floor(Number(car.currentKm) / iv.every) * iv.every;
+          const nextKm = baseKm + iv.every;
+          const left = nextKm - Number(car.currentKm);
+          const cls = left <= 0 ? 'border-rose-200 bg-rose-50 text-rose-800' : left <= 2000 ? 'border-amber-200 bg-amber-50 text-amber-800' : 'border-emerald-200 bg-emerald-50 text-emerald-800';
+          const badge = left <= 0 ? 'Пора!' : left <= 2000 ? 'Скоро' : 'ОК';
+          return `
+            <div class="rounded-lg border p-3 ${cls}">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold">${esc(iv.type)}</span>
+                <span class="rounded bg-white/80 px-1.5 py-0.5 text-[10px] font-bold">${badge}</span>
+              </div>
+              <p class="mt-1 tech-mono text-xs">Через <strong>${left.toLocaleString('ru-RU')} км</strong> (на ${nextKm.toLocaleString('ru-RU')} км)</p>
+              <p class="mt-0.5 text-[10px] opacity-80">${lastLog ? `Последняя: ${lastLog.date} (${Number(lastLog.km).toLocaleString('ru-RU')} км)` : `Интервал: каждые ${iv.every.toLocaleString('ru-RU')} км`}</p>
+            </div>
+          `;
+        }).join('');
+
+        ws.innerHTML = `
+          <section class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 class="text-xl font-extrabold text-slate-900">${esc(car.name)} <span class="font-medium text-slate-400">(${car.year})</span></h2>
+                <div class="mt-2 flex flex-wrap gap-2 text-xs">
+                  <a href="${esc(car.url)}" class="rounded bg-slate-100 px-2 py-1 font-semibold text-slate-700 hover:text-blue-700">Справочник ↗</a>
+                  <a href="/tools/korzina-to/?model=${encodeURIComponent(car.modelId)}" class="rounded bg-blue-50 px-2 py-1 font-semibold text-blue-700 hover:bg-blue-100">Собрать корзину ТО ↗</a>
+                  <a href="${esc(car.url)}rashodniki/" class="rounded bg-slate-100 px-2 py-1 font-semibold text-slate-700 hover:text-blue-700">Артикулы ↗</a>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                  Пробег:
+                  <input id="g-km-edit" type="number" min="0" step="100" value="${car.currentKm}" class="w-28 rounded-lg border border-slate-300 px-2 py-1 tech-mono text-xs font-bold text-slate-900" />
+                  км
+                </label>
+                <button id="g-del-car" type="button" class="rounded-lg border border-rose-200 px-2.5 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-50 cursor-pointer print:hidden">Удалить</button>
+              </div>
+            </div>
+
+            <div class="grid gap-2.5 sm:grid-cols-3">
+              <div class="rounded-lg bg-slate-50 p-3"><p class="text-[10px] font-bold uppercase text-slate-500">Всего записей</p><p class="tech-mono text-lg font-extrabold text-slate-900">${car.logs.length}</p></div>
+              <div class="rounded-lg bg-slate-50 p-3"><p class="text-[10px] font-bold uppercase text-slate-500">Потрачено на ТО/ремонт</p><p class="tech-mono text-lg font-extrabold text-slate-900">${fmt(totalSpent)}</p></div>
+              <div class="rounded-lg bg-slate-50 p-3"><p class="text-[10px] font-bold uppercase text-slate-500">Сервис на 1 км</p><p class="tech-mono text-lg font-extrabold text-blue-700">${rubPerKm} ₽/км</p></div>
+            </div>
+          </section>
+
+          <section class="space-y-2.5">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500">Обратный отсчёт до замены</h3>
+            <div class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">${reminders}</div>
+          </section>
+
+          <section class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3 print:hidden">
+            <h3 class="text-sm font-bold text-slate-900">Добавить запись в сервисную книжку</h3>
+            <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+              <input id="gl-date" type="date" value="${new Date().toISOString().slice(0, 10)}" class="rounded-lg border border-slate-300 px-2.5 py-2 text-xs" />
+              <input id="gl-km" type="number" min="0" value="${car.currentKm}" placeholder="Пробег" class="rounded-lg border border-slate-300 px-2.5 py-2 tech-mono text-xs font-bold" />
+              <select id="gl-type" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold">
+                ${INTERVALS.map((i) => `<option value="${esc(i.type)}">${esc(i.type)}</option>`).join('')}
+                <option value="Колодки / тормоза">Колодки / тормоза</option>
+                <option value="Шиномонтаж / резина">Шиномонтаж / резина</option>
+                <option value="АКБ 12В">АКБ 12В</option>
+                <option value="Ремонт / другое">Ремонт / другое</option>
+              </select>
+              <input id="gl-cost" type="number" min="0" placeholder="Стоимость, ₽" class="rounded-lg border border-slate-300 px-2.5 py-2 tech-mono text-xs font-bold" />
+              <input id="gl-note" type="text" placeholder="Масло / сервис / артикул" class="rounded-lg border border-slate-300 px-2.5 py-2 text-xs" />
+            </div>
+            <button id="gl-add" type="button" class="rounded-lg bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800 cursor-pointer">+ Записать</button>
+          </section>
+
+          <section class="overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-xs">
+            <table class="w-full min-w-[540px] text-left text-xs">
+              <thead class="border-b border-slate-200 bg-slate-50 text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                <tr><th class="px-4 py-2.5">Дата</th><th class="px-4 py-2.5">Пробег</th><th class="px-4 py-2.5">Работа</th><th class="px-4 py-2.5">Заметка</th><th class="px-4 py-2.5 text-right">Сумма</th><th class="px-3 py-2.5 print:hidden"></th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                ${car.logs.length === 0 ? '<tr><td colspan="6" class="px-4 py-6 text-center text-slate-400">Записей пока нет — добавьте первое ТО выше.</td></tr>' : car.logs.slice().sort((a, b) => Number(b.km) - Number(a.km)).map((l) => `
+                  <tr>
+                    <td class="px-4 py-2.5 tech-mono">${esc(l.date)}</td>
+                    <td class="px-4 py-2.5 tech-mono font-semibold">${Number(l.km).toLocaleString('ru-RU')} км</td>
+                    <td class="px-4 py-2.5 font-semibold text-slate-900">${esc(l.type)}</td>
+                    <td class="px-4 py-2.5 text-slate-600">${esc(l.note || '—')}</td>
+                    <td class="px-4 py-2.5 text-right tech-mono font-bold">${fmt(l.cost)}</td>
+                    <td class="px-3 py-2.5 text-right print:hidden"><button type="button" data-ldel="${l.id}" class="g-ldel text-rose-600 hover:underline cursor-pointer">✕</button></td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </section>
+        `;
+
+        el('g-km-edit').addEventListener('change', (e) => {
+          car.currentKm = Math.max(0, Number(e.target.value) || 0);
+          save(); render();
+        });
+        el('g-del-car').addEventListener('click', () => {
+          if (!confirm(`Удалить ${car.name} из гаража?`)) return;
+          state.cars = state.cars.filter((x) => x.id !== car.id);
+          save(); render();
+        });
+        el('gl-add').addEventListener('click', () => {
+          const km = Math.max(0, Number(el('gl-km').value) || 0);
+          car.logs.push({
+            id: String(Date.now()),
+            date: el('gl-date').value || new Date().toISOString().slice(0, 10),
+            km,
+            type: el('gl-type').value,
+            cost: Math.max(0, Number(el('gl-cost').value) || 0),
+            note: el('gl-note').value.trim(),
+          });
+          if (km > car.currentKm) car.currentKm = km;
+          save(); render();
+        });
+        ws.querySelectorAll('.g-ldel').forEach((b) => {
+          b.addEventListener('click', () => {
+            car.logs = car.logs.filter((l) => l.id !== b.dataset.ldel);
+            save(); render();
+          });
+        });
+      }
+
+      el('g-add-toggle').addEventListener('click', () => el('g-add-panel').classList.toggle('hidden'));
+      el('g-new-cancel').addEventListener('click', () => el('g-add-panel').classList.add('hidden'));
+      el('g-new-save').addEventListener('click', () => {
+        const mId = el('g-new-model').value;
+        const m = catalog.find((x) => x.id === mId);
+        if (!m) return;
+        const id = `car_${Date.now()}`;
+        state.cars.push({
+          id, modelId: m.id, name: `${m.b} ${m.n}`, url: m.u,
+          currentKm: Math.max(0, Number(el('g-new-km').value) || 0),
+          year: Number(el('g-new-year').value) || 2024,
+          logs: [],
+        });
+        activeId = id;
+        save();
+        el('g-add-panel').classList.add('hidden');
+        render();
+      });
+
+      el('g-export').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'knrauto-garage.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+      });
+      el('g-import').addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const rd = new FileReader();
+        rd.onload = () => {
+          try {
+            const p = JSON.parse(String(rd.result));
+            if (Array.isArray(p?.cars)) { state = p; save(); render(); }
+          } catch {}
+        };
+        rd.readAsText(file);
+      });
+
+      render();
+
+      fetch('/tools-catalog.json')
+        .then((r) => r.json())
+        .then((data) => {
+          catalog = data;
+          const sel = el('g-new-model');
+          const frag = document.createDocumentFragment();
+          for (const m of catalog) {
+            const opt = document.createElement('option');
+            opt.value = m.id;
+            opt.textContent = `${m.b} ${m.n}`;
+            frag.appendChild(opt);
+          }
+          sel.innerHTML = '';
+          sel.appendChild(frag);
+          const qAdd = new URLSearchParams(location.search).get('add');
+          if (qAdd && catalog.some((x) => x.id === qAdd)) {
+            sel.value = qAdd;
+            el('g-add-panel').classList.remove('hidden');
+          }
+        })
+        .catch(() => {});
+    })();
+  </script>
+</BaseLayout>

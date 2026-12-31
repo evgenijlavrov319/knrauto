@@ -2,78 +2,164 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 
-const tools = [
+const groups = [
   {
-    code: '01',
-    title: 'Шинный калькулятор под модель',
-    href: '/tools/shinnyj-kalkulyator/',
-    badge: 'Клиренс • Спидометр',
-    desc: 'Штатные размеры шин и дисков подтягиваются автоматически из базы модели. Сравнение диаметра, клиренса (мм), погрешности спидометра (%) и совместимости.',
+    title: 'Финансы и покупка',
+    desc: 'Расчёт реальных денег перед покупкой и при ввозе автомобиля из Китая в РФ.',
+    tools: [
+      {
+        code: '01',
+        title: 'Калькулятор утильсбора и растаможки (Китай → РФ)',
+        href: '/tools/rastamozhka-kitaj/',
+        badge: '2026 • ДВС / Гибрид / EV',
+        desc: 'Расчёт пошлины, акциза, НДС 20%, льготного и коммерческого утильсбора с автозаполнением из 320 моделей и ссылкой на смету.',
+      },
+      {
+        code: '02',
+        title: 'Калькулятор транспортного налога (ДВС + гибриды)',
+        href: '/tools/transportnyj-nalog/',
+        badge: '14 регионов РФ • ЭПТС',
+        desc: 'Расчёт налога для ДВС и гибридов/электромобилей (LiXiang, Voyah, Zeekr, Tank 500 Hi4-T) с учётом 30-минутной мощности.',
+      },
+      {
+        code: '03',
+        title: 'Расшифровщик VIN-номера китайских авто',
+        href: '/tools/vin-decoder/',
+        badge: '55+ WMI • ISO 3779',
+        desc: 'Мгновенная расшифровка 17-значного VIN в браузере: завод, страна сборки, модельный год и проверка контрольной цифры.',
+      },
+      {
+        code: '04',
+        title: 'Чек-лист приёмки авто (новый / б/у)',
+        href: '/tools/priemka-avto/',
+        badge: 'localStorage • PDF / Текст',
+        desc: 'Пошаговый осмотр по 5 зонам (кузов/ЛКП, оптика, салон, подкапотка, документы/ЭПТС) с заметками и экспортом отчёта.',
+      },
+    ],
   },
   {
-    code: '02',
-    title: 'Чек-лист приёмки авто (новый / б/у)',
-    href: '/tools/priemka-avto/',
-    badge: 'localStorage • PDF / Текст',
-    desc: 'Пошаговый осмотр по 5 зонам (кузов/ЛКП, оптика, салон и электрика, подкапотка, документы/ЭПТС) с заметками, прогресс-баром и экспортом отчёта.',
+    title: 'Подбор и сравнение',
+    desc: 'Сравнивайте стоимость владения и совместимость колёс по всей базе 320 моделей.',
+    tools: [
+      {
+        code: '05',
+        title: 'Сравнение 2–3 китайских авто по владению',
+        href: '/tools/sravnenie/',
+        badge: '3 года • ТО + налог',
+        desc: 'Таблица с подсветкой победителя по каждой строке: кто дешевле в содержании на 3 года, клиренс, бак, КПП, масло и ссылка для чата.',
+      },
+      {
+        code: '06',
+        title: 'Умный подборщик авто (320 моделей)',
+        href: '/tools/podbor-avto/',
+        badge: '6 фильтров • Сравнение',
+        desc: 'Фильтруйте 320 моделей по типу ДВС/EV, полному приводу, типу КПП, клиренсу и налогу — и отправляйте выбранные в сравнение.',
+      },
+      {
+        code: '07',
+        title: 'Совместимость дисков (PCD / ЦО / ET)',
+        href: '/tools/sovmestimost-diskov/',
+        badge: '320 авто + 25 иномарок',
+        desc: 'От каких китайцев, японцев, корейцев и европейцев подойдут диски болт-он или через центровочные кольца.',
+      },
+      {
+        code: '08',
+        title: 'Шинный калькулятор под модель',
+        href: '/tools/shinnyj-kalkulyator/',
+        badge: 'Клиренс • Спидометр',
+        desc: 'Штатные размеры подтягиваются автоматически. Сравнение диаметра, изменения клиренса (мм) и погрешности спидометра (%).',
+      },
+    ],
   },
   {
-    code: '03',
-    title: 'Калькулятор «ТО у дилера vs Свои запчасти»',
-    href: '/tools/kalkulyator-to/',
-    badge: '1 / 2 / 3 года',
-    desc: 'Сравнение совокупной стоимости обслуживания по годовому пробегу: официальный дилер (оригинал), профильный сервис (оригинал) и аналоги.',
-  },
-  {
-    code: '04',
-    title: 'Калькулятор транспортного налога (ДВС + гибриды)',
-    href: '/tools/transportnyj-nalog/',
-    badge: '14 регионов РФ • ЭПТС',
-    desc: 'Расчёт налога для ДВС и популярных гибридов/электромобилей (LiXiang, Voyah, Zeekr, Tank 500 Hi4-T) с учётом 30-минутной мощности.',
-  },
-  {
-    code: '05',
-    title: 'Интерактивные SVG-схемы предохранителей',
-    href: '/haval/jolion/predohraniteli/',
-    badge: 'ISO 8820 • Живой поиск',
-    desc: 'Кликабельные схемы блоков предохранителей в салоне и под капотом с подсветкой нужного слота, номинала и признака неисправности.',
+    title: 'Обслуживание и диагностика',
+    desc: 'Практические инструменты для владельцев: сметы ТО, сервисная книжка и диагностика ошибок.',
+    tools: [
+      {
+        code: '09',
+        title: 'Конструктор корзины расходников к ТО',
+        href: '/tools/korzina-to/',
+        badge: 'OEM / Аналоги • Ozon',
+        desc: 'Автоподбор фильтров и жидкостей к ТО-0..ТО-10 с переключателем OEM/аналог, сметой и копированием списка артикулов.',
+      },
+      {
+        code: '10',
+        title: 'Мой гараж — цифровая сервисная книжка',
+        href: '/tools/garazh/',
+        badge: 'localStorage • ₽/км',
+        desc: 'Сохраняйте свои авто и историю ТО в браузере: обратный отсчёт до замены масла/КПП, стоимость километра и печать в PDF.',
+      },
+      {
+        code: '11',
+        title: 'Калькулятор «ТО у дилера vs Свои запчасти»',
+        href: '/tools/kalkulyator-to/',
+        badge: '1 / 2 / 3 года',
+        desc: 'Сравнение совокупной стоимости обслуживания по годовому пробегу: дилер, профильный сервис (оригинал) и аналоги.',
+      },
+      {
+        code: '12',
+        title: 'Диагност ошибок OBD-II и симптомов',
+        href: '/tools/rasshifrovka-oshibok/',
+        badge: 'Коды • Симптомы',
+        desc: 'Поиск по коду (P0299, P0700, U0100, P0AA6) или симптому: можно ли ехать, причины, действия и ссылки на модели.',
+      },
+      {
+        code: '13',
+        title: 'Интерактивные SVG-схемы предохранителей',
+        href: '/haval/jolion/predohraniteli/',
+        badge: 'ISO 8820 • Живой поиск',
+        desc: 'Кликабельные схемы блоков предохранителей в салоне и под капотом с подсветкой слота, номинала и симптома неисправности.',
+      },
+    ],
   },
 ];
 ---
 
 <BaseLayout
-  title="Инструменты владельца китайского авто — КНР.Авто"
-  description="Интерактивные калькуляторы и чек-листы для владельцев китайских автомобилей в РФ: шинный калькулятор, приёмка авто, стоимость ТО на 1–3 года, транспортный налог (ДВС и гибриды), SVG-схемы предохранителей."
+  title="13 интерактивных инструментов владельца китайского авто — КНР.Авто"
+  description="Бесплатные калькуляторы и утилиты для владельцев китайских авто в РФ: растаможка и утильсбор 2026, сравнение моделей, корзина ТО, VIN-декодер, подборщик 320 авто, гараж, совместимость дисков, шинный калькулятор, налог и OBD-II."
 >
-  <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+  <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 space-y-6">
     <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'Инструменты' }]} />
 
     <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
-      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+      <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+        <span class="rounded bg-blue-50 px-2 py-0.5 text-blue-700 ring-1 ring-inset ring-blue-200">13 утилит</span>
+        <span class="tech-mono text-slate-500">Без регистрации · Работает в браузере</span>
+      </div>
+      <h1 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
         Инструменты и калькуляторы
       </h1>
       <p class="mt-1.5 max-w-3xl text-sm text-slate-600">
-        Практические утилиты, которые работают прямо в браузере (без регистрации и лишней воды) и интегрированы с базой моделей КНР.Авто.
+        Практические сервисы, которые интегрированы с базой из 320 китайских автомобилей: расчёты денег, сравнение моделей, корзина артикулов, проверка VIN, подбор дисков и личная сервисная книжка.
       </p>
     </header>
 
-    <div class="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-      {tools.map((t) => (
-        <a
-          href={t.href}
-          class="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-xs hover:border-blue-400 hover:shadow-sm transition"
-        >
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="tech-mono text-xs font-bold text-blue-600">{t.code}</span>
-              <span class="rounded bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-blue-700">{t.badge}</span>
-            </div>
-            <h2 class="mt-2.5 text-base font-bold text-slate-900 group-hover:text-blue-700">{t.title}</h2>
-            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">{t.desc}</p>
-          </div>
-          <span class="mt-4 text-xs font-semibold text-blue-600">Открыть инструмент ↗</span>
-        </a>
-      ))}
-    </div>
+    {groups.map((g) => (
+      <section class="space-y-3">
+        <div>
+          <h2 class="text-lg font-extrabold text-slate-900">{g.title}</h2>
+          <p class="text-xs text-slate-500">{g.desc}</p>
+        </div>
+        <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {g.tools.map((t) => (
+            <a
+              href={t.href}
+              class="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-4 shadow-xs hover:border-blue-400 hover:shadow-sm transition"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="tech-mono text-xs font-bold text-blue-600">{t.code}</span>
+                  <span class="rounded bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-blue-700 truncate">{t.badge}</span>
+                </div>
+                <h3 class="mt-2.5 text-sm font-bold text-slate-900 group-hover:text-blue-700 leading-snug">{t.title}</h3>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-600">{t.desc}</p>
+              </div>
+              <span class="mt-3.5 text-xs font-semibold text-blue-600">Открыть ↗</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
   </div>
 </BaseLayout>

@@ -1,0 +1,287 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Расшифровщик VIN китайских автомобилей',
+  url: new URL('/tools/vin-decoder/', Astro.site).toString(),
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="Расшифровка VIN китайских авто (Haval, Geely, Chery, BYD, LiXiang, Changan) | КНР.Авто"
+  description="Бесплатный расшифровщик 17-значного VIN-номера китайских автомобилей: определение завода (55+ WMI кодов КНР и РФ), года выпуска, контрольной суммы ISO 3779 и переход к справочнику марки."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Расшифровщик VIN' },
+      ]}
+    />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+      <div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+          Расшифровщик VIN-номера китайских авто
+        </h1>
+        <p class="mt-1 text-xs sm:text-sm text-slate-600">
+          Мгновенная расшифровка прямо в браузере (данные никуда не отправляются): 55+ китайских и российских WMI-кодов, модельный год и проверка контрольной цифры.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2 sm:flex-row">
+        <input
+          id="vin-input"
+          type="text"
+          maxlength="17"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="Введите 17 символов VIN, например: LGWFF6A5XRH001234"
+          class="flex-1 rounded-lg border border-slate-300 px-3.5 py-2.5 tech-mono text-sm sm:text-base font-bold uppercase tracking-widest text-slate-900 focus:border-blue-500"
+        />
+        <button id="vin-btn" type="button" class="rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700 transition cursor-pointer">
+          Расшифровать
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+        <span class="text-slate-500 font-medium">Примеры:</span>
+        <button type="button" data-vin="LGWFF6A54RH001234" class="vin-ex rounded border border-slate-200 bg-slate-50 px-2 py-0.5 tech-mono hover:border-blue-400 cursor-pointer">Haval (LGW)</button>
+        <button type="button" data-vin="L6T7924Z8RN001234" class="vin-ex rounded border border-slate-200 bg-slate-50 px-2 py-0.5 tech-mono hover:border-blue-400 cursor-pointer">Geely (L6T)</button>
+        <button type="button" data-vin="LVVDB21B3RD001234" class="vin-ex rounded border border-slate-200 bg-slate-50 px-2 py-0.5 tech-mono hover:border-blue-400 cursor-pointer">Chery (LVV)</button>
+        <button type="button" data-vin="LGXCE4CB4R0001234" class="vin-ex rounded border border-slate-200 bg-slate-50 px-2 py-0.5 tech-mono hover:border-blue-400 cursor-pointer">BYD (LGX)</button>
+        <button type="button" data-vin="HLX33B124R1001234" class="vin-ex rounded border border-slate-200 bg-slate-50 px-2 py-0.5 tech-mono hover:border-blue-400 cursor-pointer">LiXiang (HLX)</button>
+      </div>
+    </header>
+
+    <div id="vin-error" class="hidden rounded-xl border border-rose-200 bg-rose-50 p-4 text-xs font-semibold text-rose-800"></div>
+
+    <section id="vin-result" class="hidden space-y-4">
+      <!-- Visual 17-char segments -->
+      <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Структура VIN (17 символов)</p>
+        <div id="vin-segments" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Decoded cards -->
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Марка / завод (WMI)</p>
+          <p id="v-maker" class="mt-1 text-base font-extrabold text-slate-900">—</p>
+          <p id="v-country" class="mt-0.5 text-xs text-slate-500">—</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Модельный год (10-й символ)</p>
+          <p id="v-year" class="mt-1 tech-mono text-base font-extrabold text-slate-900">—</p>
+          <p class="mt-0.5 text-xs text-slate-500">Символ: <span id="v-ychar" class="tech-mono font-bold"></span></p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Контрольная цифра (ISO 3779)</p>
+          <p id="v-chk" class="mt-1 text-base font-extrabold text-slate-900">—</p>
+          <p id="v-chknote" class="mt-0.5 text-[11px] text-slate-500">—</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Серийный номер / завод</p>
+          <p id="v-seq" class="mt-1 tech-mono text-base font-extrabold text-slate-900">—</p>
+          <p class="mt-0.5 text-xs text-slate-500">Код завода (11): <span id="v-plt" class="tech-mono font-bold"></span></p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-blue-200 bg-blue-50/40 p-4">
+        <div id="v-cta" class="text-xs sm:text-sm font-semibold text-slate-800"></div>
+        <div class="flex flex-wrap gap-2">
+          <button id="v-copy" type="button" class="rounded-lg bg-white border border-slate-300 px-3 py-1.5 text-xs font-semibold text-slate-800 hover:bg-slate-50 cursor-pointer">Скопировать отчёт</button>
+          <a href="/tools/priemka-avto/" class="rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-700">Чек-лист приёмки авто →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+      <h2 class="text-sm font-bold text-slate-900">Справочник WMI-кодов китайских производителей (выборка)</h2>
+      <div id="vin-wmi-grid" class="grid gap-1.5 sm:grid-cols-2 md:grid-cols-3 text-xs"></div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const WMI = {
+        LGW: ['Haval / Great Wall (GWM)', 'Китай', 'haval'],
+        XZG: ['Haval (Тульский завод РФ)', 'Россия', 'haval'],
+        L6T: ['Geely Auto', 'Китай', 'geely'],
+        LB3: ['Geely / Lynk & Co', 'Китай', 'geely'],
+        Y4K: ['Belgee (БелДжи)', 'Беларусь', 'belgee'],
+        LVV: ['Chery / Omoda / Jaecoo / Exeed', 'Китай', 'chery'],
+        LVT: ['Chery / Jetour', 'Китай', 'chery'],
+        LNN: ['Chery / Exeed', 'Китай', 'exeed'],
+        LS4: ['Changan Auto', 'Китай', 'changan'],
+        LS5: ['Changan Auto', 'Китай', 'changan'],
+        LS6: ['Changan / Deepal / Avatr', 'Китай', 'changan'],
+        LGX: ['BYD Auto', 'Китай', 'byd'],
+        LC0: ['BYD (коммерч. / гибриды)', 'Китай', 'byd'],
+        LPE: ['BYD / Denza / Yangwang', 'Китай', 'byd'],
+        HLX: ['LiXiang (Li Auto)', 'Китай', 'lixiang'],
+        LW4: ['LiXiang / Beijing Chehejia', 'Китай', 'lixiang'],
+        LNB: ['BAIC Group', 'Китай', 'baic'],
+        L6K: ['Geely / Zeekr', 'Китай', 'zeekr'],
+        L6Z: ['Zeekr (Ningbo)', 'Китай', 'zeekr'],
+        LMG: ['GAC Trumpchi', 'Китай', 'gac'],
+        LFP: ['FAW Bestune / Hongqi', 'Китай', 'faw'],
+        LFV: ['FAW-VW', 'Китай', 'faw'],
+        LFB: ['FAW Bestune', 'Китай', 'bestune'],
+        LGA: ['Dongfeng Motor', 'Китай', 'dongfeng'],
+        LDP: ['Dongfeng Voyah / M-Hero', 'Китай', 'voyah'],
+        LGJ: ['Dongfeng Forthing', 'Китай', 'forthing'],
+        LVH: ['Dongfeng Honda', 'Китай', 'dongfeng'],
+        LJ1: ['JAC Motors', 'Китай', 'jac'],
+        LVB: ['Foton Motor', 'Китай', 'foton'],
+        LLV: ['Lifan Motors', 'Китай', 'lifan'],
+        X9W: ['Lifan (Derways, РФ)', 'Россия', 'lifan'],
+        LSJ: ['MG / SAIC Motor', 'Китай', 'mg'],
+        LSV: ['SAIC-VW', 'Китай', 'mg'],
+        LZW: ['SAIC-GM-Wuling', 'Китай', 'mg'],
+        LBV: ['Brilliance / BMW', 'Китай', 'brilliance'],
+        LZY: ['Yutong', 'Китай', ''],
+        LL8: ['Zotye Auto', 'Китай', 'zotye'],
+        LJU: ['Soueast / Jetour', 'Китай', 'soueast'],
+        LJD: ['Dongfeng Yueda', 'Китай', 'dongfeng'],
+        LHG: ['GAC Honda', 'Китай', 'gac'],
+        LFM: ['FAW Toyota', 'Китай', 'faw'],
+        LVS: ['Changan Ford', 'Китай', 'changan'],
+        LBE: ['Beijing Hyundai (BAIC)', 'Китай', 'baic'],
+        LZK: ['Sinotruk / VGV', 'Китай', 'vgv'],
+        LXC: ['Kaiyi Auto', 'Китай', 'kaiyi'],
+        L56: ['SWM Motors', 'Китай', 'swm'],
+        LJU2: ['Skywell', 'Китай', 'skywell'],
+        LSF: ['SAIC Maxus / IM Motors', 'Китай', 'im'],
+        L8Y: ['Leapmotor', 'Китай', 'leapmotor'],
+        L1N: ['Nio', 'Китай', 'nio'],
+        LM8: ['XPeng', 'Китай', 'xpeng'],
+        L7Z: ['Xiaomi Auto', 'Китай', 'xiaomi'],
+        LMZ: ['Aito (Seres)', 'Китай', 'aito'],
+        XWE: ['Avtotor (Kaiyi / BAIC / SWM)', 'Россия', 'kaiyi'],
+        Z8N: ['Моторинвест (Evolute)', 'Россия', 'evolute'],
+        Z94: ['РФ сборка', 'Россия', ''],
+        LE4: ['Beijing Benz / BAIC', 'Китай', 'baic'],
+        LMF: ['Tank (GWM)', 'Китай', 'tank'],
+        LMW: ['Wey / Ora (GWM)', 'Китай', 'wey'],
+        LNE: ['JMC', 'Китай', 'jmc'],
+      };
+
+      const YEAR_MAP = {
+        5: '2005', 6: '2006', 7: '2007', 8: '2008', 9: '2009',
+        A: '2010', B: '2011', C: '2012', D: '2013', E: '2014',
+        F: '2015', G: '2016', H: '2017', J: '2018', K: '2019',
+        L: '2020', M: '2021', N: '2022', P: '2023', R: '2024',
+        S: '2025', T: '2026', V: '2027', W: '2028', X: '2029', Y: '2030',
+      };
+
+      const TRANS = { A:1,B:2,C:3,D:4,E:5,F:6,G:7,H:8,J:1,K:2,L:3,M:4,N:5,P:7,R:9,S:2,T:3,U:4,V:5,W:6,X:7,Y:8,Z:9 };
+      const WEIGHTS = [8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2];
+
+      function isoCheck(vin) {
+        let sum = 0;
+        for (let i = 0; i < 17; i++) {
+          const ch = vin[i];
+          const v = /[0-9]/.test(ch) ? Number(ch) : TRANS[ch];
+          if (v === undefined) return { ok: false, expected: '?' };
+          sum += v * WEIGHTS[i];
+        }
+        const rem = sum % 11;
+        const exp = rem === 10 ? 'X' : String(rem);
+        return { ok: vin[8] === exp, expected: exp };
+      }
+
+      const el = (id) => document.getElementById(id);
+      let lastTxt = '';
+
+      function decode() {
+        const raw = el('vin-input').value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+        el('vin-input').value = raw;
+        const err = el('vin-error');
+        const res = el('vin-result');
+        err.classList.add('hidden');
+        if (raw.length !== 17) {
+          res.classList.add('hidden');
+          err.textContent = `В VIN должно быть ровно 17 символов (сейчас: ${raw.length}).`;
+          err.classList.remove('hidden');
+          return;
+        }
+        if (/[IOQ]/.test(raw)) {
+          res.classList.add('hidden');
+          err.textContent = 'VIN не может содержать буквы I, O или Q (стандарт ISO 3779).';
+          err.classList.remove('hidden');
+          return;
+        }
+
+        const wmi = raw.slice(0, 3);
+        const vds = raw.slice(3, 8);
+        const chkChar = raw[8];
+        const yChar = raw[9];
+        const plt = raw[10];
+        const seq = raw.slice(11);
+        const info = WMI[wmi] || ['Неизвестный / редкий WMI', wmi[0] === 'L' ? 'Китай (префикс L)' : 'Проверьте по ЭПТС', ''];
+        const year = YEAR_MAP[yChar] || 'Не определён';
+        const chk = isoCheck(raw);
+
+        el('vin-segments').innerHTML = [
+          ['WMI (1–3)', wmi, 'bg-blue-50 text-blue-800 border-blue-200'],
+          ['VDS (4–8)', vds, 'bg-slate-50 text-slate-800 border-slate-200'],
+          ['Контр. (9)', chkChar, chk.ok ? 'bg-emerald-50 text-emerald-800 border-emerald-200' : 'bg-amber-50 text-amber-800 border-amber-200'],
+          ['Год (10)', yChar, 'bg-indigo-50 text-indigo-800 border-indigo-200'],
+          ['Завод (11)', plt, 'bg-slate-50 text-slate-800 border-slate-200'],
+          ['Серийный (12–17)', seq, 'bg-slate-900 text-white border-slate-900'],
+        ].map(([lbl, val, cls]) => `
+          <div class="rounded-lg border px-3 py-2 ${cls}">
+            <p class="text-[10px] font-semibold opacity-75">${lbl}</p>
+            <p class="tech-mono text-base font-extrabold tracking-wider">${val}</p>
+          </div>
+        `).join('');
+
+        el('v-maker').textContent = info[0];
+        el('v-country').textContent = info[1];
+        el('v-year').textContent = year;
+        el('v-ychar').textContent = yChar;
+        el('v-chk').textContent = chk.ok ? 'Валидна ✓' : `Не совпала (ожид. ${chk.expected})`;
+        el('v-chk').className = `mt-1 text-base font-extrabold ${chk.ok ? 'text-emerald-700' : 'text-amber-700'}`;
+        el('v-chknote').textContent = chk.ok
+          ? 'Соответствует ISO 3779'
+          : 'Для части китайских VIN (GB 16735) цифра 9 может не быть контрольной';
+        el('v-seq').textContent = seq;
+        el('v-plt').textContent = plt;
+
+        el('v-cta').innerHTML = info[2]
+          ? `Перейти к справочнику марки: <a href="/${info[2]}/" class="font-bold text-blue-700 underline hover:no-underline">Все модели ${info[0]} на КНР.Авто →</a>`
+          : 'Используйте чек-лист приёмки авто, чтобы сверить VIN на кузове, под стеклом и в ЭПТС.';
+
+        lastTxt = `Расшифровка VIN ${raw} (КНР.Авто)\nПроизводитель (WMI ${wmi}): ${info[0]} (${info[1]})\nМодельный год: ${year}\nКонтрольная цифра: ${chk.ok ? 'ОК' : 'не ISO 3779'}\nЗавод (11): ${plt} | Серийный: ${seq}\nhttps://knrauto.ru/tools/vin-decoder/`;
+        res.classList.remove('hidden');
+      }
+
+      el('vin-btn').addEventListener('click', decode);
+      el('vin-input').addEventListener('keydown', (e) => { if (e.key === 'Enter') decode(); });
+      document.querySelectorAll('.vin-ex').forEach((b) => {
+        b.addEventListener('click', () => { el('vin-input').value = b.dataset.vin; decode(); });
+      });
+      el('v-copy').addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(lastTxt); el('v-copy').textContent = 'Скопировано!'; setTimeout(() => el('v-copy').textContent = 'Скопировать отчёт', 1800); } catch {}
+      });
+
+      el('vin-wmi-grid').innerHTML = Object.entries(WMI)
+        .filter(([k]) => k.length === 3)
+        .map(([k, v]) => `
+          <div class="flex items-center justify-between gap-2 rounded-lg border border-slate-100 bg-slate-50 px-2.5 py-1.5">
+            <span><strong class="tech-mono text-blue-700">${k}</strong> — ${v[0]}</span>
+            ${v[2] ? `<a href="/${v[2]}/" class="shrink-0 text-[10px] font-semibold text-blue-600 hover:underline">→</a>` : ''}
+          </div>
+        `).join('');
+    })();
+  </script>
+</BaseLayout>

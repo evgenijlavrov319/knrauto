@@ -1,0 +1,243 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Умный подборщик китайского авто (320 моделей)',
+  url: new URL('/tools/podbor-avto/', Astro.site).toString(),
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'All',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'RUB' },
+};
+---
+
+<BaseLayout
+  title="Подбор китайского авто по параметрам: привод, клиренс, КПП, налог (320 моделей) | КНР.Авто"
+  description="Фильтр по 320 китайским автомобилям в РФ: тип силовой установки (ДВС, дизель, гибрид, электро), полный привод 4WD, классический автомат / робот / вариатор, клиренс, налог до 150 л.с. и стоимость ТО."
+  jsonLd={[jsonLd]}
+>
+  <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-5 pb-24">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Подборщик авто (320 моделей)' },
+      ]}
+    />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Умный подборщик китайского авто
+      </h1>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">
+        Фильтруйте 320 моделей одновременно по клиренсу, типу КПП, приводу, налогу и стоимости обслуживания — с переходом сразу к сравнению.
+      </p>
+    </header>
+
+    <section class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs space-y-3">
+      <div class="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-6">
+        <input id="pf-q" type="text" placeholder="Поиск: Geely, 2.0T, Tank..." class="rounded-lg border border-slate-300 px-3 py-2 text-xs text-slate-900 lg:col-span-2" />
+        <select id="pf-pt" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-800">
+          <option value="all">Любой тип ДВС / EV</option>
+          <option value="ice">Бензин (ДВС)</option>
+          <option value="diesel">Дизель</option>
+          <option value="hybrid">Гибрид (EREV/PHEV)</option>
+          <option value="ev">Электромобиль (BEV)</option>
+        </select>
+        <select id="pf-dr" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-800">
+          <option value="all">Любой привод</option>
+          <option value="4wd">Полный привод (4WD)</option>
+          <option value="2wd">Передний / задний (2WD)</option>
+        </select>
+        <select id="pf-tr" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-800">
+          <option value="all">Любая КПП</option>
+          <option value="at">Классический автомат (АКПП)</option>
+          <option value="dct">Робот (DCT)</option>
+          <option value="cvt">Вариатор (CVT)</option>
+          <option value="mt">Механика (МКПП)</option>
+          <option value="ev">Редуктор EV / E-CVT</option>
+        </select>
+        <select id="pf-clr" class="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-semibold text-slate-800">
+          <option value="0">Клиренс: любой</option>
+          <option value="170">Клиренс ≥ 170 мм</option>
+          <option value="190">Клиренс ≥ 190 мм</option>
+          <option value="210">Клиренс ≥ 210 мм</option>
+        </select>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="pf-tax" class="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800">
+            <option value="0">Налог / ЭПТС: любой</option>
+            <option value="150">До 150 л.с. (низкий налог)</option>
+            <option value="200">До 200 л.с.</option>
+            <option value="250">До 250 л.с. (до льготы)</option>
+          </select>
+          <select id="pf-sort" class="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-800">
+            <option value="rank">По популярности</option>
+            <option value="to_asc">Сначала дешевле ТО</option>
+            <option value="clr_desc">Сначала выше клиренс</option>
+            <option value="tax_asc">Сначала ниже мощность ЭПТС</option>
+            <option value="hp_desc">Сначала мощнее</option>
+          </select>
+          <button id="pf-reset" type="button" class="rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer">Сбросить</button>
+        </div>
+        <p id="pf-count" class="tech-mono text-xs font-bold text-slate-700">Загрузка…</p>
+      </div>
+    </section>
+
+    <div id="pf-grid" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+    <div class="text-center">
+      <button id="pf-more" type="button" class="hidden rounded-lg border border-slate-300 bg-white px-5 py-2 text-xs font-semibold text-slate-800 hover:bg-slate-50 cursor-pointer">
+        Показать ещё
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Compare Tray -->
+  <div id="pf-tray" class="hidden fixed bottom-4 left-1/2 z-40 -translate-x-1/2 rounded-xl border border-blue-300 bg-slate-900 px-4 py-2.5 text-white shadow-lg flex items-center gap-3 max-w-[95vw]">
+    <span id="pf-tray-txt" class="text-xs font-semibold truncate">Выбрано: 0</span>
+    <a id="pf-tray-go" href="/tools/sravnenie/" class="shrink-0 rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-bold text-white hover:bg-blue-500">Сравнить →</a>
+    <button id="pf-tray-clr" type="button" class="text-xs text-slate-300 hover:text-white cursor-pointer">✕</button>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const fmt = (n) => Math.round(n).toLocaleString('ru-RU') + ' ₽';
+      const el = (id) => document.getElementById(id);
+      let catalog = [];
+      let filtered = [];
+      let shown = 24;
+      const compareIds = new Set();
+
+      function matchTr(trStr, f) {
+        if (f === 'all') return true;
+        const s = trStr.toLowerCase();
+        if (f === 'at') return /акпп|\bat\b|zf|aisin|dsi/.test(s) && !/dct|cvt/.test(s);
+        if (f === 'dct') return /dct|робот|dsg/.test(s);
+        if (f === 'cvt') return /cvt|вариатор/.test(s) && !/e-cvt/.test(s);
+        if (f === 'mt') return /мкпп|\bmt\b/.test(s);
+        if (f === 'ev') return /редуктор|e-cvt/.test(s);
+        return true;
+      }
+
+      function updateTray() {
+        const tray = el('pf-tray');
+        if (compareIds.size === 0) { tray.classList.add('hidden'); return; }
+        tray.classList.remove('hidden');
+        const names = [...compareIds].map((id) => {
+          const m = catalog.find((x) => x.id === id);
+          return m ? m.n : id;
+        });
+        el('pf-tray-txt').textContent = `Сравнение (${compareIds.size}/3): ${names.join(', ')}`;
+        el('pf-tray-go').href = `/tools/sravnenie/?models=${[...compareIds].join(',')}`;
+      }
+
+      function renderCards() {
+        const slice = filtered.slice(0, shown);
+        const ptLabel = { ice: 'ДВС', diesel: 'Дизель', hybrid: 'Гибрид', ev: 'EV' };
+        el('pf-grid').innerHTML = slice.map((c) => {
+          const sel = compareIds.has(c.id);
+          return `
+            <article class="flex flex-col justify-between rounded-xl border ${sel ? 'border-blue-500 ring-1 ring-blue-200' : 'border-slate-200'} bg-white p-4 shadow-xs">
+              <div>
+                <div class="flex items-start justify-between gap-2">
+                  <div>
+                    <a href="${c.u}" class="text-sm font-extrabold text-slate-900 hover:text-blue-700">${c.b} ${c.n}</a>
+                    <p class="tech-mono text-[11px] text-slate-500">${c.yr} · ${c.bt}</p>
+                  </div>
+                  <span class="shrink-0 rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700">${ptLabel[c.pt] || c.pt}</span>
+                </div>
+                <dl class="mt-3 grid grid-cols-2 gap-1.5 text-[11px]">
+                  <div class="rounded bg-slate-50 px-2 py-1"><dt class="text-slate-400">Мощность / ЭПТС</dt><dd class="tech-mono font-bold text-slate-900">${c.hp} / ${c.thp} л.с.</dd></div>
+                  <div class="rounded bg-slate-50 px-2 py-1"><dt class="text-slate-400">Клиренс</dt><dd class="tech-mono font-bold text-slate-900">${c.clr} мм</dd></div>
+                  <div class="rounded bg-slate-50 px-2 py-1"><dt class="text-slate-400">КПП</dt><dd class="truncate font-semibold text-slate-900" title="${c.tr}">${c.tr}</dd></div>
+                  <div class="rounded bg-slate-50 px-2 py-1"><dt class="text-slate-400">ТО-3 года (аналоги)</dt><dd class="tech-mono font-bold text-emerald-700">${fmt(c.to3a)}</dd></div>
+                </dl>
+              </div>
+              <div class="mt-3 flex items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
+                <a href="${c.u}" class="text-xs font-semibold text-blue-600 hover:underline">Справочник →</a>
+                <button type="button" data-cmp="${c.id}" class="pf-cmp rounded-md border px-2 py-1 text-[11px] font-semibold cursor-pointer ${sel ? 'border-blue-600 bg-blue-600 text-white' : 'border-slate-300 bg-white text-slate-700 hover:border-blue-400'}">
+                  ${sel ? 'В сравнении ✓' : '+ Сравнить'}
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        el('pf-grid').querySelectorAll('.pf-cmp').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.cmp;
+            if (compareIds.has(id)) compareIds.delete(id);
+            else if (compareIds.size < 3) compareIds.add(id);
+            else { compareIds.delete([...compareIds][0]); compareIds.add(id); }
+            updateTray();
+            renderCards();
+          });
+        });
+
+        const more = el('pf-more');
+        if (filtered.length > shown) {
+          more.classList.remove('hidden');
+          more.textContent = `Показать ещё (${filtered.length - shown} осталось)`;
+        } else {
+          more.classList.add('hidden');
+        }
+      }
+
+      function apply() {
+        const q = el('pf-q').value.trim().toLowerCase();
+        const pt = el('pf-pt').value;
+        const dr = el('pf-dr').value;
+        const tr = el('pf-tr').value;
+        const clr = Number(el('pf-clr').value) || 0;
+        const maxTax = Number(el('pf-tax').value) || 0;
+        const sort = el('pf-sort').value;
+
+        filtered = catalog.filter((c) => {
+          if (q && !`${c.b} ${c.n} ${c.eng} ${c.bt} ${c.tr}`.toLowerCase().includes(q)) return false;
+          if (pt !== 'all' && c.pt !== pt) return false;
+          if (dr === '4wd' && !c.dr.includes('4WD')) return false;
+          if (dr === '2wd' && !c.dr.includes('2WD')) return false;
+          if (!matchTr(c.tr, tr)) return false;
+          if (clr && c.clr < clr) return false;
+          if (maxTax && c.thp > maxTax) return false;
+          return true;
+        });
+
+        if (sort === 'to_asc') filtered.sort((a, b) => a.to3a - b.to3a);
+        else if (sort === 'clr_desc') filtered.sort((a, b) => b.clr - a.clr);
+        else if (sort === 'tax_asc') filtered.sort((a, b) => a.thp - b.thp);
+        else if (sort === 'hp_desc') filtered.sort((a, b) => b.hp - a.hp);
+        else filtered.sort((a, b) => a.rk - b.rk);
+
+        el('pf-count').textContent = `Найдено: ${filtered.length} из ${catalog.length}`;
+        shown = 24;
+        renderCards();
+      }
+
+      ['pf-q', 'pf-pt', 'pf-dr', 'pf-tr', 'pf-clr', 'pf-tax', 'pf-sort'].forEach((id) => {
+        el(id).addEventListener('input', apply);
+        el(id).addEventListener('change', apply);
+      });
+      el('pf-reset').addEventListener('click', () => {
+        el('pf-q').value = '';
+        el('pf-pt').value = 'all';
+        el('pf-dr').value = 'all';
+        el('pf-tr').value = 'all';
+        el('pf-clr').value = '0';
+        el('pf-tax').value = '0';
+        el('pf-sort').value = 'rank';
+        apply();
+      });
+      el('pf-more').addEventListener('click', () => { shown += 24; renderCards(); });
+      el('pf-tray-clr').addEventListener('click', () => { compareIds.clear(); updateTray(); renderCards(); });
+
+      fetch('/tools-catalog.json')
+        .then((r) => r.json())
+        .then((data) => { catalog = data; apply(); })
+        .catch(() => { el('pf-count').textContent = 'Ошибка загрузки каталога'; });
+    })();
+  </script>
+</BaseLayout>
