@@ -218,6 +218,106 @@ import jmcDadaoRaw from './models/jmc-dadao.json';
 import forthingT5EvoRaw from './models/forthing-t5-evo.json';
 import forthingYachtRaw from './models/forthing-yacht.json';
 import forthingM7Raw from './models/forthing-m7.json';
+import lifanSolanoRaw from './models/lifan-solano.json';
+import lifanX60Raw from './models/lifan-x60.json';
+import lifanX50Raw from './models/lifan-x50.json';
+import lifanX70Raw from './models/lifan-x70.json';
+import lifanMywayRaw from './models/lifan-myway.json';
+import lifanCebriumRaw from './models/lifan-cebrium.json';
+import lifanMurmanRaw from './models/lifan-murman.json';
+import gwmHoverH3Raw from './models/gwm-hover-h3.json';
+import gwmHoverH5Raw from './models/gwm-hover-h5.json';
+import gwmHoverH6Raw from './models/gwm-hover-h6.json';
+import gwmWingle5Raw from './models/gwm-wingle-5.json';
+import gwmWingle7Raw from './models/gwm-wingle-7.json';
+import gwmSafeRaw from './models/gwm-safe.json';
+import fawBesturnX40Raw from './models/faw-besturn-x40.json';
+import fawBesturnX80Raw from './models/faw-besturn-x80.json';
+import fawBesturnB50Raw from './models/faw-besturn-b50.json';
+import fawOleyRaw from './models/faw-oley.json';
+import fawV5Raw from './models/faw-v5.json';
+import fawVitaRaw from './models/faw-vita.json';
+import geelyMkRaw from './models/geely-mk.json';
+import geelyMkCrossRaw from './models/geely-mk-cross.json';
+import geelyEmgrandEc7Raw from './models/geely-emgrand-ec7.json';
+import geelyEmgrandX7Raw from './models/geely-emgrand-x7.json';
+import geelyEmgrandGtRaw from './models/geely-emgrand-gt.json';
+import geelyGc6Raw from './models/geely-gc6.json';
+import geelyGalaxyE5Raw from './models/geely-galaxy-e5.json';
+import cheryAmuletRaw from './models/chery-amulet.json';
+import cheryForaRaw from './models/chery-fora.json';
+import cheryBonusRaw from './models/chery-bonus.json';
+import cheryIndisRaw from './models/chery-indis.json';
+import cheryKimoRaw from './models/chery-kimo.json';
+import cheryFulwinT9Raw from './models/chery-fulwin-t9.json';
+import bydF3Raw from './models/byd-f3.json';
+import bydSongLRaw from './models/byd-song-l.json';
+import bydSongProRaw from './models/byd-song-pro.json';
+import bydYuanUpRaw from './models/byd-yuan-up.json';
+import bydSeal06GtRaw from './models/byd-seal-06-gt.json';
+import bydHanLRaw from './models/byd-han-l.json';
+import bydTangLRaw from './models/byd-tang-l.json';
+import yangwangU8Raw from './models/yangwang-u8.json';
+import yangwangU9Raw from './models/yangwang-u9.json';
+import changanEadoRaw from './models/changan-eado.json';
+import changanRaetonRaw from './models/changan-raeton.json';
+import changanDeepalG318Raw from './models/changan-deepal-g318.json';
+import changanDeepalS05Raw from './models/changan-deepal-s05.json';
+import changanDeepalL07Raw from './models/changan-deepal-l07.json';
+import changanQiyuanA05Raw from './models/changan-qiyuan-a05.json';
+import changanQiyuanQ05Raw from './models/changan-qiyuan-q05.json';
+import dongfengH30CrossRaw from './models/dongfeng-h30-cross.json';
+import dongfengS30Raw from './models/dongfeng-s30.json';
+import dongfengRich6Raw from './models/dongfeng-rich-6.json';
+import dongfengMHero917Raw from './models/dongfeng-m-hero-917.json';
+import dongfengNammi01Raw from './models/dongfeng-nammi-01.json';
+import dongfengEp007Raw from './models/dongfeng-ep-007.json';
+import gacGs4Raw from './models/gac-gs4.json';
+import gacGs4MaxRaw from './models/gac-gs4-max.json';
+import gacEmkooRaw from './models/gac-emkoo.json';
+import gacHyptecHtRaw from './models/gac-hyptec-ht.json';
+import gacHyptecGtRaw from './models/gac-hyptec-gt.json';
+import havalDargoXRaw from './models/haval-dargo-x.json';
+import havalXiaolongMaxRaw from './models/haval-xiaolong-max.json';
+import havalJolionProRaw from './models/haval-jolion-pro.json';
+import havalH6GtRaw from './models/haval-h6-gt.json';
+import jetourShanhaiT2Raw from './models/jetour-shanhai-t2.json';
+import jetourShanhaiL9Raw from './models/jetour-shanhai-l9.json';
+import jetourShanhaiL7Raw from './models/jetour-shanhai-l7.json';
+import jetourX70mRaw from './models/jetour-x70m.json';
+import omodaE5Raw from './models/omoda-e5.json';
+import jaecooJ5Raw from './models/jaecoo-j5.json';
+import jaecooJ6Raw from './models/jaecoo-j6.json';
+import mg5Raw from './models/mg-5.json';
+import mg6Raw from './models/mg-6.json';
+import mgZsRaw from './models/mg-zs.json';
+import mgHsRaw from './models/mg-hs.json';
+import mg4EvRaw from './models/mg-4-ev.json';
+import mgCybersterRaw from './models/mg-cyberster.json';
+import evoluteIProRaw from './models/evolute-i-pro.json';
+import evoluteIJoyRaw from './models/evolute-i-joy.json';
+import evoluteISkyRaw from './models/evolute-i-sky.json';
+import evoluteIJetRaw from './models/evolute-i-jet.json';
+import evoluteISpaceRaw from './models/evolute-i-space.json';
+import skywellEt5Raw from './models/skywell-et5.json';
+import skywellHtIRaw from './models/skywell-ht-i.json';
+import otingPaladinRaw from './models/oting-paladin.json';
+import otingPalassoRaw from './models/oting-palasso.json';
+import vgvU70ProRaw from './models/vgv-u70-pro.json';
+import vgvU75PlusRaw from './models/vgv-u75-plus.json';
+import brillianceV5Raw from './models/brilliance-v5.json';
+import brillianceV3Raw from './models/brilliance-v3.json';
+import brillianceH530Raw from './models/brilliance-h530.json';
+import zotyeT600Raw from './models/zotye-t600.json';
+import zotyeCoupaRaw from './models/zotye-coupa.json';
+import imL6Raw from './models/im-l6.json';
+import imLs6Raw from './models/im-ls6.json';
+import imLs7Raw from './models/im-ls7.json';
+import luxeedS7Raw from './models/luxeed-s7.json';
+import luxeedR7Raw from './models/luxeed-r7.json';
+import avatr07Raw from './models/avatr-07.json';
+import zeekrMixRaw from './models/zeekr-mix.json';
+import lixiangMegaRaw from './models/lixiang-mega.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
 export const ALL_MODELS: CarModelData[] = [
@@ -441,6 +541,106 @@ export const ALL_MODELS: CarModelData[] = [
   forthingT5EvoRaw as CarModelData,
   forthingYachtRaw as CarModelData,
   forthingM7Raw as CarModelData,
+  lifanSolanoRaw as CarModelData,
+  lifanX60Raw as CarModelData,
+  lifanX50Raw as CarModelData,
+  lifanX70Raw as CarModelData,
+  lifanMywayRaw as CarModelData,
+  lifanCebriumRaw as CarModelData,
+  lifanMurmanRaw as CarModelData,
+  gwmHoverH3Raw as CarModelData,
+  gwmHoverH5Raw as CarModelData,
+  gwmHoverH6Raw as CarModelData,
+  gwmWingle5Raw as CarModelData,
+  gwmWingle7Raw as CarModelData,
+  gwmSafeRaw as CarModelData,
+  fawBesturnX40Raw as CarModelData,
+  fawBesturnX80Raw as CarModelData,
+  fawBesturnB50Raw as CarModelData,
+  fawOleyRaw as CarModelData,
+  fawV5Raw as CarModelData,
+  fawVitaRaw as CarModelData,
+  geelyMkRaw as CarModelData,
+  geelyMkCrossRaw as CarModelData,
+  geelyEmgrandEc7Raw as CarModelData,
+  geelyEmgrandX7Raw as CarModelData,
+  geelyEmgrandGtRaw as CarModelData,
+  geelyGc6Raw as CarModelData,
+  geelyGalaxyE5Raw as CarModelData,
+  cheryAmuletRaw as CarModelData,
+  cheryForaRaw as CarModelData,
+  cheryBonusRaw as CarModelData,
+  cheryIndisRaw as CarModelData,
+  cheryKimoRaw as CarModelData,
+  cheryFulwinT9Raw as CarModelData,
+  bydF3Raw as CarModelData,
+  bydSongLRaw as CarModelData,
+  bydSongProRaw as CarModelData,
+  bydYuanUpRaw as CarModelData,
+  bydSeal06GtRaw as CarModelData,
+  bydHanLRaw as CarModelData,
+  bydTangLRaw as CarModelData,
+  yangwangU8Raw as CarModelData,
+  yangwangU9Raw as CarModelData,
+  changanEadoRaw as CarModelData,
+  changanRaetonRaw as CarModelData,
+  changanDeepalG318Raw as CarModelData,
+  changanDeepalS05Raw as CarModelData,
+  changanDeepalL07Raw as CarModelData,
+  changanQiyuanA05Raw as CarModelData,
+  changanQiyuanQ05Raw as CarModelData,
+  dongfengH30CrossRaw as CarModelData,
+  dongfengS30Raw as CarModelData,
+  dongfengRich6Raw as CarModelData,
+  dongfengMHero917Raw as CarModelData,
+  dongfengNammi01Raw as CarModelData,
+  dongfengEp007Raw as CarModelData,
+  gacGs4Raw as CarModelData,
+  gacGs4MaxRaw as CarModelData,
+  gacEmkooRaw as CarModelData,
+  gacHyptecHtRaw as CarModelData,
+  gacHyptecGtRaw as CarModelData,
+  havalDargoXRaw as CarModelData,
+  havalXiaolongMaxRaw as CarModelData,
+  havalJolionProRaw as CarModelData,
+  havalH6GtRaw as CarModelData,
+  jetourShanhaiT2Raw as CarModelData,
+  jetourShanhaiL9Raw as CarModelData,
+  jetourShanhaiL7Raw as CarModelData,
+  jetourX70mRaw as CarModelData,
+  omodaE5Raw as CarModelData,
+  jaecooJ5Raw as CarModelData,
+  jaecooJ6Raw as CarModelData,
+  mg5Raw as CarModelData,
+  mg6Raw as CarModelData,
+  mgZsRaw as CarModelData,
+  mgHsRaw as CarModelData,
+  mg4EvRaw as CarModelData,
+  mgCybersterRaw as CarModelData,
+  evoluteIProRaw as CarModelData,
+  evoluteIJoyRaw as CarModelData,
+  evoluteISkyRaw as CarModelData,
+  evoluteIJetRaw as CarModelData,
+  evoluteISpaceRaw as CarModelData,
+  skywellEt5Raw as CarModelData,
+  skywellHtIRaw as CarModelData,
+  otingPaladinRaw as CarModelData,
+  otingPalassoRaw as CarModelData,
+  vgvU70ProRaw as CarModelData,
+  vgvU75PlusRaw as CarModelData,
+  brillianceV5Raw as CarModelData,
+  brillianceV3Raw as CarModelData,
+  brillianceH530Raw as CarModelData,
+  zotyeT600Raw as CarModelData,
+  zotyeCoupaRaw as CarModelData,
+  imL6Raw as CarModelData,
+  imLs6Raw as CarModelData,
+  imLs7Raw as CarModelData,
+  luxeedS7Raw as CarModelData,
+  luxeedR7Raw as CarModelData,
+  avatr07Raw as CarModelData,
+  zeekrMixRaw as CarModelData,
+  lixiangMegaRaw as CarModelData,
 ];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
@@ -664,6 +864,106 @@ export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'forthing', brandName: 'Forthing', modelSlug: 't5-evo', modelName: 'T5 EVO', years: '2023–2026', rank: 218, ready: true },
   { brandSlug: 'forthing', brandName: 'Forthing', modelSlug: 'yacht', modelName: 'Yacht', years: '2023–2026', rank: 219, ready: true },
   { brandSlug: 'forthing', brandName: 'Forthing', modelSlug: 'm7', modelName: 'M7', years: '2023–2026', rank: 220, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'solano', modelName: 'Solano', years: '2010–2018', rank: 221, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'x60', modelName: 'X60', years: '2012–2018', rank: 222, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'x50', modelName: 'X50', years: '2015–2018', rank: 223, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'x70', modelName: 'X70', years: '2018–2020', rank: 224, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'myway', modelName: 'Myway', years: '2017–2019', rank: 225, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'cebrium', modelName: 'Cebrium', years: '2014–2017', rank: 226, ready: true },
+  { brandSlug: 'lifan', brandName: 'Lifan', modelSlug: 'murman', modelName: 'Murman', years: '2017–2019', rank: 227, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'hover-h3', modelName: 'Hover H3', years: '2010–2018', rank: 228, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'hover-h5', modelName: 'Hover H5', years: '2011–2018', rank: 229, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'hover-h6', modelName: 'Hover H6', years: '2013–2017', rank: 230, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'wingle-5', modelName: 'Wingle 5', years: '2011–2020', rank: 231, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'wingle-7', modelName: 'Wingle 7', years: '2019–2023', rank: 232, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'safe', modelName: 'Safe', years: '2005–2010', rank: 233, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'besturn-x40', modelName: 'Besturn X40', years: '2019–2023', rank: 234, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'besturn-x80', modelName: 'Besturn X80', years: '2017–2021', rank: 235, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'besturn-b50', modelName: 'Besturn B50', years: '2012–2016', rank: 236, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'oley', modelName: 'Oley', years: '2014–2016', rank: 237, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'v5', modelName: 'V5', years: '2012–2015', rank: 238, ready: true },
+  { brandSlug: 'faw', brandName: 'FAW', modelSlug: 'vita', modelName: 'Vita', years: '2007–2012', rank: 239, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'mk', modelName: 'MK', years: '2008–2015', rank: 240, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'mk-cross', modelName: 'MK Cross', years: '2011–2015', rank: 241, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'emgrand-ec7', modelName: 'Emgrand EC7', years: '2012–2018', rank: 242, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'emgrand-x7', modelName: 'Emgrand X7', years: '2013–2020', rank: 243, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'emgrand-gt', modelName: 'Emgrand GT', years: '2017–2020', rank: 244, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'gc6', modelName: 'GC6', years: '2014–2016', rank: 245, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'galaxy-e5', modelName: 'Galaxy E5', years: '2024–2026', rank: 246, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'amulet', modelName: 'Amulet', years: '2006–2012', rank: 247, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'fora', modelName: 'Fora', years: '2006–2012', rank: 248, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'bonus', modelName: 'Bonus', years: '2011–2016', rank: 249, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'indis', modelName: 'Indis', years: '2011–2015', rank: 250, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'kimo', modelName: 'Kimo', years: '2008–2014', rank: 251, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'fulwin-t9', modelName: 'Fulwin T9', years: '2024–2026', rank: 252, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'f3', modelName: 'F3', years: '2007–2014', rank: 253, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'song-l', modelName: 'Song L', years: '2024–2026', rank: 254, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'song-pro', modelName: 'Song Pro', years: '2023–2026', rank: 255, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'yuan-up', modelName: 'Yuan Up', years: '2024–2026', rank: 256, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'seal-06-gt', modelName: 'Seal 06 GT', years: '2024–2026', rank: 257, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'han-l', modelName: 'Han L', years: '2025–2026', rank: 258, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'tang-l', modelName: 'Tang L', years: '2025–2026', rank: 259, ready: true },
+  { brandSlug: 'yangwang', brandName: 'Yangwang', modelSlug: 'u8', modelName: 'U8', years: '2024–2026', rank: 260, ready: true },
+  { brandSlug: 'yangwang', brandName: 'Yangwang', modelSlug: 'u9', modelName: 'U9', years: '2024–2026', rank: 261, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'eado', modelName: 'Eado', years: '2013–2019', rank: 262, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'raeton', modelName: 'Raeton', years: '2013–2018', rank: 263, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'deepal-g318', modelName: 'Deepal G318', years: '2024–2026', rank: 264, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'deepal-s05', modelName: 'Deepal S05', years: '2024–2026', rank: 265, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'deepal-l07', modelName: 'Deepal L07', years: '2024–2026', rank: 266, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'qiyuan-a05', modelName: 'Qiyuan A05', years: '2023–2026', rank: 267, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'qiyuan-q05', modelName: 'Qiyuan Q05', years: '2024–2026', rank: 268, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'h30-cross', modelName: 'H30 Cross', years: '2014–2017', rank: 269, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 's30', modelName: 'S30', years: '2014–2017', rank: 270, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'rich-6', modelName: 'Rich 6', years: '2021–2026', rank: 271, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'm-hero-917', modelName: 'M-Hero 917', years: '2024–2026', rank: 272, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'nammi-01', modelName: 'Nammi 01', years: '2024–2026', rank: 273, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'ep-007', modelName: 'eπ 007', years: '2024–2026', rank: 274, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'gs4', modelName: 'GS4', years: '2020–2024', rank: 275, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'gs4-max', modelName: 'GS4 Max', years: '2024–2026', rank: 276, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'emkoo', modelName: 'Emkoo', years: '2023–2026', rank: 277, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'hyptec-ht', modelName: 'Hyptec HT', years: '2024–2026', rank: 278, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'hyptec-gt', modelName: 'Hyptec GT', years: '2024–2026', rank: 279, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'dargo-x', modelName: 'Dargo X', years: '2023–2026', rank: 280, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'xiaolong-max', modelName: 'Xiaolong Max', years: '2023–2026', rank: 281, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'jolion-pro', modelName: 'Jolion Pro', years: '2024–2026', rank: 282, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'h6-gt', modelName: 'H6 GT', years: '2023–2026', rank: 283, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'shanhai-t2', modelName: 'Shanhai T2', years: '2024–2026', rank: 284, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'shanhai-l9', modelName: 'Shanhai L9', years: '2024–2026', rank: 285, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'shanhai-l7', modelName: 'Shanhai L7', years: '2024–2026', rank: 286, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'x70m', modelName: 'X70M', years: '2020–2024', rank: 287, ready: true },
+  { brandSlug: 'omoda', brandName: 'Omoda', modelSlug: 'e5', modelName: 'E5', years: '2024–2026', rank: 288, ready: true },
+  { brandSlug: 'jaecoo', brandName: 'Jaecoo', modelSlug: 'j5', modelName: 'J5', years: '2025–2026', rank: 289, ready: true },
+  { brandSlug: 'jaecoo', brandName: 'Jaecoo', modelSlug: 'j6', modelName: 'J6', years: '2024–2026', rank: 290, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: '5', modelName: '5', years: '2023–2026', rank: 291, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: '6', modelName: '6', years: '2023–2026', rank: 292, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: 'zs', modelName: 'ZS', years: '2023–2026', rank: 293, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: 'hs', modelName: 'HS', years: '2023–2026', rank: 294, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: '4-ev', modelName: '4 EV', years: '2023–2026', rank: 295, ready: true },
+  { brandSlug: 'mg', brandName: 'MG', modelSlug: 'cyberster', modelName: 'Cyberster', years: '2024–2026', rank: 296, ready: true },
+  { brandSlug: 'evolute', brandName: 'Evolute', modelSlug: 'i-pro', modelName: 'i-Pro', years: '2022–2026', rank: 297, ready: true },
+  { brandSlug: 'evolute', brandName: 'Evolute', modelSlug: 'i-joy', modelName: 'i-Joy', years: '2022–2026', rank: 298, ready: true },
+  { brandSlug: 'evolute', brandName: 'Evolute', modelSlug: 'i-sky', modelName: 'i-Sky', years: '2023–2026', rank: 299, ready: true },
+  { brandSlug: 'evolute', brandName: 'Evolute', modelSlug: 'i-jet', modelName: 'i-Jet', years: '2024–2026', rank: 300, ready: true },
+  { brandSlug: 'evolute', brandName: 'Evolute', modelSlug: 'i-space', modelName: 'i-Space', years: '2024–2026', rank: 301, ready: true },
+  { brandSlug: 'skywell', brandName: 'Skywell', modelSlug: 'et5', modelName: 'ET5', years: '2022–2026', rank: 302, ready: true },
+  { brandSlug: 'skywell', brandName: 'Skywell', modelSlug: 'ht-i', modelName: 'HT-i', years: '2023–2026', rank: 303, ready: true },
+  { brandSlug: 'oting', brandName: 'Oting', modelSlug: 'paladin', modelName: 'Paladin', years: '2024–2026', rank: 304, ready: true },
+  { brandSlug: 'oting', brandName: 'Oting', modelSlug: 'palasso', modelName: 'Palasso', years: '2024–2026', rank: 305, ready: true },
+  { brandSlug: 'vgv', brandName: 'VGV', modelSlug: 'u70-pro', modelName: 'U70 Pro', years: '2024–2026', rank: 306, ready: true },
+  { brandSlug: 'vgv', brandName: 'VGV', modelSlug: 'u75-plus', modelName: 'U75 Plus', years: '2024–2026', rank: 307, ready: true },
+  { brandSlug: 'brilliance', brandName: 'Brilliance', modelSlug: 'v5', modelName: 'V5', years: '2014–2019', rank: 308, ready: true },
+  { brandSlug: 'brilliance', brandName: 'Brilliance', modelSlug: 'v3', modelName: 'V3', years: '2018–2020', rank: 309, ready: true },
+  { brandSlug: 'brilliance', brandName: 'Brilliance', modelSlug: 'h530', modelName: 'H530', years: '2014–2018', rank: 310, ready: true },
+  { brandSlug: 'zotye', brandName: 'Zotye', modelSlug: 't600', modelName: 'T600', years: '2015–2019', rank: 311, ready: true },
+  { brandSlug: 'zotye', brandName: 'Zotye', modelSlug: 'coupa', modelName: 'Coupa', years: '2018–2020', rank: 312, ready: true },
+  { brandSlug: 'im', brandName: 'IM Motors', modelSlug: 'l6', modelName: 'L6', years: '2024–2026', rank: 313, ready: true },
+  { brandSlug: 'im', brandName: 'IM Motors', modelSlug: 'ls6', modelName: 'LS6', years: '2024–2026', rank: 314, ready: true },
+  { brandSlug: 'im', brandName: 'IM Motors', modelSlug: 'ls7', modelName: 'LS7', years: '2023–2026', rank: 315, ready: true },
+  { brandSlug: 'luxeed', brandName: 'Luxeed', modelSlug: 's7', modelName: 'S7', years: '2024–2026', rank: 316, ready: true },
+  { brandSlug: 'luxeed', brandName: 'Luxeed', modelSlug: 'r7', modelName: 'R7', years: '2024–2026', rank: 317, ready: true },
+  { brandSlug: 'avatr', brandName: 'Avatr', modelSlug: '07', modelName: '07', years: '2024–2026', rank: 318, ready: true },
+  { brandSlug: 'zeekr', brandName: 'Zeekr', modelSlug: 'mix', modelName: 'MIX', years: '2024–2026', rank: 319, ready: true },
+  { brandSlug: 'lixiang', brandName: 'LiXiang', modelSlug: 'mega', modelName: 'MEGA', years: '2024–2026', rank: 320, ready: true },
 ];
 
 export function getModelsByBrand(brandSlug: string): CarModelData[] {
