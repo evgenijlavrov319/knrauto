@@ -3,6 +3,11 @@ import havalF7Raw from './models/haval-f7.json';
 import havalDargoRaw from './models/haval-dargo.json';
 import geelyCoolrayRaw from './models/geely-coolray.json';
 import geelyMonjaroRaw from './models/geely-monjaro.json';
+import geelyAtlasRaw from './models/geely-atlas.json';
+import cheryTiggo4ProRaw from './models/chery-tiggo-4-pro.json';
+import cheryTiggo7ProMaxRaw from './models/chery-tiggo-7-pro-max.json';
+import cheryTiggo8ProMaxRaw from './models/chery-tiggo-8-pro-max.json';
+import omodaC5Raw from './models/omoda-c5.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
 export const ALL_MODELS: CarModelData[] = [
@@ -11,6 +16,11 @@ export const ALL_MODELS: CarModelData[] = [
   havalDargoRaw as CarModelData,
   geelyCoolrayRaw as CarModelData,
   geelyMonjaroRaw as CarModelData,
+  geelyAtlasRaw as CarModelData,
+  cheryTiggo4ProRaw as CarModelData,
+  cheryTiggo7ProMaxRaw as CarModelData,
+  cheryTiggo8ProMaxRaw as CarModelData,
+  omodaC5Raw as CarModelData,
 ];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
@@ -19,11 +29,11 @@ export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'dargo', modelName: 'Dargo', years: '2022–2026', rank: 3, ready: true },
   { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'coolray', modelName: 'Coolray', years: '2020–2026', rank: 4, ready: true },
   { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'monjaro', modelName: 'Monjaro', years: '2022–2026', rank: 5, ready: true },
-  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'atlas', modelName: 'Atlas', years: '2018–2026', rank: 6, ready: false },
-  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-4-pro', modelName: 'Tiggo 4 Pro', years: '2022–2026', rank: 7, ready: false },
-  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7-pro-max', modelName: 'Tiggo 7 Pro Max', years: '2023–2026', rank: 8, ready: false },
-  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-8-pro-max', modelName: 'Tiggo 8 Pro Max', years: '2022–2026', rank: 9, ready: false },
-  { brandSlug: 'omoda', brandName: 'Omoda', modelSlug: 'c5', modelName: 'C5', years: '2022–2026', rank: 10, ready: false },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'atlas', modelName: 'Atlas', years: '2018–2026', rank: 6, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-4-pro', modelName: 'Tiggo 4 Pro', years: '2022–2026', rank: 7, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7-pro-max', modelName: 'Tiggo 7 Pro Max', years: '2023–2026', rank: 8, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-8-pro-max', modelName: 'Tiggo 8 Pro Max', years: '2022–2026', rank: 9, ready: true },
+  { brandSlug: 'omoda', brandName: 'Omoda', modelSlug: 'c5', modelName: 'C5', years: '2022–2026', rank: 10, ready: true },
   { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'uni-k', modelName: 'Uni-K', years: '2022–2026', rank: 11, ready: false },
   { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs55-plus', modelName: 'CS55 Plus', years: '2022–2026', rank: 12, ready: false },
   { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'txl', modelName: 'TXL', years: '2021–2026', rank: 13, ready: false },

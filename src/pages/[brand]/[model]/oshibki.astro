@@ -25,7 +25,7 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
 
 function getSystemGroup(sys: string): string {
   const s = sys.toLowerCase();
-  if (s.includes('7dct') || s.includes('кпп') || s.includes('8at') || s.includes('акпп')) return 'КПП';
+  if (s.includes('7dct') || s.includes('кпп') || s.includes('8at') || s.includes('акпп') || s.includes('cvt') || s.includes('вариатор')) return 'КПП';
   if (s.includes('abs') || s.includes('esp')) return 'ABS / ESP';
   if (s.includes('can') || s.includes('электр')) return 'CAN / электрика';
   return 'Двигатель';
