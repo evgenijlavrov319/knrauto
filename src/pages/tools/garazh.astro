@@ -15,7 +15,7 @@ const jsonLd = {
 
 <BaseLayout
   title="Мой гараж: цифровая сервисная книжка и напоминания о ТО | КНР.Авто"
-  description="Личный гараж в браузере без регистрации (localStorage): добавьте свой китайский авто, ведите журнал ТО и расходов (₽/км), следите за обратным отсчётом до замены масла, КПП и тормозной, выгружайте PDF при продаже."
+  description="Личный гараж в браузере без регистрации: добавьте свой китайский авто, ведите журнал ТО и расходов (₽/км), следите за обратным отсчётом до замены масла, КПП и тормозной, выгружайте PDF при продаже."
   jsonLd={[jsonLd]}
 >
   <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-5">
@@ -33,14 +33,14 @@ const jsonLd = {
           Мой гараж — сервисная книжка
         </h1>
         <p class="mt-1 text-xs sm:text-sm text-slate-600">
-          Хранится локально в вашем браузере (`localStorage`). Можно вести несколько авто, считать ₽/км и распечатать историю обслуживания для покупателя.
+          Данные хранятся прямо в вашем браузере без регистрации. Можно вести несколько авто, считать ₽/км и распечатать историю обслуживания при продаже.
         </p>
       </div>
       <div class="flex flex-wrap gap-2 print:hidden">
         <button id="g-add-toggle" type="button" class="rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-700 cursor-pointer">+ Добавить авто</button>
-        <button id="g-export" type="button" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">Экспорт JSON</button>
+        <button id="g-export" type="button" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">Резервная копия</button>
         <label class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">
-          Импорт
+          Загрузить копию
           <input id="g-import" type="file" accept="application/json" class="hidden" />
         </label>
         <button type="button" onclick="window.print()" class="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">PDF</button>
