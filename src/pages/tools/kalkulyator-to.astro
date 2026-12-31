@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ToMultiYearCalc from '../../components/ToMultiYearCalc.astro';
+---
+
+<BaseLayout
+  title="Калькулятор «ТО у дилера vs Свои запчасти» на 1, 2 и 3 года | КНР.Авто"
+  description="Сравните стоимость обслуживания китайского автомобиля за 1, 2 и 3 года: официальный дилер (оригинал), профильный сервис (оригинал) и проверенные аналоги."
+>
+  <div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Калькулятор ТО (1–3 года)' },
+      ]}
+    />
+
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Калькулятор «ТО у дилера vs Свои запчасти»
+      </h1>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">
+        Выберите модель и средний годовой пробег — калькулятор покажет суммарные расходы за 1, 2 и 3 года и реальную экономию.
+      </p>
+    </div>
+
+    <ToMultiYearCalc />
+
+    <p class="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900">
+      <strong>Обратите внимание:</strong> расчёт основан на регламентных заменах из базы модели и ориентировочных ценах по РФ. Внеплановые работы (тормозные колодки/диски по износу, мойка радиаторов) считаются отдельно.
+    </p>
+  </div>
+</BaseLayout>

@@ -2,6 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import ModelNav from '../../../components/ModelNav.astro';
+import TireCalculator from '../../../components/TireCalculator.astro';
 import { ALL_MODELS } from '../../../data/registry';
 import { buildPartLinks, formatRub } from '../../../utils/affiliate';
 import type { CarModelData } from '../../../types/car';
@@ -192,6 +193,11 @@ const fullName = `${car.brand.name} ${car.name}`;
         </div>
       </div>
     </section>
+
+    <!-- Embedded Model Tire Calculator -->
+    <div id="tire-calc" class="scroll-mt-32">
+      <TireCalculator defaultModelId={car.id} lockModel={true} />
+    </div>
 
     <!-- Lamps Table -->
     <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">

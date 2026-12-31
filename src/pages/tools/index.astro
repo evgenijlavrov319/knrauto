@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+
+const tools = [
+  {
+    code: '01',
+    title: 'Шинный калькулятор под модель',
+    href: '/tools/shinnyj-kalkulyator/',
+    badge: 'Клиренс • Спидометр',
+    desc: 'Штатные размеры шин и дисков подтягиваются автоматически из базы модели. Сравнение диаметра, клиренса (мм), погрешности спидометра (%) и совместимости.',
+  },
+  {
+    code: '02',
+    title: 'Чек-лист приёмки авто (новый / б/у)',
+    href: '/tools/priemka-avto/',
+    badge: 'localStorage • PDF / Текст',
+    desc: 'Пошаговый осмотр по 5 зонам (кузов/ЛКП, оптика, салон и электрика, подкапотка, документы/ЭПТС) с заметками, прогресс-баром и экспортом отчёта.',
+  },
+  {
+    code: '03',
+    title: 'Калькулятор «ТО у дилера vs Свои запчасти»',
+    href: '/tools/kalkulyator-to/',
+    badge: '1 / 2 / 3 года',
+    desc: 'Сравнение совокупной стоимости обслуживания по годовому пробегу: официальный дилер (оригинал), профильный сервис (оригинал) и аналоги.',
+  },
+  {
+    code: '04',
+    title: 'Калькулятор транспортного налога (ДВС + гибриды)',
+    href: '/tools/transportnyj-nalog/',
+    badge: '14 регионов РФ • ЭПТС',
+    desc: 'Расчёт налога для ДВС и популярных гибридов/электромобилей (LiXiang, Voyah, Zeekr, Tank 500 Hi4-T) с учётом 30-минутной мощности.',
+  },
+  {
+    code: '05',
+    title: 'Интерактивные SVG-схемы предохранителей',
+    href: '/haval/jolion/predohraniteli/',
+    badge: 'ISO 8820 • Живой поиск',
+    desc: 'Кликабельные схемы блоков предохранителей в салоне и под капотом с подсветкой нужного слота, номинала и признака неисправности.',
+  },
+];
+---
+
+<BaseLayout
+  title="Инструменты владельца китайского авто — КНР.Авто"
+  description="Интерактивные калькуляторы и чек-листы для владельцев китайских автомобилей в РФ: шинный калькулятор, приёмка авто, стоимость ТО на 1–3 года, транспортный налог (ДВС и гибриды), SVG-схемы предохранителей."
+>
+  <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+    <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'Инструменты' }]} />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Инструменты и калькуляторы
+      </h1>
+      <p class="mt-1.5 max-w-3xl text-sm text-slate-600">
+        Практические утилиты, которые работают прямо в браузере (без регистрации и лишней воды) и интегрированы с базой моделей КНР.Авто.
+      </p>
+    </header>
+
+    <div class="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {tools.map((t) => (
+        <a
+          href={t.href}
+          class="group flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-xs hover:border-blue-400 hover:shadow-sm transition"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="tech-mono text-xs font-bold text-blue-600">{t.code}</span>
+              <span class="rounded bg-blue-50 px-2 py-0.5 text-[10px] font-bold text-blue-700">{t.badge}</span>
+            </div>
+            <h2 class="mt-2.5 text-base font-bold text-slate-900 group-hover:text-blue-700">{t.title}</h2>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-600">{t.desc}</p>
+          </div>
+          <span class="mt-4 text-xs font-semibold text-blue-600">Открыть инструмент ↗</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

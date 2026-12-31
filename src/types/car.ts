@@ -16,6 +16,9 @@ export interface EngineSpec {
   drive: '2WD' | '4WD' | '2WD / 4WD';
   transmission: string;
   oilVolumeL: number;
+  powertrainType?: 'ice' | 'hybrid' | 'ev';
+  taxPowerHp?: number;
+  taxNotes?: string;
   notes?: string;
 }
 

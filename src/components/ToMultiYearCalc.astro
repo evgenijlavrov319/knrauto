@@ -1,0 +1,183 @@
+---
+import { ALL_MODELS } from '../data/registry';
+
+interface Props {
+  defaultModelId?: string;
+  lockModel?: boolean;
+}
+
+const { defaultModelId = ALL_MODELS[0]?.id || '', lockModel = false } = Astro.props;
+
+const modelsPayload = ALL_MODELS.map((car) => {
+  const cMap: Record<string, { oem: number; analog: number }> = {};
+  for (const c of car.consumables) {
+    const opt = c.analogs.find((a) => a.tier === 'optimal') || c.analogs[0];
+    cMap[c.id] = { oem: c.approxOemPriceRub, analog: opt ? opt.approxPriceRub : c.approxOemPriceRub };
+  }
+  const fMap: Record<string, { oem: number; analog: number }> = {};
+  for (const f of car.fluids) {
+    fMap[f.id] = { oem: Math.round(f.approxPriceRub * 1.15), analog: f.approxPriceRub };
+  }
+  const steps = car.maintenance
+    .filter((s) => s.mileageKm >= 10000)
+    .map((s) => {
+      let oemParts = 0;
+      let analogParts = 0;
+      for (const t of s.tasks) {
+        if (t.action !== 'replace') continue;
+        if (t.consumableId && cMap[t.consumableId]) {
+          oemParts += cMap[t.consumableId].oem;
+          analogParts += cMap[t.consumableId].analog;
+        } else if (t.fluidId && fMap[t.fluidId]) {
+          oemParts += fMap[t.fluidId].oem;
+          analogParts += fMap[t.fluidId].analog;
+        }
+      }
+      return {
+        code: s.code,
+        mileageKm: s.mileageKm,
+        dealerTotal: oemParts + s.estimatedDealerWorkRub,
+        serviceOemTotal: oemParts + s.estimatedIndependentWorkRub,
+        serviceAnalogTotal: analogParts + s.estimatedIndependentWorkRub,
+      };
+    });
+
+  return {
+    id: car.id,
+    name: `${car.brand.name} ${car.name}`,
+    url: `/${car.brand.slug}/${car.slug}/to/`,
+    steps,
+  };
+});
+
+const uid = `to-multi-${Math.random().toString(36).slice(2, 7)}`;
+const annualOptions = [10000, 15000, 20000, 25000, 30000];
+---
+
+<section id={uid} class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+  <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-slate-50/70 px-4 py-3">
+    <div>
+      <h2 class="text-sm sm:text-base font-bold text-slate-900">Калькулятор «ТО у дилера vs Свои запчасти»</h2>
+      <p class="text-[11px] text-slate-500">Накопительный расчёт затрат на 1, 2 и 3 года с учётом вашего пробега</p>
+    </div>
+    <span class="rounded bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700 ring-1 ring-inset ring-emerald-200">
+      Экономия за 3 года
+    </span>
+  </div>
+
+  <div class="p-4 space-y-4">
+    <div class="grid gap-3 sm:grid-cols-2">
+      {!lockModel && (
+        <label class="block">
+          <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Модель</span>
+          <select class="tm-model w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+            {modelsPayload.map((m) => (
+              <option value={m.id} selected={m.id === defaultModelId}>{m.name}</option>
+            ))}
+          </select>
+        </label>
+      )}
+      <label class={`block ${lockModel ? 'sm:col-span-2' : ''}`}>
+        <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Годовой пробег</span>
+        <select class="tm-mileage w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+          {annualOptions.map((km) => (
+            <option value={km} selected={km === 15000}>{km.toLocaleString('ru-RU')} км / год</option>
+          ))}
+        </select>
+      </label>
+    </div>
+
+    <!-- 1 / 2 / 3 Year Comparison Table -->
+    <div class="overflow-x-auto rounded-lg border border-slate-200">
+      <table class="w-full min-w-[600px] text-left text-xs">
+        <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+          <tr>
+            <th class="px-3 py-2.5 font-semibold">Срок (пробег / этапы ТО)</th>
+            <th class="px-3 py-2.5 font-semibold">Дилер (оригинал)</th>
+            <th class="px-3 py-2.5 font-semibold">Сервис (оригинал)</th>
+            <th class="px-3 py-2.5 font-semibold bg-emerald-50/60 text-emerald-800">Сервис (аналоги)</th>
+            <th class="px-3 py-2.5 font-semibold text-right">Экономия</th>
+          </tr>
+        </thead>
+        <tbody class="tm-body divide-y divide-slate-100"></tbody>
+      </table>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-blue-100 bg-blue-50/50 px-3.5 py-2.5 text-xs">
+      <p class="tm-summary font-medium text-slate-800"></p>
+      <a class="tm-link font-semibold text-blue-700 hover:underline whitespace-nowrap" href="#">Подробнее по этапам ТО ↗</a>
+    </div>
+  </div>
+</section>
+
+<script define:vars={{ uid, modelsPayload, defaultModelId }}>
+(() => {
+  const root = document.getElementById(uid);
+  if (!root) return;
+
+  const modelSel = root.querySelector('.tm-model');
+  const kmSel = root.querySelector('.tm-mileage');
+  const tbody = root.querySelector('.tm-body');
+  const summaryEl = root.querySelector('.tm-summary');
+  const linkEl = root.querySelector('.tm-link');
+
+  const fmt = (n) => `${Math.round(n).toLocaleString('ru-RU')} ₽`;
+
+  function pickStepsForYears(steps, annualKm, years) {
+    // At least 1 TO per year OR every 10 000 km
+    const count = Math.max(years, Math.round((annualKm * years) / 10000));
+    const chosen = [];
+    for (let i = 0; i < count; i++) {
+      // Repeat TO cycle logically if > 10 intervals
+      chosen.push(steps[i % steps.length]);
+    }
+    return chosen;
+  }
+
+  function render() {
+    const modelId = modelSel ? modelSel.value : defaultModelId;
+    const model = modelsPayload.find((m) => m.id === modelId) || modelsPayload[0];
+    const annualKm = Number(kmSel.value || 15000);
+    if (linkEl) linkEl.href = model.url;
+
+    const rows = [1, 2, 3].map((yr) => {
+      const list = pickStepsForYears(model.steps, annualKm, yr);
+      const dealer = list.reduce((s, x) => s + x.dealerTotal, 0);
+      const servOem = list.reduce((s, x) => s + x.serviceOemTotal, 0);
+      const servAnalog = list.reduce((s, x) => s + x.serviceAnalogTotal, 0);
+      const save = dealer - servAnalog;
+      const pct = dealer > 0 ? Math.round((save / dealer) * 100) : 0;
+      const kmTotal = annualKm * yr;
+      const codes = list.map((x) => x.code).join(', ');
+      return { yr, kmTotal, count: list.length, codes, dealer, servOem, servAnalog, save, pct };
+    });
+
+    tbody.innerHTML = rows
+      .map(
+        (r) => `
+        <tr class="hover:bg-slate-50/70">
+          <td class="px-3 py-3">
+            <p class="font-bold text-slate-900">${r.yr} ${r.yr === 1 ? 'год' : 'года'} · <span class="tech-mono text-slate-600">${r.kmTotal.toLocaleString('ru-RU')} км</span></p>
+            <p class="mt-0.5 text-[10px] text-slate-500">${r.count} ТО (${r.codes})</p>
+          </td>
+          <td class="px-3 py-3 tech-mono font-semibold text-slate-700 whitespace-nowrap">~${fmt(r.dealer)}</td>
+          <td class="px-3 py-3 tech-mono font-semibold text-slate-900 whitespace-nowrap">~${fmt(r.servOem)}</td>
+          <td class="px-3 py-3 tech-mono font-extrabold text-emerald-700 bg-emerald-50/40 whitespace-nowrap">~${fmt(r.servAnalog)}</td>
+          <td class="px-3 py-3 text-right whitespace-nowrap">
+            <span class="rounded bg-emerald-50 px-2 py-0.5 tech-mono text-[11px] font-bold text-emerald-700 ring-1 ring-inset ring-emerald-200">
+              -${fmt(r.save)} (-${r.pct}%)
+            </span>
+          </td>
+        </tr>`
+      )
+      .join('');
+
+    const yr3 = rows[2];
+    summaryEl.textContent = `За 3 года (${yr3.kmTotal.toLocaleString('ru-RU')} км) на ${model.name} выбор профильного сервиса и аналогов экономит примерно ${fmt(yr3.save)} (${yr3.pct}%).`;
+  }
+
+  modelSel?.addEventListener('change', render);
+  kmSel?.addEventListener('change', render);
+  render();
+})();
+</script>

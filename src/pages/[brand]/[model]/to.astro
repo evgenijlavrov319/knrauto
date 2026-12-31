@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import ModelNav from '../../../components/ModelNav.astro';
 import TechPassport from '../../../components/TechPassport.astro';
+import ToMultiYearCalc from '../../../components/ToMultiYearCalc.astro';
 import { ALL_MODELS } from '../../../data/registry';
 import { formatRub } from '../../../utils/affiliate';
 import type { CarModelData } from '../../../types/car';
@@ -163,6 +164,9 @@ const actionLabels: Record<string, { text: string; cls: string }> = {
             <a href={`${base}rashodniki/`} class="font-semibold text-blue-600 hover:underline whitespace-nowrap">Подобрать артикулы ↗</a>
           </div>
         </section>
+
+        <!-- Multi-year Comparison Calculator -->
+        <ToMultiYearCalc defaultModelId={car.id} lockModel={true} />
 
         <!-- Full Schedule Table (collapsed for clarity, still fully indexable in HTML) -->
         <details class="group rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">

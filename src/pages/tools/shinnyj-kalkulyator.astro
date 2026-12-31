@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import TireCalculator from '../../components/TireCalculator.astro';
+---
+
+<BaseLayout
+  title="Шинный калькулятор для китайских авто — клиренс, спидометр, совместимость | КНР.Авто"
+  description="Интерактивный шинный калькулятор под Haval, Geely и другие китайские автомобили. Штатные размеры подтягиваются автоматически: расчёт изменения клиренса (мм) и погрешности спидометра (%)."
+>
+  <div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Шинный калькулятор' },
+      ]}
+    />
+
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Шинный калькулятор для китайских авто
+      </h1>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">
+        Выберите модель — штатные размеры, клиренс и разболтовка подставятся автоматически. Сравните с любой альтернативной резиной.
+      </p>
+    </div>
+
+    <TireCalculator />
+
+    <section class="rounded-xl border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-600 space-y-2">
+      <h2 class="text-sm font-bold text-slate-900">Как оценивать результат</h2>
+      <ul class="list-disc pl-4 space-y-1">
+        <li><strong>До ±1.5%</strong> — идеальная замена без влияния на спидометр, ABS/ESP и расход топлива.</li>
+        <li><strong>±1.5–3.0%</strong> — допустимо, но при увеличении ширины или вылета (ET) проверьте зазор при полном вывороте руля.</li>
+        <li><strong>Более ±3.0%</strong> — не рекомендуется: искажаются показания скорости, увеличивается нагрузка на подвеску и трансмиссию.</li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

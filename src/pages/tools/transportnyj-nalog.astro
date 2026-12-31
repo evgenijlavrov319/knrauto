@@ -1,0 +1,219 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { ALL_MODELS } from '../../data/registry';
+import { TAX_REGIONS, HYBRID_PRESETS } from '../../data/tax-regions';
+
+const catalogOptions = [
+  ...ALL_MODELS.flatMap((m) =>
+    m.engines.map((e) => ({
+      id: `${m.id}:${e.id}`,
+      modelId: m.id,
+      group: 'Каталог моделей (ДВС)',
+      label: `${m.brand.name} ${m.name} — ${e.code} (${e.powerHp} л.с.)`,
+      powertrainType: e.powertrainType || 'ice',
+      peakHp: e.powerHp,
+      taxPowerHp: e.taxPowerHp || e.powerHp,
+      notes: e.taxNotes || 'Классический ДВС: транспортный налог рассчитывается по полной мощности из СТС / ЭПТС.',
+    }))
+  ),
+  ...HYBRID_PRESETS.map((h) => ({
+    id: `hybrid:${h.id}`,
+    modelId: h.id,
+    group: 'Гибриды и электромобили (30-мин. мощность)',
+    label: `${h.name} (пик ${h.peakHp} / ЭПТС ~${h.taxPowerHp} л.с.)`,
+    powertrainType: h.powertrainType,
+    peakHp: h.peakHp,
+    taxPowerHp: h.taxPowerHp,
+    notes: h.notes,
+  })),
+];
+---
+
+<BaseLayout
+  title="Калькулятор транспортного налога на китайские авто (ДВС + гибриды LiXiang, Voyah, Zeekr) | КНР.Авто"
+  description="Расчёт транспортного налога в РФ для китайских автомобилей: ДВС и гибриды/электромобили с учётом 30-минутной мощности электромоторов по ЭПТС."
+>
+  <div class="mx-auto max-w-5xl px-4 py-6 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: 'Инструменты', href: '/tools/' },
+        { label: 'Транспортный налог (ДВС + гибриды)' },
+      ]}
+    />
+
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Калькулятор транспортного налога (ДВС + гибриды)
+      </h1>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">
+        Выберите модель из каталога, популярный гибрид/электромобиль (LiXiang, Voyah, Zeekr, Tank 500 Hi4-T) или введите мощность из ЭПТС вручную.
+      </p>
+    </div>
+
+    <section class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
+      <div class="grid gap-3 md:grid-cols-2">
+        <label class="block md:col-span-2">
+          <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Модель или гибрид</span>
+          <select id="tax-preset" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-xs sm:text-sm font-semibold text-slate-900">
+            <optgroup label="Каталог моделей (ДВС)">
+              {catalogOptions.filter((o) => o.powertrainType === 'ice').map((o) => (
+                <option value={o.id}>{o.label}</option>
+              ))}
+            </optgroup>
+            <optgroup label="Гибриды и электромобили (учёт 30-мин. мощности)">
+              {catalogOptions.filter((o) => o.powertrainType !== 'ice').map((o) => (
+                <option value={o.id}>{o.label}</option>
+              ))}
+            </optgroup>
+            <option value="custom">Своё значение мощности (ввод вручную)</option>
+          </select>
+        </label>
+
+        <label class="block">
+          <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Регион РФ</span>
+          <select id="tax-region" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
+            {TAX_REGIONS.map((r) => (
+              <option value={r.id}>{r.name}</option>
+            ))}
+          </select>
+        </label>
+
+        <label class="block">
+          <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Налоговая мощность (л.с. по ЭПТС)</span>
+          <input
+            id="tax-hp"
+            type="number"
+            min="1"
+            max="1500"
+            step="1"
+            value="143"
+            class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 tech-mono text-sm font-bold text-slate-900"
+          />
+        </label>
+      </div>
+
+      <!-- Result KPI -->
+      <div class="grid gap-3 sm:grid-cols-3 pt-1">
+        <div class="rounded-xl border border-blue-200 bg-blue-50/60 p-4">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-blue-700">Налог в год</p>
+          <p id="tax-annual" class="mt-1 tech-mono text-2xl sm:text-3xl font-extrabold text-blue-700">0 ₽</p>
+          <p id="tax-monthly" class="mt-0.5 tech-mono text-[11px] text-slate-600">≈ 0 ₽ / мес.</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Ставка в регионе</p>
+          <p id="tax-rate" class="mt-1 tech-mono text-2xl font-extrabold text-slate-900">0 ₽/л.с.</p>
+          <p id="tax-bracket" class="mt-0.5 text-[11px] text-slate-500">Диапазон мощности</p>
+        </div>
+        <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+          <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Тип силовой установки</p>
+          <p id="tax-type" class="mt-1 text-base font-extrabold text-slate-900">ДВС</p>
+          <p id="tax-peak" class="mt-0.5 tech-mono text-[11px] text-slate-500">—</p>
+        </div>
+      </div>
+
+      <div id="tax-ev-box" class="hidden rounded-lg border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs text-emerald-900"></div>
+      <div id="tax-note-box" class="rounded-lg border border-amber-200 bg-amber-50/80 px-3.5 py-2.5 text-xs leading-relaxed text-amber-950"></div>
+
+      <label class="inline-flex items-center gap-2 text-xs text-slate-600 pt-1">
+        <span>Своя ставка (если региона нет в списке), ₽/л.с.:</span>
+        <input id="tax-custom-rate" type="number" min="0" step="0.1" placeholder="авто" class="w-24 rounded-md border border-slate-300 px-2 py-1 tech-mono text-xs" />
+      </label>
+    </section>
+
+    <section class="rounded-xl border border-slate-200 bg-white p-5 space-y-2 text-xs leading-relaxed text-slate-600">
+      <h2 class="text-sm font-bold text-slate-900">Как считается налог на гибриды и электромобили в РФ</h2>
+      <p>Для расчёта транспортного налога ФНС берёт значение из графы «Мощность двигателя» в <strong>ЭПТС / СТС</strong>.</p>
+      <ul class="list-disc pl-4 space-y-1">
+        <li><strong>Последовательные гибриды (EREV — LiXiang L7/L9, Voyah Free, Seres M5):</strong> электромоторы учитываются по <strong>30-минутной длительной мощности</strong>, а не по пиковой (например, ~197 л.с. вместо пиковых 449 л.с.). В отдельных старых ЭПТС также мог суммироваться ДВС-генератор.</li>
+        <li><strong>Параллельные гибриды (PHEV — Tank 500 Hi4-T):</strong> мощность ДВС и 30-минутная мощность электродвигателя обычно суммируются.</li>
+        <li><strong>Чистые электромобили (BEV — Zeekr 001):</strong> учитывается только 30-минутная мощность. В ряде регионов РФ (в т.ч. Москва) действует полное освобождение от транспортного налога для BEV.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script define:vars={{ catalogOptions, regions: TAX_REGIONS }}>
+    const presetSel = document.getElementById('tax-preset');
+    const regionSel = document.getElementById('tax-region');
+    const hpInput = document.getElementById('tax-hp');
+    const customRateInput = document.getElementById('tax-custom-rate');
+
+    const annualEl = document.getElementById('tax-annual');
+    const monthlyEl = document.getElementById('tax-monthly');
+    const rateEl = document.getElementById('tax-rate');
+    const bracketEl = document.getElementById('tax-bracket');
+    const typeEl = document.getElementById('tax-type');
+    const peakEl = document.getElementById('tax-peak');
+    const noteBox = document.getElementById('tax-note-box');
+    const evBox = document.getElementById('tax-ev-box');
+
+    const fmt = (n) => `${Math.round(n).toLocaleString('ru-RU')} ₽`;
+
+    function bracketInfo(region, hp) {
+      if (hp <= 100) return { rate: region.rates[0], label: 'до 100 л.с.' };
+      if (hp <= 125) return { rate: region.rates[1], label: '101–125 л.с.' };
+      if (hp <= 150) return { rate: region.rates[2], label: '126–150 л.с.' };
+      if (hp <= 175) return { rate: region.rates[3], label: '151–175 л.с.' };
+      if (hp <= 200) return { rate: region.rates[4], label: '176–200 л.с.' };
+      if (hp <= 225) return { rate: region.rates[5], label: '201–225 л.с.' };
+      if (hp <= 250) return { rate: region.rates[6], label: '226–250 л.с.' };
+      return { rate: region.rates[7], label: 'свыше 250 л.с.' };
+    }
+
+    function calculate() {
+      const region = regions.find((r) => r.id === regionSel.value) || regions[0];
+      const hp = Math.max(1, Number(hpInput.value || 1));
+      const b = bracketInfo(region, hp);
+      const override = customRateInput.value.trim();
+      const rate = override !== '' ? Math.max(0, Number(override)) : b.rate;
+      const annual = hp * rate;
+
+      annualEl.textContent = fmt(annual);
+      monthlyEl.textContent = `≈ ${fmt(annual / 12)} / мес.`;
+      rateEl.textContent = `${rate} ₽/л.с.`;
+      bracketEl.textContent = override !== '' ? 'Ручная ставка' : `${region.name}: ${b.label}`;
+
+      const item = catalogOptions.find((o) => o.id === presetSel.value);
+      if (item) {
+        typeEl.textContent = item.powertrainType === 'ev' ? 'Электромобиль (BEV)' : item.powertrainType === 'hybrid' ? 'Гибрид (EREV/PHEV)' : 'Бензин / ДВС';
+        peakEl.textContent = item.powertrainType === 'ice' ? `Полная мощность: ${item.peakHp} л.с.` : `Пик: ${item.peakHp} л.с. → в ЭПТС: ~${item.taxPowerHp} л.с.`;
+        noteBox.textContent = item.notes;
+        if (item.powertrainType === 'ev' && region.evExemptionNote) {
+          evBox.textContent = `Региональная льгота: ${region.evExemptionNote}`;
+          evBox.classList.remove('hidden');
+        } else {
+          evBox.classList.add('hidden');
+        }
+      } else {
+        typeEl.textContent = 'Свой расчёт';
+        peakEl.textContent = `Мощность: ${hp} л.с.`;
+        noteBox.textContent = 'Проверьте точную мощность в графе «Мощность двигателя» вашего ЭПТС или СТС.';
+        evBox.classList.add('hidden');
+      }
+    }
+
+    presetSel?.addEventListener('change', () => {
+      const item = catalogOptions.find((o) => o.id === presetSel.value);
+      if (item) {
+        hpInput.value = String(item.taxPowerHp);
+      }
+      calculate();
+    });
+
+    [regionSel, hpInput, customRateInput].forEach((el) => el?.addEventListener('input', calculate));
+
+    // Support ?model=<id> pre-selection
+    const params = new URLSearchParams(window.location.search);
+    const modelParam = params.get('model');
+    if (modelParam) {
+      const found = catalogOptions.find((o) => o.modelId === modelParam);
+      if (found) {
+        presetSel.value = found.id;
+        hpInput.value = String(found.taxPowerHp);
+      }
+    }
+
+    calculate();
+  </script>
+</BaseLayout>
