@@ -1,0 +1,1228 @@
+{
+  "id": "wey-05",
+  "brand": {
+    "slug": "wey",
+    "name": "Wey",
+    "nameRu": "Вэй",
+    "country": "Китай"
+  },
+  "slug": "05",
+  "name": "05",
+  "nameRu": "05",
+  "generation": "I поколение (Coffee 01)",
+  "years": "2024–2026",
+  "bodyType": "Премиальный PHEV-кроссовер",
+  "popularityRank": 84,
+  "updatedAt": "2026-12-31",
+  "summary": "Подключаемый гибрид (PHEV) от GWM с официальной гарантией в РФ: 2.0T + 2 электромотора (421 л.с. пик), 9HDCT, батарея 39.7 кВт·ч.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 180,
+  "tankVolumeL": 55,
+  "techSpecs": [
+    {
+      "label": "Двигатель",
+      "value": "E20N + 2xEV (421 л.с.)"
+    },
+    {
+      "label": "Коробка передач",
+      "value": "9HDCT"
+    },
+    {
+      "label": "Масло ДВС",
+      "value": "0W-20 (4.5 л)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "130 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "5×114.3, ЦО 64.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "265/45 R21"
+    },
+    {
+      "label": "Щётки (перед.)",
+      "value": "650 / 450 мм"
+    },
+    {
+      "label": "АКБ",
+      "value": "70 А·ч (AGM) (Европейский L3 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "180 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "55 л (Гибрид)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×114.3",
+    "centerBoreMm": "64.1 мм",
+    "fasteners": "Болт/гайка M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "130 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Докатка",
+    "sizes": [
+      {
+        "rim": "8.5J × R21",
+        "tire": "265/45 R21",
+        "width": "8.5J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3 AGM)",
+      "capacityAh": "70 А·ч (AGM)",
+      "ccaA": "720–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 AGM",
+      "notes": "Обязательна технология AGM для стабильного питания электроники и Start-Stop.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 70 А·ч 760A (L3)",
+          "sku": "EK700",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 70 А·ч 760A",
+          "sku": "570901076",
+          "approxPriceRub": 19500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "EFB 70 А·ч 660A (L3)",
+          "sku": "L3.70.066.A",
+          "approxPriceRub": 10800
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "Задний ход",
+        "type": "LED / W16W",
+        "note": "Зависит от комплектации"
+      },
+      {
+        "position": "Подсветка номера",
+        "type": "LED",
+        "note": "Штатная светодиодная"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Wey 05 (2024–2026): ТО, расходники, масла, шины, предохранители и ошибки",
+      "description": "Справочник владельца Wey 05 (E20N + 2xEV, 9HDCT): регламент ТО-0–ТО-10, артикулы и аналоги, масло 0W-20, шины 5×114.3, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО Wey 05 (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Вэй 05 до 100 000 км: замена масла в E20N + 2xEV, КПП, фильтры, тормозная жидкость и антифриз."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Wey 05: фильтры, колодки, свечи, щётки, АКБ",
+      "description": "OEM-артикулы и проверенные аналоги на Wey 05 с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в Wey 05: E20N + 2xEV (4.5 л), КПП, антифриз",
+      "description": "Допуски и объёмы жидкостей Вэй 05: моторное 0W-20, масло в 9HDCT, антифриз, тормозная DOT-4."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Wey 05: интерактивная SVG-схема блоков",
+      "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков Wey 05 с живым поиском."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки Wey 05",
+      "description": "Частые коды ошибок и особенности эксплуатации Wey 05 в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×114.3, ЦО 64.1 мм), давление и АКБ Wey 05",
+      "description": "Размеры шин 265/45 R21, момент затяжки 130 Н·м, подбор АКБ и шинный калькулятор для Wey 05."
+    }
+  },
+  "engines": [
+    {
+      "id": "e20n-phev",
+      "code": "E20N + 2xEV",
+      "name": "PHEV AWD (421 л.с. пик / ~150 л.с. ДВС ЭПТС)",
+      "displacement": "2.0 л",
+      "fuel": "Гибрид",
+      "powerHp": 421,
+      "torqueNm": 847,
+      "drive": "4WD",
+      "transmission": "9HDCT",
+      "oilVolumeL": 4.5,
+      "powertrainType": "hybrid",
+      "taxPowerHp": 150,
+      "taxNotes": "Проверяйте точную мощность в графе ЭПТС для вашего региона."
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после обкатки и осмотр ходовой.",
+      "estimatedDealerWorkRub": 4600,
+      "estimatedIndependentWorkRub": 2300,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Плановая замена масла и фильтров.",
+      "estimatedDealerWorkRub": 9200,
+      "estimatedIndependentWorkRub": 4600,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка воздушного фильтра",
+          "action": "check",
+          "consumableId": "air-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (воздушный фильтр + суппорты)",
+      "description": "Замена воздушного фильтра и профилактика направляющих суппортов.",
+      "estimatedDealerWorkRub": 11224,
+      "estimatedIndependentWorkRub": 5612,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр ДВС",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Чистка и смазка суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости DOT-4 LV.",
+      "estimatedDealerWorkRub": 15180,
+      "estimatedIndependentWorkRub": 7590,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (КПП и 4WD)",
+      "description": "Замена масла в КПП, муфте/раздатке и редукторах.",
+      "estimatedDealerWorkRub": 19780,
+      "estimatedIndependentWorkRub": 9890,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в робот 7DCT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + ходовая)",
+      "description": "Осмотр колодок, дисков и подвески.",
+      "estimatedDealerWorkRub": 11776,
+      "estimatedIndependentWorkRub": 5888,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Осмотр тормозов",
+          "action": "check",
+          "consumableId": "front-pads"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз, свечи, тормозная)",
+      "description": "Комплексное обновление технических жидкостей.",
+      "estimatedDealerWorkRub": 27600,
+      "estimatedIndependentWorkRub": 13800,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Антифриз",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + подвеска)",
+      "description": "Диагностика сайлентблоков и рулевой рейки.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (КПП и 4WD)",
+      "description": "Повторное обновление масел трансмиссии.",
+      "estimatedDealerWorkRub": 20240,
+      "estimatedIndependentWorkRub": 10120,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в робот 7DCT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Диагностика ГРМ, мойка радиаторов и проверка ходовой.",
+      "estimatedDealerWorkRub": 22080,
+      "estimatedIndependentWorkRub": 11040,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика ГРМ, радиаторов и ходовой",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (E20N + 2xEV)",
+      "oemNumber": "1017100XEC01",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 1350,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 712/94",
+          "tier": "premium",
+          "approxPriceRub": 820,
+          "notes": "Сверяйте резьбу по VIN"
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-1197",
+          "tier": "optimal",
+          "approxPriceRub": 480
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "1109110XKW09A",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 1650,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95114",
+          "tier": "optimal",
+          "approxPriceRub": 680
+        },
+        {
+          "brand": "Nordfil",
+          "partNumber": "AN1241",
+          "tier": "budget",
+          "approxPriceRub": 540
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "8104300XKV08A",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 1550,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF003CHR",
+          "tier": "optimal",
+          "approxPriceRub": 740
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9991C",
+          "tier": "budget",
+          "approxPriceRub": 520
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "3501110XKW09A",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 7200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 35000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4258",
+          "tier": "optimal",
+          "approxPriceRub": 2950
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN28014",
+          "tier": "premium",
+          "approxPriceRub": 4200
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "3502110XKW09A",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 5200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 50000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4259",
+          "tier": "optimal",
+          "approxPriceRub": 2450
+        },
+        {
+          "brand": "Marshall",
+          "partNumber": "M2623820",
+          "tier": "budget",
+          "approxPriceRub": 1850
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "3707100-EG01",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 6200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 30000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 4850
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2250
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (650 / 450 мм)",
+      "oemNumber": "5205110XKW09A",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 2500,
+      "unit": "пара",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 864 S",
+          "tier": "premium",
+          "approxPriceRub": 2200
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF650 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1050
+        }
+      ]
+    },
+    {
+      "id": "battery-oem",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор 12В (70 А·ч (AGM), Европейский L3 AGM)",
+      "oemNumber": "3703010-L3AGM",
+      "oemBrand": "Wey",
+      "approxOemPriceRub": 22500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK700",
+          "tier": "optimal",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "570901076",
+          "tier": "premium",
+          "approxPriceRub": 19500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (E20N + 2xEV)",
+      "viscosity": "0W-20",
+      "specifications": [
+        "API SP",
+        "ACEA C5 / ILSAC GF-6A"
+      ],
+      "volumeL": "4.5 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "e20n-phev"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "ZIC Zero 20 0W-20",
+        "LUKOIL Genesis Armortech JP 0W-20"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "Zero 20 0W-20 (4 л)",
+          "sku": "162675",
+          "approxPriceRub": 4450
+        }
+      ],
+      "notes": "Для городских пробок и турбомоторов в РФ рекомендуем сокращать интервал до 7 500–8 000 км."
+    },
+    {
+      "id": "trans-oil",
+      "system": "Коробка передач",
+      "name": "Масло в робот 7DCT",
+      "viscosity": "DCTF",
+      "specifications": [
+        "BOT 351 / FFL-7"
+      ],
+      "volumeL": "3.8–4.2 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "Ravenol DCT/DSG"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "DCT/DSG (4 л)",
+          "sku": "1212106-004",
+          "approxPriceRub": 6800
+        }
+      ]
+    },
+    {
+      "id": "awd-fluid",
+      "system": "Полный привод",
+      "name": "Масло в муфту 4WD и редукторы",
+      "viscosity": "ATF / 75W-90 GL-5",
+      "specifications": [
+        "TF-0870",
+        "API GL-5"
+      ],
+      "volumeL": "0.6–0.8 л (муфта) + 1.2 л (редукторы)",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 3800,
+      "recommendedBrands": [
+        "Ravenol TF-0870",
+        "ZIC GFT 75W-90"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "TF-0870 (1 л)",
+          "sku": "1211127-001",
+          "approxPriceRub": 2150
+        },
+        {
+          "brand": "ZIC",
+          "name": "GFT 75W-90 (1 л)",
+          "sku": "132629",
+          "approxPriceRub": 1450
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (контуры ДВС / ВВБ)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "OAT / Low-Conductivity EV"
+      ],
+      "volumeL": "6.5–8.0 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 2400,
+      "recommendedBrands": [
+        "Coolstream Premium"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "Premium (5 кг)",
+          "sku": "CS-010102",
+          "approxPriceRub": 1950
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 1150,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную накладку.",
+      "imageNote": "Цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F04",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём диагностики OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Прикуриватель / розетка 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F11",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB-порты и зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F15",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Мультимедиа и приборка",
+          "symptom": "Чёрный экран ГУ"
+        },
+        {
+          "slot": "F19",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев сидений",
+          "symptom": "Не греют сиденья"
+        },
+        {
+          "slot": "F22",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F26",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Электробагажник / люк",
+          "symptom": "Не работает привод"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке рядом с АКБ",
+      "accessTip": "Нажмите боковые защёлки крышки и снимите её вверх.",
+      "imageNote": "Силовые цепи двигателя, охлаждения и ABS.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Электровентилятор радиатора",
+          "symptom": "Перегрев ДВС"
+        },
+        {
+          "slot": "EF06",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос",
+          "symptom": "Не запускается"
+        },
+        {
+          "slot": "EF10",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Катушки зажигания",
+          "symptom": "Троит / не заводится"
+        },
+        {
+          "slot": "EF14",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев лобового стекла",
+          "symptom": "Не греет лобовое"
+        },
+        {
+          "slot": "EF19",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Муфта полного привода 4WD",
+          "symptom": "Не работает цепь"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Гидроблок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Реле стартера",
+          "symptom": "Стартер молчит"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация, Check Engine"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "Замена свечей, качественное топливо"
+      ]
+    },
+    {
+      "code": "P0171",
+      "title": "Бедная топливная смесь",
+      "system": "Двигатель / топливная",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Повышенный расход"
+      ],
+      "causes": [
+        "Подсос воздуха"
+      ],
+      "solutions": [
+        "Проверка впуска"
+      ]
+    },
+    {
+      "code": "P0420",
+      "title": "Снижение эффективности катализатора",
+      "system": "Двигатель / выхлоп",
+      "severity": "low",
+      "canDrive": true,
+      "symptoms": [
+        "Check Engine"
+      ],
+      "causes": [
+        "Топливо / катализатор"
+      ],
+      "solutions": [
+        "Сменить АЗС"
+      ]
+    },
+    {
+      "code": "P0700",
+      "title": "Ошибка управления КПП (9HDCT)",
+      "system": "КПП / трансмиссия",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Пинки, аварийный режим"
+      ],
+      "causes": [
+        "Перегрев / уровень масла"
+      ],
+      "solutions": [
+        "Диагностика TCU"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Горят ABS/ESP"
+      ],
+      "causes": [
+        "Грязь или обрыв"
+      ],
+      "solutions": [
+        "Очистка/замена датчика"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с ECM",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Не запускается"
+      ],
+      "causes": [
+        "Слабая АКБ"
+      ],
+      "solutions": [
+        "Проверка АКБ и массы"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "thin-paint",
+      "title": "Чувствительное ЛКП на кромке капота",
+      "mileageRange": "0–30 000 км",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Сколы при активной трассовой езде.",
+      "fix": "Оклейка зон риска полиуретаном.",
+      "approxCostRub": "18 000–35 000 ₽"
+    },
+    {
+      "id": "brakes-rust",
+      "title": "Закисание направляющих суппортов после зимы",
+      "mileageRange": "20 000–45 000 км",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Неравномерный износ колодок от реагентов.",
+      "fix": "Чистка и смазка направляющих на каждом ТО-2.",
+      "approxCostRub": "1 500–3 500 ₽"
+    },
+    {
+      "id": "arch-noise",
+      "title": "Умеренная шумоизоляция арок",
+      "mileageRange": "0 км",
+      "frequency": "Средняя",
+      "system": "Комфорт",
+      "description": "Слышен гул от колёс на трассе.",
+      "fix": "Дополнительная шумоизоляция подкрылков.",
+      "approxCostRub": "12 000–22 000 ₽"
+    },
+    {
+      "id": "multimedia-fw",
+      "title": "Подвисания мультимедиа в мороз",
+      "mileageRange": "Любой пробег",
+      "frequency": "Средняя",
+      "system": "Электроника",
+      "description": "Замедленный отклик до прогрева салона.",
+      "fix": "Обновление ПО у дилера.",
+      "approxCostRub": "0–2 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько масла нужно в двигатель Wey 05?",
+      "answer": "В E20N + 2xEV заливается 4.5 л масла 0W-20 (API SP, ACEA C5 / ILSAC GF-6A)."
+    },
+    {
+      "question": "Какое топливо заливать в Вэй 05?",
+      "answer": "Рекомендуется Гибрид (бак 55 л)."
+    },
+    {
+      "question": "Какая разболтовка дисков и шины на Wey 05?",
+      "answer": "5×114.3, ЦО 64.1 мм, вылет ET45, момент затяжки 130 Н·м. Размеры: 265/45 R21."
+    },
+    {
+      "question": "Когда менять масло в КПП (9HDCT)?",
+      "answer": "Рекомендуется каждые 40000 км."
+    },
+    {
+      "question": "Какой аккумулятор подходит для Wey 05?",
+      "answer": "Европейский L3 AGM (278 × 175 × 190 мм (L3 AGM)), 70 А·ч (AGM), обратная полярность."
+    },
+    {
+      "question": "Какой клиренс у Wey 05?",
+      "answer": "Заявленный дорожный просвет — 180 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на Wey 05?",
+      "answer": "В профильном сервисе с аналогами — около 9 100–13 100 ₽."
+    }
+  ]
+}

@@ -58,6 +58,66 @@ import zeekr007Raw from './models/zeekr-007.json';
 import zeekrXRaw from './models/zeekr-x.json';
 import voyahDreamRaw from './models/voyah-dream.json';
 import hongqiHs5Raw from './models/hongqi-hs5.json';
+import havalH5Raw from './models/haval-h5.json';
+import havalH6Raw from './models/haval-h6.json';
+import havalH7Raw from './models/haval-h7.json';
+import gwmPoerRaw from './models/gwm-poer.json';
+import gwmPoerKingkongRaw from './models/gwm-poer-kingkong.json';
+import geelyAtlasProRaw from './models/geely-atlas-pro.json';
+import geelyEx5Raw from './models/geely-ex5.json';
+import cheryTiggo7ProRaw from './models/chery-tiggo-7-pro.json';
+import cheryTiggo8ProRaw from './models/chery-tiggo-8-pro.json';
+import cheryTiggo8Raw from './models/chery-tiggo-8.json';
+import cheryTiggo7lRaw from './models/chery-tiggo-7l.json';
+import exeedEsRaw from './models/exeed-es.json';
+import exeedEtRaw from './models/exeed-et.json';
+import changanCs55Raw from './models/changan-cs55.json';
+import changanCs75Raw from './models/changan-cs75.json';
+import changanCs85CoupeRaw from './models/changan-cs85-coupe.json';
+import changanCs95Raw from './models/changan-cs95.json';
+import changanHunterPlusRaw from './models/changan-hunter-plus.json';
+import jetourX50Raw from './models/jetour-x50.json';
+import jetourX70Raw from './models/jetour-x70.json';
+import gacGs5Raw from './models/gac-gs5.json';
+import gacGn8Raw from './models/gac-gn8.json';
+import gacEmpowRaw from './models/gac-empow.json';
+import wey05Raw from './models/wey-05.json';
+import wey07Raw from './models/wey-07.json';
+import wey80Raw from './models/wey-80.json';
+import hongqiH5Raw from './models/hongqi-h5.json';
+import hongqiH9Raw from './models/hongqi-h9.json';
+import hongqiHs3Raw from './models/hongqi-hs3.json';
+import hongqiEHs9Raw from './models/hongqi-e-hs9.json';
+import baicU5PlusRaw from './models/baic-u5-plus.json';
+import baicX35Raw from './models/baic-x35.json';
+import baicX55Raw from './models/baic-x55.json';
+import baicBj40Raw from './models/baic-bj40.json';
+import kaiyiE5Raw from './models/kaiyi-e5.json';
+import kaiyiX3Raw from './models/kaiyi-x3.json';
+import kaiyiX7KunlunRaw from './models/kaiyi-x7-kunlun.json';
+import livanX3ProRaw from './models/livan-x3-pro.json';
+import livanX6ProRaw from './models/livan-x6-pro.json';
+import livanS6ProRaw from './models/livan-s6-pro.json';
+import dongfeng580Raw from './models/dongfeng-580.json';
+import dongfengDf6Raw from './models/dongfeng-df6.json';
+import dongfengShineMaxRaw from './models/dongfeng-shine-max.json';
+import jacJs3Raw from './models/jac-js3.json';
+import jacJs6Raw from './models/jac-js6.json';
+import jacT8ProRaw from './models/jac-t8-pro.json';
+import bydSongPlusRaw from './models/byd-song-plus.json';
+import bydHanRaw from './models/byd-han.json';
+import bydTangRaw from './models/byd-tang.json';
+import bydYuanPlusRaw from './models/byd-yuan-plus.json';
+import zeekr009Raw from './models/zeekr-009.json';
+import zeekr7xRaw from './models/zeekr-7x.json';
+import avatr11Raw from './models/avatr-11.json';
+import avatr12Raw from './models/avatr-12.json';
+import aitoM5Raw from './models/aito-m5.json';
+import aitoM7Raw from './models/aito-m7.json';
+import lynkCo01Raw from './models/lynk-co-01.json';
+import lynkCo09Raw from './models/lynk-co-09.json';
+import voyahPassionRaw from './models/voyah-passion.json';
+import rox01Raw from './models/rox-01.json';
 import type { CarModelData, RoadmapModel, SearchIndexItem } from '../types/car';
 
 export const ALL_MODELS: CarModelData[] = [
@@ -121,6 +181,66 @@ export const ALL_MODELS: CarModelData[] = [
   zeekrXRaw as CarModelData,
   voyahDreamRaw as CarModelData,
   hongqiHs5Raw as CarModelData,
+  havalH5Raw as CarModelData,
+  havalH6Raw as CarModelData,
+  havalH7Raw as CarModelData,
+  gwmPoerRaw as CarModelData,
+  gwmPoerKingkongRaw as CarModelData,
+  geelyAtlasProRaw as CarModelData,
+  geelyEx5Raw as CarModelData,
+  cheryTiggo7ProRaw as CarModelData,
+  cheryTiggo8ProRaw as CarModelData,
+  cheryTiggo8Raw as CarModelData,
+  cheryTiggo7lRaw as CarModelData,
+  exeedEsRaw as CarModelData,
+  exeedEtRaw as CarModelData,
+  changanCs55Raw as CarModelData,
+  changanCs75Raw as CarModelData,
+  changanCs85CoupeRaw as CarModelData,
+  changanCs95Raw as CarModelData,
+  changanHunterPlusRaw as CarModelData,
+  jetourX50Raw as CarModelData,
+  jetourX70Raw as CarModelData,
+  gacGs5Raw as CarModelData,
+  gacGn8Raw as CarModelData,
+  gacEmpowRaw as CarModelData,
+  wey05Raw as CarModelData,
+  wey07Raw as CarModelData,
+  wey80Raw as CarModelData,
+  hongqiH5Raw as CarModelData,
+  hongqiH9Raw as CarModelData,
+  hongqiHs3Raw as CarModelData,
+  hongqiEHs9Raw as CarModelData,
+  baicU5PlusRaw as CarModelData,
+  baicX35Raw as CarModelData,
+  baicX55Raw as CarModelData,
+  baicBj40Raw as CarModelData,
+  kaiyiE5Raw as CarModelData,
+  kaiyiX3Raw as CarModelData,
+  kaiyiX7KunlunRaw as CarModelData,
+  livanX3ProRaw as CarModelData,
+  livanX6ProRaw as CarModelData,
+  livanS6ProRaw as CarModelData,
+  dongfeng580Raw as CarModelData,
+  dongfengDf6Raw as CarModelData,
+  dongfengShineMaxRaw as CarModelData,
+  jacJs3Raw as CarModelData,
+  jacJs6Raw as CarModelData,
+  jacT8ProRaw as CarModelData,
+  bydSongPlusRaw as CarModelData,
+  bydHanRaw as CarModelData,
+  bydTangRaw as CarModelData,
+  bydYuanPlusRaw as CarModelData,
+  zeekr009Raw as CarModelData,
+  zeekr7xRaw as CarModelData,
+  avatr11Raw as CarModelData,
+  avatr12Raw as CarModelData,
+  aitoM5Raw as CarModelData,
+  aitoM7Raw as CarModelData,
+  lynkCo01Raw as CarModelData,
+  lynkCo09Raw as CarModelData,
+  voyahPassionRaw as CarModelData,
+  rox01Raw as CarModelData,
 ];
 
 export const MVP_ROADMAP: RoadmapModel[] = [
@@ -184,7 +304,71 @@ export const MVP_ROADMAP: RoadmapModel[] = [
   { brandSlug: 'zeekr', brandName: 'Zeekr', modelSlug: 'x', modelName: 'X', years: '2023–2026', rank: 58, ready: true },
   { brandSlug: 'voyah', brandName: 'Voyah', modelSlug: 'dream', modelName: 'Dream', years: '2023–2026', rank: 59, ready: true },
   { brandSlug: 'hongqi', brandName: 'Hongqi', modelSlug: 'hs5', modelName: 'HS5', years: '2023–2026', rank: 60, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'h5', modelName: 'H5', years: '2024–2026', rank: 61, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'h6', modelName: 'H6', years: '2021–2026', rank: 62, ready: true },
+  { brandSlug: 'haval', brandName: 'Haval', modelSlug: 'h7', modelName: 'H7', years: '2024–2026', rank: 63, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'poer', modelName: 'Poer', years: '2021–2026', rank: 64, ready: true },
+  { brandSlug: 'gwm', brandName: 'GWM', modelSlug: 'poer-kingkong', modelName: 'Poer KingKong', years: '2023–2026', rank: 65, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'atlas-pro', modelName: 'Atlas Pro', years: '2021–2025', rank: 66, ready: true },
+  { brandSlug: 'geely', brandName: 'Geely', modelSlug: 'ex5', modelName: 'EX5', years: '2025–2026', rank: 67, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7-pro', modelName: 'Tiggo 7 Pro', years: '2020–2024', rank: 68, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-8-pro', modelName: 'Tiggo 8 Pro', years: '2021–2024', rank: 69, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-8', modelName: 'Tiggo 8', years: '2020–2024', rank: 70, ready: true },
+  { brandSlug: 'chery', brandName: 'Chery', modelSlug: 'tiggo-7l', modelName: 'Tiggo 7L', years: '2025–2026', rank: 71, ready: true },
+  { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'es', modelName: 'Exlantix ES', years: '2025–2026', rank: 72, ready: true },
+  { brandSlug: 'exeed', brandName: 'Exeed', modelSlug: 'et', modelName: 'Exlantix ET', years: '2025–2026', rank: 73, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs55', modelName: 'CS55', years: '2019–2023', rank: 74, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs75', modelName: 'CS75', years: '2018–2023', rank: 75, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs85-coupe', modelName: 'CS85 Coupe', years: '2023–2026', rank: 76, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'cs95', modelName: 'CS95', years: '2023–2026', rank: 77, ready: true },
+  { brandSlug: 'changan', brandName: 'Changan', modelSlug: 'hunter-plus', modelName: 'Hunter Plus', years: '2023–2026', rank: 78, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'x50', modelName: 'X50', years: '2024–2026', rank: 79, ready: true },
+  { brandSlug: 'jetour', brandName: 'Jetour', modelSlug: 'x70', modelName: 'X70', years: '2023–2026', rank: 80, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'gs5', modelName: 'GS5', years: '2020–2024', rank: 81, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'gn8', modelName: 'GN8', years: '2020–2024', rank: 82, ready: true },
+  { brandSlug: 'gac', brandName: 'GAC', modelSlug: 'empow', modelName: 'Empow', years: '2025–2026', rank: 83, ready: true },
+  { brandSlug: 'wey', brandName: 'Wey', modelSlug: '05', modelName: '05', years: '2024–2026', rank: 84, ready: true },
+  { brandSlug: 'wey', brandName: 'Wey', modelSlug: '07', modelName: '07', years: '2024–2026', rank: 85, ready: true },
+  { brandSlug: 'wey', brandName: 'Wey', modelSlug: '80', modelName: '80', years: '2025–2026', rank: 86, ready: true },
+  { brandSlug: 'hongqi', brandName: 'Hongqi', modelSlug: 'h5', modelName: 'H5', years: '2023–2026', rank: 87, ready: true },
+  { brandSlug: 'hongqi', brandName: 'Hongqi', modelSlug: 'h9', modelName: 'H9', years: '2022–2026', rank: 88, ready: true },
+  { brandSlug: 'hongqi', brandName: 'Hongqi', modelSlug: 'hs3', modelName: 'HS3', years: '2024–2026', rank: 89, ready: true },
+  { brandSlug: 'hongqi', brandName: 'Hongqi', modelSlug: 'e-hs9', modelName: 'E-HS9', years: '2022–2026', rank: 90, ready: true },
+  { brandSlug: 'baic', brandName: 'BAIC', modelSlug: 'u5-plus', modelName: 'U5 Plus', years: '2023–2026', rank: 91, ready: true },
+  { brandSlug: 'baic', brandName: 'BAIC', modelSlug: 'x35', modelName: 'X35', years: '2023–2026', rank: 92, ready: true },
+  { brandSlug: 'baic', brandName: 'BAIC', modelSlug: 'x55', modelName: 'X55', years: '2023–2026', rank: 93, ready: true },
+  { brandSlug: 'baic', brandName: 'BAIC', modelSlug: 'bj40', modelName: 'BJ40', years: '2023–2026', rank: 94, ready: true },
+  { brandSlug: 'kaiyi', brandName: 'Kaiyi', modelSlug: 'e5', modelName: 'E5', years: '2023–2026', rank: 95, ready: true },
+  { brandSlug: 'kaiyi', brandName: 'Kaiyi', modelSlug: 'x3', modelName: 'X3', years: '2023–2026', rank: 96, ready: true },
+  { brandSlug: 'kaiyi', brandName: 'Kaiyi', modelSlug: 'x7-kunlun', modelName: 'X7 Kunlun', years: '2024–2026', rank: 97, ready: true },
+  { brandSlug: 'livan', brandName: 'Livan', modelSlug: 'x3-pro', modelName: 'X3 Pro', years: '2023–2026', rank: 98, ready: true },
+  { brandSlug: 'livan', brandName: 'Livan', modelSlug: 'x6-pro', modelName: 'X6 Pro', years: '2023–2026', rank: 99, ready: true },
+  { brandSlug: 'livan', brandName: 'Livan', modelSlug: 's6-pro', modelName: 'S6 Pro', years: '2023–2026', rank: 100, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: '580', modelName: '580', years: '2019–2024', rank: 101, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'df6', modelName: 'DF6', years: '2022–2026', rank: 102, ready: true },
+  { brandSlug: 'dongfeng', brandName: 'Dongfeng', modelSlug: 'shine-max', modelName: 'Shine Max', years: '2023–2026', rank: 103, ready: true },
+  { brandSlug: 'jac', brandName: 'JAC', modelSlug: 'js3', modelName: 'JS3', years: '2023–2026', rank: 104, ready: true },
+  { brandSlug: 'jac', brandName: 'JAC', modelSlug: 'js6', modelName: 'JS6', years: '2022–2026', rank: 105, ready: true },
+  { brandSlug: 'jac', brandName: 'JAC', modelSlug: 't8-pro', modelName: 'T8 Pro', years: '2023–2026', rank: 106, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'song-plus', modelName: 'Song Plus', years: '2022–2026', rank: 107, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'han', modelName: 'Han', years: '2022–2026', rank: 108, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'tang', modelName: 'Tang', years: '2022–2026', rank: 109, ready: true },
+  { brandSlug: 'byd', brandName: 'BYD', modelSlug: 'yuan-plus', modelName: 'Yuan Plus', years: '2022–2026', rank: 110, ready: true },
+  { brandSlug: 'zeekr', brandName: 'Zeekr', modelSlug: '009', modelName: '009', years: '2023–2026', rank: 111, ready: true },
+  { brandSlug: 'zeekr', brandName: 'Zeekr', modelSlug: '7x', modelName: '7X', years: '2024–2026', rank: 112, ready: true },
+  { brandSlug: 'avatr', brandName: 'Avatr', modelSlug: '11', modelName: '11', years: '2023–2026', rank: 113, ready: true },
+  { brandSlug: 'avatr', brandName: 'Avatr', modelSlug: '12', modelName: '12', years: '2024–2026', rank: 114, ready: true },
+  { brandSlug: 'aito', brandName: 'Aito', modelSlug: 'm5', modelName: 'M5', years: '2022–2026', rank: 115, ready: true },
+  { brandSlug: 'aito', brandName: 'Aito', modelSlug: 'm7', modelName: 'M7', years: '2023–2026', rank: 116, ready: true },
+  { brandSlug: 'lynk-co', brandName: 'Lynk & Co', modelSlug: '01', modelName: '01', years: '2021–2026', rank: 117, ready: true },
+  { brandSlug: 'lynk-co', brandName: 'Lynk & Co', modelSlug: '09', modelName: '09', years: '2022–2026', rank: 118, ready: true },
+  { brandSlug: 'voyah', brandName: 'Voyah', modelSlug: 'passion', modelName: 'Passion', years: '2023–2026', rank: 119, ready: true },
+  { brandSlug: 'rox', brandName: 'Rox', modelSlug: '01', modelName: '01', years: '2024–2026', rank: 120, ready: true },
 ];
+
+export function getModelsByBrand(brandSlug: string): CarModelData[] {
+  return ALL_MODELS.filter((m) => m.brand.slug === brandSlug);
+}
 
 export function getModelBySlugs(brandSlug: string, modelSlug: string): CarModelData | undefined {
   return ALL_MODELS.find((m) => m.brand.slug === brandSlug && m.slug === modelSlug);

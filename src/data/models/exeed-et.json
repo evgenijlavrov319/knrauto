@@ -1,0 +1,1122 @@
+{
+  "id": "exeed-et",
+  "brand": {
+    "slug": "exeed",
+    "name": "Exeed",
+    "nameRu": "Эксид",
+    "country": "Китай"
+  },
+  "slug": "et",
+  "name": "Exlantix ET",
+  "nameRu": "Экслэнтикс ЕТ",
+  "generation": "I поколение",
+  "years": "2025–2026",
+  "bodyType": "Премиальный кроссовер (EREV)",
+  "popularityRank": 73,
+  "updatedAt": "2026-12-31",
+  "summary": "Премиальный последовательный гибрид Exlantix ET: запас хода 1 180 км, два электромотора (469 л.с. пик), генератор 1.5T.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 175,
+  "tankVolumeL": 67,
+  "techSpecs": [
+    {
+      "label": "Силовая установка",
+      "value": "SQRH4J15 + 2xEV (469 л.с. пик)"
+    },
+    {
+      "label": "Налог (ЭПТС)",
+      "value": "~218 л.с. (30-мин. мощность)"
+    },
+    {
+      "label": "Масло генератора",
+      "value": "0W-20 API SP (4.2 л)"
+    },
+    {
+      "label": "Масло редукторов",
+      "value": "EV Reducer Oil"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "130–140 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "5×108, ЦО 60.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "255/50 R20 · 265/45 R21"
+    },
+    {
+      "label": "АКБ (12В)",
+      "value": "70 А·ч (AGM) (Европейский L3 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "175 мм"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Гайка M14×1.5 (ключ 21)",
+    "wheelTorqueNm": "130–140 Н·м",
+    "tirePressureBar": "2.5–2.7 бар (холодные шины)",
+    "spareWheel": "Отсутствует (ремкомплект)",
+    "sizes": [
+      {
+        "rim": "8.5J × R20",
+        "tire": "255/50 R20",
+        "width": "8.5J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      },
+      {
+        "rim": "9.0J × R21",
+        "tire": "265/45 R21",
+        "width": "9.0J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3 AGM)",
+      "capacityAh": "70 А·ч (AGM)",
+      "ccaA": "720–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 AGM",
+      "notes": "Обязательна технология AGM для стабильного питания электроники и Start-Stop.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 70 А·ч 760A (L3)",
+          "sku": "EK700",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 70 А·ч 760A",
+          "sku": "570901076",
+          "approxPriceRub": 19500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "EFB 70 А·ч 660A (L3)",
+          "sku": "L3.70.066.A",
+          "approxPriceRub": 10800
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "ДХО",
+        "type": "LED",
+        "note": "Замена целиком"
+      },
+      {
+        "position": "Задний фонарь",
+        "type": "LED-монобровь",
+        "note": "Замена секции целиком"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Exeed Exlantix ET (2025–2026): ТО, расходники, масла, шины и налог",
+      "description": "Справочник владельца Exeed Exlantix ET (469 л.с. / ЭПТС ~218 л.с.): регламент ТО, жидкости, фильтры, шины 5×108, предохранители 12В и транспортный налог."
+    },
+    "to": {
+      "title": "Регламент ТО Exeed Exlantix ET (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Эксид Экслэнтикс ЕТ до 100 000 км: фильтры, тормоза, электроредукторы и антифриз ВВБ."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Exeed Exlantix ET: фильтры, колодки, щётки, АКБ",
+      "description": "OEM-артикулы и аналоги на Exeed Exlantix ET с поиском на Ozon, Яндекс Маркете и Autodoc."
+    },
+    "maslo": {
+      "title": "Жидкости Exeed Exlantix ET: масло редукторов EV, антифриз ВВБ, DOT-4 LV",
+      "description": "Объёмы и допуски жидкостей Эксид Экслэнтикс ЕТ."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Exeed Exlantix ET: интерактивная SVG-схема блоков (12В)",
+      "description": "Схема предохранителей 12В Exeed Exlantix ET с живым поиском по потребителю."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки Exeed Exlantix ET",
+      "description": "Частые коды ошибок и особенности эксплуатации Exeed Exlantix ET в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×108, ЦО 60.1 мм), давление и АКБ Exeed Exlantix ET",
+      "description": "Размеры шин 255/50 R20, 265/45 R21, шинный калькулятор и 12В АКБ AGM для Exeed Exlantix ET."
+    }
+  },
+  "engines": [
+    {
+      "id": "erev-et",
+      "code": "SQRH4J15 + 2xEV",
+      "name": "EREV AWD (469 л.с. пик / ~218 л.с. ЭПТС)",
+      "displacement": "1.5 л (генератор)",
+      "fuel": "Гибрид",
+      "powerHp": 469,
+      "torqueNm": 634,
+      "drive": "4WD",
+      "transmission": "Два электроредуктора",
+      "oilVolumeL": 4.2,
+      "powertrainType": "hybrid",
+      "taxPowerHp": 218,
+      "taxNotes": "Последовательный гибрид (EREV): проверяйте графу мощности в ЭПТС."
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла генератора и осмотр подвески.",
+      "estimatedDealerWorkRub": 4600,
+      "estimatedIndependentWorkRub": 2300,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Масло генератора и фильтры.",
+      "estimatedDealerWorkRub": 9200,
+      "estimatedIndependentWorkRub": 4600,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (тормоза + фильтры)",
+      "description": "Чистка и смазка суппортов из-за рекуперации.",
+      "estimatedDealerWorkRub": 11500,
+      "estimatedIndependentWorkRub": 5750,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Смазка направляющих суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (тормозная DOT-4 LV)",
+      "description": "Замена тормозной жидкости.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (редукторы EV)",
+      "description": "Замена масла в электроредукторах.",
+      "estimatedDealerWorkRub": 20240,
+      "estimatedIndependentWorkRub": 10120,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в электроредукторах",
+          "action": "replace",
+          "fluidId": "reducer-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (диагностика 12В АКБ)",
+      "description": "Проверка 12В АКБ AGM и подвески.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка 12В АКБ AGM",
+          "action": "check",
+          "consumableId": "battery-12v-agm"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз ВВБ и тормозная)",
+      "description": "Замена охлаждающей и тормозной жидкостей.",
+      "estimatedDealerWorkRub": 27600,
+      "estimatedIndependentWorkRub": 13800,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Охлаждающая жидкость",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (тормозные диски)",
+      "description": "Оценка коррозии и остатка дисков.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (редукторы и SOH ВВБ)",
+      "description": "Повторная замена масла в редукторах и тест деградации ВВБ.",
+      "estimatedDealerWorkRub": 23000,
+      "estimatedIndependentWorkRub": 11500,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в электроредукторах",
+          "action": "replace",
+          "fluidId": "reducer-oil"
+        },
+        {
+          "name": "Тест SOH батареи",
+          "action": "check"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (тормозная жидкость)",
+      "description": "Замена тормозной жидкости.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Проверка изоляции ВВБ и подвески.",
+      "estimatedDealerWorkRub": 22080,
+      "estimatedIndependentWorkRub": 11040,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тест изоляции ВВ-системы",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (SQRH4J15 + 2xEV)",
+      "oemNumber": "EXEED-1012010",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 1350,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 610/3",
+          "tier": "premium",
+          "approxPriceRub": 820
+        },
+        {
+          "brand": "MAHLE / Knecht",
+          "partNumber": "OC 196",
+          "tier": "premium",
+          "approxPriceRub": 760
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр ДВС",
+      "oemNumber": "EXEED-1109101",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 1750,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95125",
+          "tier": "optimal",
+          "approxPriceRub": 860
+        },
+        {
+          "brand": "SAT",
+          "partNumber": "ST-AF-EVR",
+          "tier": "budget",
+          "approxPriceRub": 660
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "EXEED-3707110",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 6400,
+      "unit": "компл. 4 шт.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 5400
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2550
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный HEPA)",
+      "oemNumber": "EXEED-8107001",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 2150,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF001LIX",
+          "tier": "optimal",
+          "approxPriceRub": 1150
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9996C",
+          "tier": "budget",
+          "approxPriceRub": 790
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "EXEED-3501080",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 9200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4491",
+          "tier": "optimal",
+          "approxPriceRub": 4650
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN0792",
+          "tier": "premium",
+          "approxPriceRub": 6500
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "EXEED-3502080",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 6800,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 70000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4492",
+          "tier": "optimal",
+          "approxPriceRub": 3750
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN0793",
+          "tier": "premium",
+          "approxPriceRub": 4950
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (650 / 450 мм)",
+      "oemNumber": "EXEED-5205120",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 3100,
+      "unit": "пара",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 864 S",
+          "tier": "premium",
+          "approxPriceRub": 2550
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF650 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1200
+        }
+      ]
+    },
+    {
+      "id": "battery-12v-agm",
+      "category": "Электрика и АКБ",
+      "name": "Сервисный аккумулятор 12В (70 А·ч (AGM))",
+      "oemNumber": "3703010-L3AGM",
+      "oemBrand": "Exeed",
+      "approxOemPriceRub": 22500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK700",
+          "tier": "optimal",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "570901076",
+          "tier": "premium",
+          "approxPriceRub": 19500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (генератор SQRH4J15 + 2xEV)",
+      "viscosity": "0W-20",
+      "specifications": [
+        "API SP",
+        "ACEA C5"
+      ],
+      "volumeL": "4.2 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "approxPriceRub": 4600,
+      "recommendedBrands": [
+        "ZIC Zero 20 0W-20",
+        "LUKOIL Genesis Armortech JP 0W-20"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "Zero 20 0W-20 (4 л)",
+          "sku": "162675",
+          "approxPriceRub": 4450
+        }
+      ]
+    },
+    {
+      "id": "reducer-oil",
+      "system": "Полный привод",
+      "name": "Масло в электроредукторах (EV)",
+      "viscosity": "EV Reducer Oil",
+      "specifications": [
+        "Castrol ON EV / BOT 351 аналоги"
+      ],
+      "volumeL": "1.1–1.4 л на редуктор",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "Castrol ON EV",
+        "Ravenol EV / ATF ULV"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "EV / ATF (1 л)",
+          "sku": "1211145-001",
+          "approxPriceRub": 2450
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (ДВС + ВВБ)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "Low-Conductivity EV Coolant"
+      ],
+      "volumeL": "10–13 л",
+      "intervalKm": 60000,
+      "intervalMonths": 60,
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "approxPriceRub": 5600,
+      "recommendedBrands": [
+        "Coolstream EV Low Conductivity"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "EV Low Conductivity (5 кг)",
+          "sku": "CS-010205",
+          "approxPriceRub": 3450
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "erev-et"
+      ],
+      "approxPriceRub": 1250,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей 12В",
+      "location": "Слева под приборной панелью",
+      "accessTip": "Обслуживайте только 12В цепи! Высоковольтные кабели трогать запрещено.",
+      "imageNote": "Цепи комфорта и экранов.",
+      "fuses": [
+        {
+          "slot": "F02",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F05",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Розетка 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB и беспроводная зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F12",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев и массаж сидений",
+          "symptom": "Не работают сиденья"
+        },
+        {
+          "slot": "F16",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Экраны мультимедиа",
+          "symptom": "Чёрные экраны"
+        },
+        {
+          "slot": "F20",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F24",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Камеры 360° и лидар",
+          "symptom": "Ошибка ассистентов"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Передний блок предохранителей 12В",
+      "location": "Под кожухом рядом с 12В АКБ",
+      "accessTip": "Высоковольтный контур обслуживают только сертифицированные сервисы EV!",
+      "imageNote": "Только 12В цепи.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Вентилятор радиатора / теплового насоса",
+          "symptom": "Ошибка охлаждения ВВБ"
+        },
+        {
+          "slot": "EF05",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Компрессор пневмоподвески (при наличии)",
+          "symptom": "Ошибка пневмы"
+        },
+        {
+          "slot": "EF12",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос генератора",
+          "symptom": "Не запускается ДВС"
+        },
+        {
+          "slot": "EF18",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев заднего стекла и зеркал",
+          "symptom": "Не греет стекло"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Гидроблок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Главное реле 12В",
+          "symptom": "Авто не просыпается"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания генератора",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация ДВС"
+      ],
+      "causes": [
+        "Свечи, катушки"
+      ],
+      "solutions": [
+        "Заправка АИ-95, свечи"
+      ]
+    },
+    {
+      "code": "P0562",
+      "title": "Низкое напряжение 12В",
+      "system": "CAN-шина / электрика",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Гирлянда ошибок"
+      ],
+      "causes": [
+        "Разряд 12В АКБ"
+      ],
+      "solutions": [
+        "Зарядка / замена 12В АКБ"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Ошибки ABS/ESP"
+      ],
+      "causes": [
+        "Грязь / обрыв"
+      ],
+      "solutions": [
+        "Очистка / замена датчика"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с блоком привода",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Ограничение движения"
+      ],
+      "causes": [
+        "Просадка 12В АКБ"
+      ],
+      "solutions": [
+        "Проверка 12В питания"
+      ]
+    },
+    {
+      "code": "U0121",
+      "title": "Потеря связи с ABS/ESP",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Ограничение скорости"
+      ],
+      "causes": [
+        "EF25 / слабый заряд 12В"
+      ],
+      "solutions": [
+        "Проверить EF25"
+      ]
+    },
+    {
+      "code": "B1400",
+      "title": "Сбой пневмоподвески (при наличии)",
+      "system": "Подвеска / пневма",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Не меняется клиренс"
+      ],
+      "causes": [
+        "Влага в осушителе"
+      ],
+      "solutions": [
+        "Отогрев и просушка"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "handles-ice",
+      "title": "Примерзание выдвижных ручек зимой",
+      "mileageRange": "Зимой",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Обледенение механизма после мойки.",
+      "fix": "Продувка и силикон.",
+      "approxCostRub": "0–500 ₽"
+    },
+    {
+      "id": "rust-brakes",
+      "title": "Коррозия тормозных дисков из-за рекуперации",
+      "mileageRange": "Любой пробег",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Тормоза редко работают в городе.",
+      "fix": "Профилактическое торможение и смазка суппортов.",
+      "approxCostRub": "0–3 500 ₽"
+    },
+    {
+      "id": "tax-epts",
+      "title": "Разная 30-минутная мощность в ЭПТС",
+      "mileageRange": "При покупке",
+      "frequency": "Частая",
+      "system": "Документы",
+      "description": "Зависит от партии и СБКТС.",
+      "fix": "Проверять ЭПТС до покупки.",
+      "approxCostRub": "0 ₽"
+    },
+    {
+      "id": "charge-adapter",
+      "title": "Зарядка в РФ через порт GB/T",
+      "mileageRange": "Постоянно",
+      "frequency": "Частая",
+      "system": "Зарядка",
+      "description": "Нужен переходник для станций CCS2 / Type 2.",
+      "fix": "Сертифицированный адаптер.",
+      "approxCostRub": "18 000–55 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько л.с. в ЭПТС у Exeed Exlantix ET для налога?",
+      "answer": "Пиковая мощность — 469 л.с., в ЭПТС обычно указывается 30-минутная мощность (~218 л.с.). Расчёт — на knrauto.ru/tools/transportnyj-nalog/."
+    },
+    {
+      "question": "Как обслуживать Exeed Exlantix ET?",
+      "answer": "Масло генератора SQRH4J15 + 2xEV раз в 10 тыс. км пробега ДВС, масло редукторов раз в 40 тыс. км."
+    },
+    {
+      "question": "Какое масло заливать в электроредукторы Эксид Экслэнтикс ЕТ?",
+      "answer": "Диэлектрическую маловязкую жидкость EV Reducer Oil."
+    },
+    {
+      "question": "Какая разболтовка и размеры шин на Exeed Exlantix ET?",
+      "answer": "5×108, ЦО 60.1 мм, вылет ET45, момент 130–140 Н·м. Размеры: 255/50 R20, 265/45 R21."
+    },
+    {
+      "question": "Какой 12В аккумулятор подходит для Exeed Exlantix ET?",
+      "answer": "70 А·ч (AGM), Европейский L3 AGM (278 × 175 × 190 мм (L3 AGM)), обратная полярность."
+    },
+    {
+      "question": "Какой клиренс у Exeed Exlantix ET?",
+      "answer": "175 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на Exeed Exlantix ET?",
+      "answer": "В профильном сервисе с аналогами — около 11 500–15 000 ₽."
+    }
+  ]
+}

@@ -1,0 +1,1180 @@
+{
+  "id": "chery-tiggo-8",
+  "brand": {
+    "slug": "chery",
+    "name": "Chery",
+    "nameRu": "Чери",
+    "country": "Китай"
+  },
+  "slug": "tiggo-8",
+  "name": "Tiggo 8",
+  "nameRu": "Тигго 8",
+  "generation": "I поколение (рестайлинг)",
+  "years": "2020–2024",
+  "bodyType": "7-местный кроссовер",
+  "popularityRank": 70,
+  "updatedAt": "2026-12-31",
+  "summary": "Доступный 7-местный кроссовер с неприхотливым 1.5T SQRE4T15C (147 л.с.) и сухим роботом 6DCT (или 2.0T CVT).",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 190,
+  "tankVolumeL": 51,
+  "techSpecs": [
+    {
+      "label": "Двигатель",
+      "value": "SQRE4T15C (147 л.с.)"
+    },
+    {
+      "label": "Коробка передач",
+      "value": "6DCT"
+    },
+    {
+      "label": "Масло ДВС",
+      "value": "5W-30 (4.7 л)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "110–120 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "5×108, ЦО 60.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "235/55 R18"
+    },
+    {
+      "label": "Щётки (перед.)",
+      "value": "600 / 450 мм"
+    },
+    {
+      "label": "АКБ",
+      "value": "60–65 А·ч (Европейский L2)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "190 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "51 л (Бензин АИ-92/95)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Болт/гайка M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "110–120 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Докатка",
+    "sizes": [
+      {
+        "rim": "7.0J × R18",
+        "tire": "235/55 R18",
+        "width": "7.0J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "242 × 175 × 190 мм (L2)",
+      "capacityAh": "60–65 А·ч",
+      "ccaA": "540–650 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L2",
+      "notes": "Для зимней эксплуатации и автозапуска рекомендуется EFB 63–65 А·ч.",
+      "analogs": [
+        {
+          "brand": "Mutlu",
+          "model": "EFB 63 А·ч 600A (L2)",
+          "sku": "L2.63.060.A",
+          "approxPriceRub": 9200
+        },
+        {
+          "brand": "Topla",
+          "model": "EFB Stop&Go 65 А·ч 650A",
+          "sku": "118066",
+          "approxPriceRub": 10500
+        },
+        {
+          "brand": "Tyumen Battery",
+          "model": "Premium 64 А·ч 620A",
+          "sku": "6CT-64L",
+          "approxPriceRub": 6800
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "Задний ход",
+        "type": "LED / W16W",
+        "note": "Зависит от комплектации"
+      },
+      {
+        "position": "Подсветка номера",
+        "type": "LED",
+        "note": "Штатная светодиодная"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Chery Tiggo 8 (2020–2024): ТО, расходники, масла, шины, предохранители и ошибки",
+      "description": "Справочник владельца Chery Tiggo 8 (SQRE4T15C, 6DCT): регламент ТО-0–ТО-10, артикулы и аналоги, масло 5W-30, шины 5×108, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО Chery Tiggo 8 (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Чери Тигго 8 до 100 000 км: замена масла в SQRE4T15C, КПП, фильтры, тормозная жидкость и антифриз."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Chery Tiggo 8: фильтры, колодки, свечи, щётки, АКБ",
+      "description": "OEM-артикулы и проверенные аналоги на Chery Tiggo 8 с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в Chery Tiggo 8: SQRE4T15C (4.7 л), КПП, антифриз",
+      "description": "Допуски и объёмы жидкостей Чери Тигго 8: моторное 5W-30, масло в 6DCT, антифриз, тормозная DOT-4."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Chery Tiggo 8: интерактивная SVG-схема блоков",
+      "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков Chery Tiggo 8 с живым поиском."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки Chery Tiggo 8",
+      "description": "Частые коды ошибок и особенности эксплуатации Chery Tiggo 8 в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×108, ЦО 60.1 мм), давление и АКБ Chery Tiggo 8",
+      "description": "Размеры шин 235/55 R18, момент затяжки 110–120 Н·м, подбор АКБ и шинный калькулятор для Chery Tiggo 8."
+    }
+  },
+  "engines": [
+    {
+      "id": "sqre4t15c",
+      "code": "SQRE4T15C",
+      "name": "1.5T (147 л.с.)",
+      "displacement": "1.5 л",
+      "fuel": "Бензин АИ-92/95",
+      "powerHp": 147,
+      "torqueNm": 210,
+      "drive": "2WD",
+      "transmission": "6DCT",
+      "oilVolumeL": 4.7
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после обкатки и осмотр ходовой.",
+      "estimatedDealerWorkRub": 3750,
+      "estimatedIndependentWorkRub": 1875,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Плановая замена масла и фильтров.",
+      "estimatedDealerWorkRub": 7500,
+      "estimatedIndependentWorkRub": 3750,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка воздушного фильтра",
+          "action": "check",
+          "consumableId": "air-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (воздушный фильтр + суппорты)",
+      "description": "Замена воздушного фильтра и профилактика направляющих суппортов.",
+      "estimatedDealerWorkRub": 9150,
+      "estimatedIndependentWorkRub": 4575,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр ДВС",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Чистка и смазка суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости DOT-4 LV.",
+      "estimatedDealerWorkRub": 12375,
+      "estimatedIndependentWorkRub": 6188,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "ТО-40 (обслуживание КПП)",
+      "description": "Профилактическая замена масла в КПП.",
+      "estimatedDealerWorkRub": 13875,
+      "estimatedIndependentWorkRub": 6938,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в робот 7DCT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + ходовая)",
+      "description": "Осмотр колодок, дисков и подвески.",
+      "estimatedDealerWorkRub": 9600,
+      "estimatedIndependentWorkRub": 4800,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Осмотр тормозов",
+          "action": "check",
+          "consumableId": "front-pads"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз, свечи, тормозная)",
+      "description": "Комплексное обновление технических жидкостей.",
+      "estimatedDealerWorkRub": 22500,
+      "estimatedIndependentWorkRub": 11250,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Антифриз",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + подвеска)",
+      "description": "Диагностика сайлентблоков и рулевой рейки.",
+      "estimatedDealerWorkRub": 9750,
+      "estimatedIndependentWorkRub": 4875,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "ТО-80 (повторное ТО КПП)",
+      "description": "Повторное обновление масел трансмиссии.",
+      "estimatedDealerWorkRub": 16500,
+      "estimatedIndependentWorkRub": 8250,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в робот 7DCT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости.",
+      "estimatedDealerWorkRub": 13125,
+      "estimatedIndependentWorkRub": 6563,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Диагностика ГРМ, мойка радиаторов и проверка ходовой.",
+      "estimatedDealerWorkRub": 18000,
+      "estimatedIndependentWorkRub": 9000,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика ГРМ, радиаторов и ходовой",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (SQRE4T15C)",
+      "oemNumber": "F4J16-1012030",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 1050,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 712/94",
+          "tier": "premium",
+          "approxPriceRub": 820,
+          "notes": "Сверяйте резьбу по VIN"
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-1197",
+          "tier": "optimal",
+          "approxPriceRub": 480
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "151000149AA",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 1300,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95114",
+          "tier": "optimal",
+          "approxPriceRub": 680
+        },
+        {
+          "brand": "Nordfil",
+          "partNumber": "AN1241",
+          "tier": "budget",
+          "approxPriceRub": 540
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "301001157AA",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 1200,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF003CHR",
+          "tier": "optimal",
+          "approxPriceRub": 740
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9991C",
+          "tier": "budget",
+          "approxPriceRub": 520
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "204000516AA",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 5400,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 35000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4258",
+          "tier": "optimal",
+          "approxPriceRub": 2950
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN28014",
+          "tier": "premium",
+          "approxPriceRub": 4200
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "204000518AA",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 4200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 50000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4259",
+          "tier": "optimal",
+          "approxPriceRub": 2450
+        },
+        {
+          "brand": "Marshall",
+          "partNumber": "M2623820",
+          "tier": "budget",
+          "approxPriceRub": 1850
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "F4J16-3707010",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 5100,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 30000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 4850
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2250
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 / 450 мм)",
+      "oemNumber": "605000017AA",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 2500,
+      "unit": "пара",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 863 S",
+          "tier": "premium",
+          "approxPriceRub": 2200
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF600 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1050
+        }
+      ]
+    },
+    {
+      "id": "battery-oem",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор 12В (60–65 А·ч, Европейский L2)",
+      "oemNumber": "3703010-L2",
+      "oemBrand": "Chery",
+      "approxOemPriceRub": 13500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Mutlu",
+          "partNumber": "L2.63.060.A",
+          "tier": "optimal",
+          "approxPriceRub": 9200
+        },
+        {
+          "brand": "Topla",
+          "partNumber": "118066",
+          "tier": "premium",
+          "approxPriceRub": 10500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (SQRE4T15C)",
+      "viscosity": "5W-30",
+      "specifications": [
+        "API SN / SP",
+        "ACEA A5/B5 / A3/B4"
+      ],
+      "volumeL": "4.7 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "sqre4t15c"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "LUKOIL Genesis Armortech 5W-30",
+        "ZIC X9 FE 5W-30"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "LUKOIL",
+          "name": "Genesis Armortech FD 5W-30 (4 л)",
+          "sku": "3149878",
+          "approxPriceRub": 3650
+        }
+      ],
+      "notes": "Для городских пробок и турбомоторов в РФ рекомендуем сокращать интервал до 7 500–8 000 км."
+    },
+    {
+      "id": "trans-oil",
+      "system": "Коробка передач",
+      "name": "Масло в робот 7DCT",
+      "viscosity": "DCTF",
+      "specifications": [
+        "BOT 351 / FFL-7"
+      ],
+      "volumeL": "3.8–4.2 л",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "Ravenol DCT/DSG"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "DCT/DSG (4 л)",
+          "sku": "1212106-004",
+          "approxPriceRub": 6800
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (антифриз)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "OAT / G12+"
+      ],
+      "volumeL": "6.5–8.0 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 2400,
+      "recommendedBrands": [
+        "Coolstream Premium"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "Premium (5 кг)",
+          "sku": "CS-010102",
+          "approxPriceRub": 1950
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 1150,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную накладку.",
+      "imageNote": "Цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F04",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём диагностики OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Прикуриватель / розетка 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F11",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB-порты и зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F15",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Мультимедиа и приборка",
+          "symptom": "Чёрный экран ГУ"
+        },
+        {
+          "slot": "F19",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев сидений",
+          "symptom": "Не греют сиденья"
+        },
+        {
+          "slot": "F22",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F26",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Электробагажник / люк",
+          "symptom": "Не работает привод"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке рядом с АКБ",
+      "accessTip": "Нажмите боковые защёлки крышки и снимите её вверх.",
+      "imageNote": "Силовые цепи двигателя, охлаждения и ABS.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Электровентилятор радиатора",
+          "symptom": "Перегрев ДВС"
+        },
+        {
+          "slot": "EF06",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос",
+          "symptom": "Не запускается"
+        },
+        {
+          "slot": "EF10",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Катушки зажигания",
+          "symptom": "Троит / не заводится"
+        },
+        {
+          "slot": "EF14",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев лобового стекла",
+          "symptom": "Не греет лобовое"
+        },
+        {
+          "slot": "EF19",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев заднего стекла и зеркал",
+          "symptom": "Не работает цепь"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Гидроблок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Реле стартера",
+          "symptom": "Стартер молчит"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация, Check Engine"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "Замена свечей, качественное топливо"
+      ]
+    },
+    {
+      "code": "P0171",
+      "title": "Бедная топливная смесь",
+      "system": "Двигатель / топливная",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Повышенный расход"
+      ],
+      "causes": [
+        "Подсос воздуха"
+      ],
+      "solutions": [
+        "Проверка впуска"
+      ]
+    },
+    {
+      "code": "P0299",
+      "title": "Недодув турбины",
+      "system": "Двигатель / турбо",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Потеря тяги"
+      ],
+      "causes": [
+        "Патрубок интеркулера"
+      ],
+      "solutions": [
+        "Осмотр впуска"
+      ]
+    },
+    {
+      "code": "P0700",
+      "title": "Ошибка управления КПП (6DCT)",
+      "system": "КПП / трансмиссия",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Пинки, аварийный режим"
+      ],
+      "causes": [
+        "Перегрев / уровень масла"
+      ],
+      "solutions": [
+        "Диагностика TCU"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Горят ABS/ESP"
+      ],
+      "causes": [
+        "Грязь или обрыв"
+      ],
+      "solutions": [
+        "Очистка/замена датчика"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с ECM",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Не запускается"
+      ],
+      "causes": [
+        "Слабая АКБ"
+      ],
+      "solutions": [
+        "Проверка АКБ и массы"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "thin-paint",
+      "title": "Чувствительное ЛКП на кромке капота",
+      "mileageRange": "0–30 000 км",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Сколы при активной трассовой езде.",
+      "fix": "Оклейка зон риска полиуретаном.",
+      "approxCostRub": "18 000–35 000 ₽"
+    },
+    {
+      "id": "brakes-rust",
+      "title": "Закисание направляющих суппортов после зимы",
+      "mileageRange": "20 000–45 000 км",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Неравномерный износ колодок от реагентов.",
+      "fix": "Чистка и смазка направляющих на каждом ТО-2.",
+      "approxCostRub": "1 500–3 500 ₽"
+    },
+    {
+      "id": "arch-noise",
+      "title": "Умеренная шумоизоляция арок",
+      "mileageRange": "0 км",
+      "frequency": "Средняя",
+      "system": "Комфорт",
+      "description": "Слышен гул от колёс на трассе.",
+      "fix": "Дополнительная шумоизоляция подкрылков.",
+      "approxCostRub": "12 000–22 000 ₽"
+    },
+    {
+      "id": "multimedia-fw",
+      "title": "Подвисания мультимедиа в мороз",
+      "mileageRange": "Любой пробег",
+      "frequency": "Средняя",
+      "system": "Электроника",
+      "description": "Замедленный отклик до прогрева салона.",
+      "fix": "Обновление ПО у дилера.",
+      "approxCostRub": "0–2 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько масла нужно в двигатель Chery Tiggo 8?",
+      "answer": "В SQRE4T15C заливается 4.7 л масла 5W-30 (API SN / SP, ACEA A5/B5 / A3/B4)."
+    },
+    {
+      "question": "Какое топливо заливать в Чери Тигго 8?",
+      "answer": "Рекомендуется Бензин АИ-92/95 (бак 51 л)."
+    },
+    {
+      "question": "Какая разболтовка дисков и шины на Chery Tiggo 8?",
+      "answer": "5×108, ЦО 60.1 мм, вылет ET45, момент затяжки 110–120 Н·м. Размеры: 235/55 R18."
+    },
+    {
+      "question": "Когда менять масло в КПП (6DCT)?",
+      "answer": "Рекомендуется каждые 40000 км."
+    },
+    {
+      "question": "Какой аккумулятор подходит для Chery Tiggo 8?",
+      "answer": "Европейский L2 (242 × 175 × 190 мм (L2)), 60–65 А·ч, обратная полярность."
+    },
+    {
+      "question": "Какой клиренс у Chery Tiggo 8?",
+      "answer": "Заявленный дорожный просвет — 190 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на Chery Tiggo 8?",
+      "answer": "В профильном сервисе с аналогами — около 8 250–12 250 ₽."
+    }
+  ]
+}

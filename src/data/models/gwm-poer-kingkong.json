@@ -1,0 +1,1266 @@
+{
+  "id": "gwm-poer-kingkong",
+  "brand": {
+    "slug": "gwm",
+    "name": "GWM",
+    "nameRu": "Грейт Вол",
+    "country": "Китай"
+  },
+  "slug": "poer-kingkong",
+  "name": "Poer KingKong",
+  "nameRu": "Поэр КингКонг",
+  "generation": "I поколение",
+  "years": "2023–2026",
+  "bodyType": "Рамный пикап",
+  "popularityRank": 65,
+  "updatedAt": "2026-12-31",
+  "summary": "Утилитарный длиннобазный пикап GWM с бензиновым 2.0T (190 л.с.) или дизелем 2.0TD (150 л.с.) и 6-ступенчатой МКПП.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 200,
+  "tankVolumeL": 78,
+  "techSpecs": [
+    {
+      "label": "Двигатель",
+      "value": "GW4C20B (190 л.с.)"
+    },
+    {
+      "label": "Коробка передач",
+      "value": "6МКПП"
+    },
+    {
+      "label": "Масло ДВС",
+      "value": "5W-30 (5.2 л)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "130–140 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "6×139.7, ЦО 100.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "235/65 R17"
+    },
+    {
+      "label": "Щётки (перед.)",
+      "value": "600 / 450 мм"
+    },
+    {
+      "label": "АКБ",
+      "value": "80–85 А·ч (AGM) (Европейский L4 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "200 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "78 л (Бензин АИ-92/95)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "6×139.7",
+    "centerBoreMm": "100.1 мм",
+    "fasteners": "Гайка M14×1.5 (ключ 21)",
+    "wheelTorqueNm": "130–140 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Полноразмерное",
+    "sizes": [
+      {
+        "rim": "7.0J × R17",
+        "tire": "235/65 R17",
+        "width": "7.0J",
+        "offsetEt": "ET30",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "315 × 175 × 190 мм (L4 AGM)",
+      "capacityAh": "80–85 А·ч (AGM)",
+      "ccaA": "800–850 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L4 AGM",
+      "notes": "Усиленная AGM-батарея для рамных внедорожников, пикапов и дизелей.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 80 А·ч 800A (L4)",
+          "sku": "EK800",
+          "approxPriceRub": 19800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 80 А·ч 800A",
+          "sku": "580901080",
+          "approxPriceRub": 23500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "AGM 80 А·ч 800A (L4)",
+          "sku": "AGM.L4.80.080.A",
+          "approxPriceRub": 17500
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "Задний ход",
+        "type": "LED / W16W",
+        "note": "Зависит от комплектации"
+      },
+      {
+        "position": "Подсветка номера",
+        "type": "LED",
+        "note": "Штатная светодиодная"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "GWM Poer KingKong (2023–2026): ТО, расходники, масла, шины, предохранители и ошибки",
+      "description": "Справочник владельца GWM Poer KingKong (GW4C20B, 6МКПП): регламент ТО-0–ТО-10, артикулы и аналоги, масло 5W-30, шины 6×139.7, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО GWM Poer KingKong (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Грейт Вол Поэр КингКонг до 100 000 км: замена масла в GW4C20B, КПП, фильтры, тормозная жидкость и антифриз."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги GWM Poer KingKong: фильтры, колодки, свечи, щётки, АКБ",
+      "description": "OEM-артикулы и проверенные аналоги на GWM Poer KingKong с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в GWM Poer KingKong: GW4C20B (5.2 л), КПП, антифриз",
+      "description": "Допуски и объёмы жидкостей Грейт Вол Поэр КингКонг: моторное 5W-30, масло в 6МКПП, антифриз, тормозная DOT-4."
+    },
+    "predohraniteli": {
+      "title": "Предохранители GWM Poer KingKong: интерактивная SVG-схема блоков",
+      "description": "Расшифровка и схема предохранителей салонного и подкапотного блоков GWM Poer KingKong с живым поиском."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки GWM Poer KingKong",
+      "description": "Частые коды ошибок и особенности эксплуатации GWM Poer KingKong в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (6×139.7, ЦО 100.1 мм), давление и АКБ GWM Poer KingKong",
+      "description": "Размеры шин 235/65 R17, момент затяжки 130–140 Н·м, подбор АКБ и шинный калькулятор для GWM Poer KingKong."
+    }
+  },
+  "engines": [
+    {
+      "id": "gw4c20b",
+      "code": "GW4C20B",
+      "name": "2.0T бензин (190 л.с.)",
+      "displacement": "2.0 л",
+      "fuel": "Бензин АИ-92/95",
+      "powerHp": 190,
+      "torqueNm": 360,
+      "drive": "4WD",
+      "transmission": "6МКПП",
+      "oilVolumeL": 5.2
+    },
+    {
+      "id": "gw4d20m",
+      "code": "GW4D20M",
+      "name": "2.0TD дизель (150 л.с.)",
+      "displacement": "2.0 л",
+      "fuel": "Дизель",
+      "powerHp": 150,
+      "torqueNm": 400,
+      "drive": "4WD",
+      "transmission": "6МКПП",
+      "oilVolumeL": 5.5
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после обкатки и осмотр ходовой.",
+      "estimatedDealerWorkRub": 5250,
+      "estimatedIndependentWorkRub": 2625,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Плановая замена масла и фильтров.",
+      "estimatedDealerWorkRub": 10500,
+      "estimatedIndependentWorkRub": 5250,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка воздушного фильтра",
+          "action": "check",
+          "consumableId": "air-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (воздушный фильтр + суппорты)",
+      "description": "Замена воздушного фильтра и профилактика направляющих суппортов.",
+      "estimatedDealerWorkRub": 12810,
+      "estimatedIndependentWorkRub": 6405,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр ДВС",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Чистка и смазка суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости DOT-4 LV.",
+      "estimatedDealerWorkRub": 17325,
+      "estimatedIndependentWorkRub": 8663,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (КПП и 4WD)",
+      "description": "Замена масла в КПП, муфте/раздатке и редукторах.",
+      "estimatedDealerWorkRub": 22575,
+      "estimatedIndependentWorkRub": 11288,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в МКПП 6MT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + ходовая)",
+      "description": "Осмотр колодок, дисков и подвески.",
+      "estimatedDealerWorkRub": 13440,
+      "estimatedIndependentWorkRub": 6720,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Осмотр тормозов",
+          "action": "check",
+          "consumableId": "front-pads"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз, свечи, тормозная)",
+      "description": "Комплексное обновление технических жидкостей.",
+      "estimatedDealerWorkRub": 31500,
+      "estimatedIndependentWorkRub": 15750,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Антифриз",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + подвеска)",
+      "description": "Диагностика сайлентблоков и рулевой рейки.",
+      "estimatedDealerWorkRub": 13650,
+      "estimatedIndependentWorkRub": 6825,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (КПП и 4WD)",
+      "description": "Повторное обновление масел трансмиссии.",
+      "estimatedDealerWorkRub": 23100,
+      "estimatedIndependentWorkRub": 11550,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в МКПП 6MT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости.",
+      "estimatedDealerWorkRub": 18375,
+      "estimatedIndependentWorkRub": 9188,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Диагностика ГРМ, мойка радиаторов и проверка ходовой.",
+      "estimatedDealerWorkRub": 25200,
+      "estimatedIndependentWorkRub": 12600,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика ГРМ, радиаторов и ходовой",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (GW4C20B)",
+      "oemNumber": "1017100XEC01",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 1050,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 712/94",
+          "tier": "premium",
+          "approxPriceRub": 820,
+          "notes": "Сверяйте резьбу по VIN"
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-1197",
+          "tier": "optimal",
+          "approxPriceRub": 480
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "1109110XKW09A",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 1300,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95114",
+          "tier": "optimal",
+          "approxPriceRub": 680
+        },
+        {
+          "brand": "Nordfil",
+          "partNumber": "AN1241",
+          "tier": "budget",
+          "approxPriceRub": 540
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "8104300XKV08A",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 1200,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF003CHR",
+          "tier": "optimal",
+          "approxPriceRub": 740
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9991C",
+          "tier": "budget",
+          "approxPriceRub": 520
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "3501110XKW09A",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 8600,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 35000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4258",
+          "tier": "optimal",
+          "approxPriceRub": 4350
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN28014",
+          "tier": "premium",
+          "approxPriceRub": 6200
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "3502110XKW09A",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 6400,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 50000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4259",
+          "tier": "optimal",
+          "approxPriceRub": 3450
+        },
+        {
+          "brand": "Marshall",
+          "partNumber": "M2623820",
+          "tier": "budget",
+          "approxPriceRub": 1850
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "3707100-EG01",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 5100,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 30000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 4850
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2250
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 / 450 мм)",
+      "oemNumber": "5205110XKW09A",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 2500,
+      "unit": "пара",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 863 S",
+          "tier": "premium",
+          "approxPriceRub": 2200
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF600 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1050
+        }
+      ]
+    },
+    {
+      "id": "battery-oem",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор 12В (80–85 А·ч (AGM), Европейский L4 AGM)",
+      "oemNumber": "3703010-L4AGM",
+      "oemBrand": "GWM",
+      "approxOemPriceRub": 25500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK800",
+          "tier": "optimal",
+          "approxPriceRub": 19800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "580901080",
+          "tier": "premium",
+          "approxPriceRub": 23500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (GW4C20B)",
+      "viscosity": "5W-30",
+      "specifications": [
+        "API SN / SP",
+        "ACEA A5/B5 / A3/B4"
+      ],
+      "volumeL": "5.2 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "gw4c20b"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "LUKOIL Genesis Armortech 5W-30",
+        "ZIC X9 FE 5W-30"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "LUKOIL",
+          "name": "Genesis Armortech FD 5W-30 (4 л)",
+          "sku": "3149878",
+          "approxPriceRub": 3650
+        }
+      ],
+      "notes": "Для городских пробок и турбомоторов в РФ рекомендуем сокращать интервал до 7 500–8 000 км."
+    },
+    {
+      "id": "engine-oil-2",
+      "system": "Двигатель",
+      "name": "Моторное масло (GW4D20M)",
+      "viscosity": "5W-30",
+      "specifications": [
+        "ACEA C3 (DPF)",
+        "API CK-4"
+      ],
+      "volumeL": "5.5 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "gw4d20m"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "ZIC X9 LS Diesel 5W-30",
+        "LUKOIL Genesis Armortech Diesel 5W-30"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "X9 LS Diesel 5W-30 (6 л)",
+          "sku": "192623",
+          "approxPriceRub": 5900
+        }
+      ]
+    },
+    {
+      "id": "trans-oil",
+      "system": "Коробка передач",
+      "name": "Масло в МКПП 6MT",
+      "viscosity": "75W-85",
+      "specifications": [
+        "API GL-4"
+      ],
+      "volumeL": "2.2 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "ZIC GFT 75W-85"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "GFT 75W-85 (1 л)",
+          "sku": "132628",
+          "approxPriceRub": 1250
+        }
+      ]
+    },
+    {
+      "id": "awd-fluid",
+      "system": "Полный привод",
+      "name": "Масло в раздатку и мосты (4WD)",
+      "viscosity": "75W-90 / TF-0870",
+      "specifications": [
+        "API GL-5",
+        "BorgWarner TOD"
+      ],
+      "volumeL": "1.2 л (раздатка) + 2.8 л (мосты)",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 5600,
+      "recommendedBrands": [
+        "Ravenol TF-0870",
+        "ZIC GFT 75W-90"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "TF-0870 (1 л)",
+          "sku": "1211127-001",
+          "approxPriceRub": 2150
+        },
+        {
+          "brand": "ZIC",
+          "name": "GFT 75W-90 (1 л)",
+          "sku": "132629",
+          "approxPriceRub": 1450
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (антифриз)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "OAT / G12+"
+      ],
+      "volumeL": "9–11 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 3400,
+      "recommendedBrands": [
+        "Coolstream Premium"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "Premium (5 кг)",
+          "sku": "CS-010102",
+          "approxPriceRub": 1950
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 1150,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную накладку.",
+      "imageNote": "Цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F04",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём диагностики OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Прикуриватель / розетка 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F11",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB-порты и зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F15",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Мультимедиа и приборка",
+          "symptom": "Чёрный экран ГУ"
+        },
+        {
+          "slot": "F19",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев сидений",
+          "symptom": "Не греют сиденья"
+        },
+        {
+          "slot": "F22",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F26",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Электробагажник / люк",
+          "symptom": "Не работает привод"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке рядом с АКБ",
+      "accessTip": "Нажмите боковые защёлки крышки и снимите её вверх.",
+      "imageNote": "Силовые цепи двигателя, охлаждения и ABS.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Электровентилятор радиатора",
+          "symptom": "Перегрев ДВС"
+        },
+        {
+          "slot": "EF06",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос",
+          "symptom": "Не запускается"
+        },
+        {
+          "slot": "EF10",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Катушки зажигания",
+          "symptom": "Троит / не заводится"
+        },
+        {
+          "slot": "EF14",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев лобового стекла",
+          "symptom": "Не греет лобовое"
+        },
+        {
+          "slot": "EF19",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Муфта полного привода 4WD",
+          "symptom": "Не работает цепь"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Гидроблок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Реле стартера",
+          "symptom": "Стартер молчит"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация, Check Engine"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "Замена свечей, качественное топливо"
+      ]
+    },
+    {
+      "code": "P0171",
+      "title": "Бедная топливная смесь",
+      "system": "Двигатель / топливная",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Повышенный расход"
+      ],
+      "causes": [
+        "Подсос воздуха"
+      ],
+      "solutions": [
+        "Проверка впуска"
+      ]
+    },
+    {
+      "code": "P0299",
+      "title": "Недодув турбины",
+      "system": "Двигатель / турбо",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Потеря тяги"
+      ],
+      "causes": [
+        "Патрубок интеркулера"
+      ],
+      "solutions": [
+        "Осмотр впуска"
+      ]
+    },
+    {
+      "code": "P0700",
+      "title": "Ошибка управления КПП (6МКПП)",
+      "system": "КПП / трансмиссия",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Пинки, аварийный режим"
+      ],
+      "causes": [
+        "Перегрев / уровень масла"
+      ],
+      "solutions": [
+        "Диагностика TCU"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Горят ABS/ESP"
+      ],
+      "causes": [
+        "Грязь или обрыв"
+      ],
+      "solutions": [
+        "Очистка/замена датчика"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с ECM",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Не запускается"
+      ],
+      "causes": [
+        "Слабая АКБ"
+      ],
+      "solutions": [
+        "Проверка АКБ и массы"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "thin-paint",
+      "title": "Чувствительное ЛКП на кромке капота",
+      "mileageRange": "0–30 000 км",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Сколы при активной трассовой езде.",
+      "fix": "Оклейка зон риска полиуретаном.",
+      "approxCostRub": "18 000–35 000 ₽"
+    },
+    {
+      "id": "brakes-rust",
+      "title": "Закисание направляющих суппортов после зимы",
+      "mileageRange": "20 000–45 000 км",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Неравномерный износ колодок от реагентов.",
+      "fix": "Чистка и смазка направляющих на каждом ТО-2.",
+      "approxCostRub": "1 500–3 500 ₽"
+    },
+    {
+      "id": "arch-noise",
+      "title": "Умеренная шумоизоляция арок",
+      "mileageRange": "0 км",
+      "frequency": "Средняя",
+      "system": "Комфорт",
+      "description": "Слышен гул от колёс на трассе.",
+      "fix": "Дополнительная шумоизоляция подкрылков.",
+      "approxCostRub": "12 000–22 000 ₽"
+    },
+    {
+      "id": "multimedia-fw",
+      "title": "Подвисания мультимедиа в мороз",
+      "mileageRange": "Любой пробег",
+      "frequency": "Средняя",
+      "system": "Электроника",
+      "description": "Замедленный отклик до прогрева салона.",
+      "fix": "Обновление ПО у дилера.",
+      "approxCostRub": "0–2 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько масла нужно в двигатель GWM Poer KingKong?",
+      "answer": "В GW4C20B заливается 5.2 л масла 5W-30 (API SN / SP, ACEA A5/B5 / A3/B4)."
+    },
+    {
+      "question": "Какое топливо заливать в Грейт Вол Поэр КингКонг?",
+      "answer": "Рекомендуется Бензин АИ-92/95 (бак 78 л)."
+    },
+    {
+      "question": "Какая разболтовка дисков и шины на GWM Poer KingKong?",
+      "answer": "6×139.7, ЦО 100.1 мм, вылет ET30, момент затяжки 130–140 Н·м. Размеры: 235/65 R17."
+    },
+    {
+      "question": "Когда менять масло в КПП (6МКПП)?",
+      "answer": "Рекомендуется каждые 60000 км."
+    },
+    {
+      "question": "Какой аккумулятор подходит для GWM Poer KingKong?",
+      "answer": "Европейский L4 AGM (315 × 175 × 190 мм (L4 AGM)), 80–85 А·ч (AGM), обратная полярность."
+    },
+    {
+      "question": "Какой клиренс у GWM Poer KingKong?",
+      "answer": "Заявленный дорожный просвет — 200 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на GWM Poer KingKong?",
+      "answer": "В профильном сервисе с аналогами — около 9 750–13 750 ₽."
+    }
+  ]
+}
