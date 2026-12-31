@@ -1,0 +1,1141 @@
+{
+  "id": "lixiang-l6",
+  "brand": {
+    "slug": "lixiang",
+    "name": "LiXiang",
+    "nameRu": "Лисян",
+    "country": "Китай"
+  },
+  "slug": "l6",
+  "name": "L6",
+  "nameRu": "Л6",
+  "generation": "I поколение (Pro / Max)",
+  "years": "2024–2026",
+  "bodyType": "Последовательный гибрид (EREV) кроссовер",
+  "popularityRank": 55,
+  "updatedAt": "2026-12-31",
+  "summary": "Самый доступный кроссовер Li Auto с пружинной подвеской (без пневмы) и батареей LFP 36.8 кВт·ч. Генератор 1.5T (L2E15M) и два электромотора (408 л.с. пик).",
+  "assembly": "Китай (параллельный импорт)",
+  "groundClearanceMm": 180,
+  "tankVolumeL": 60,
+  "techSpecs": [
+    {
+      "label": "Силовая установка",
+      "value": "L2E15M + 2xEV (408 л.с. пик)"
+    },
+    {
+      "label": "Налог (ЭПТС)",
+      "value": "~197 л.с. (30-мин. мощность)"
+    },
+    {
+      "label": "Масло генератора",
+      "value": "0W-20 API SP (4.2 л)"
+    },
+    {
+      "label": "Масло редукторов",
+      "value": "EV Reducer Oil (перед/зад)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "140 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "5×120, ЦО 64.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "255/50 R20 · 265/45 R21"
+    },
+    {
+      "label": "Давление в шинах",
+      "value": "2.5–2.7 бар"
+    },
+    {
+      "label": "АКБ (12В борт.)",
+      "value": "70 А·ч (AGM) (Европейский L3 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "180 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "60 л (АИ-95)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×120",
+    "centerBoreMm": "64.1 мм",
+    "fasteners": "Гайка M14×1.5 (ключ 21)",
+    "wheelTorqueNm": "140 Н·м",
+    "tirePressureBar": "2.5 бар (холодные шины)",
+    "spareWheel": "Отсутствует (ремкомплект)",
+    "sizes": [
+      {
+        "rim": "8.5J × R20",
+        "tire": "255/50 R20",
+        "width": "8.5J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      },
+      {
+        "rim": "9.0J × R21",
+        "tire": "265/45 R21",
+        "width": "9.0J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3 AGM)",
+      "capacityAh": "70 А·ч (AGM)",
+      "ccaA": "720–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 AGM",
+      "notes": "Обязательна технология AGM для стабильного питания электроники и Start-Stop.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 70 А·ч 760A (L3)",
+          "sku": "EK700",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 70 А·ч 760A",
+          "sku": "570901076",
+          "approxPriceRub": 19500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "EFB 70 А·ч 660A (L3)",
+          "sku": "L3.70.066.A",
+          "approxPriceRub": 10800
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "ДХО",
+        "type": "LED",
+        "note": "Замена целиком"
+      },
+      {
+        "position": "Задний фонарь",
+        "type": "LED-монобровь",
+        "note": "Замена секции целиком"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "LiXiang L6 (2024–2026): ТО, расходники, масла редукторов, шины и налог",
+      "description": "Справочник владельца LiXiang L6 (408 л.с. / ЭПТС ~197 л.с.): обслуживание, жидкости, фильтры, шины 5×120, предохранители 12В и транспортный налог."
+    },
+    "to": {
+      "title": "Регламент ТО LiXiang L6 (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Лисян Л6 до 100 000 км: фильтры, тормоза, редукторы электромоторов, антифриз ВВБ."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги LiXiang L6: фильтры, колодки, щётки, АКБ",
+      "description": "OEM-артикулы и проверенные аналоги на LiXiang L6 с расчётом экономии % и ссылками на Ozon, Яндекс Маркет и Autodoc."
+    },
+    "maslo": {
+      "title": "Жидкости LiXiang L6: редукторы EV, антифриз ВВБ, тормозная DOT-4 LV",
+      "description": "Объёмы и допуски жидкостей Лисян Л6."
+    },
+    "predohraniteli": {
+      "title": "Предохранители LiXiang L6: интерактивная SVG-схема блоков (12В)",
+      "description": "Схема низковольтных предохранителей 12В LiXiang L6 с живым поиском по потребителю."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки LiXiang L6",
+      "description": "Частые коды ошибок и особенности эксплуатации LiXiang L6 в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×120, ЦО 64.1 мм), давление и АКБ LiXiang L6",
+      "description": "Размеры шин 255/50 R20, 265/45 R21, шинный калькулятор и 12В АКБ AGM для LiXiang L6."
+    }
+  },
+  "engines": [
+    {
+      "id": "l2e15m",
+      "code": "L2E15M + 2xEV",
+      "name": "EREV AWD (408 л.с. пик / ~197 л.с. ЭПТС)",
+      "displacement": "1.5 л (генератор)",
+      "fuel": "Гибрид",
+      "powerHp": 408,
+      "torqueNm": 529,
+      "drive": "4WD",
+      "transmission": "Два электроредуктора",
+      "oilVolumeL": 4.2,
+      "powertrainType": "hybrid",
+      "taxPowerHp": 197,
+      "taxNotes": "Последовательный гибрид (EREV): налог считается по 30-минутной мощности электромоторов из ЭПТС (~197 л.с.). Проверяйте точную цифру в вашем документе!"
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (контроль после обкатки)",
+      "description": "Замена масла генератора и осмотр подвески.",
+      "estimatedDealerWorkRub": 4600,
+      "estimatedIndependentWorkRub": 2300,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ежегодное ТО-10",
+      "description": "Масло генератора и фильтры.",
+      "estimatedDealerWorkRub": 9200,
+      "estimatedIndependentWorkRub": 4600,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (тормоза + фильтры)",
+      "description": "Чистка и смазка суппортов из-за рекуперации.",
+      "estimatedDealerWorkRub": 11500,
+      "estimatedIndependentWorkRub": 5750,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Смазка направляющих суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (тормозная DOT-4 LV)",
+      "description": "Замена тормозной жидкости и контроль редукторов.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (масло в электроредукторах)",
+      "description": "Замена масла в переднем и заднем редукторах.",
+      "estimatedDealerWorkRub": 20240,
+      "estimatedIndependentWorkRub": 10120,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в электроредукторах",
+          "action": "replace",
+          "fluidId": "reducer-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + проверка 12В АКБ)",
+      "description": "Диагностика сервисного аккумулятора 12В и ходовой.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика 12В АКБ AGM",
+          "action": "check",
+          "consumableId": "battery-12v-agm"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (свечи, антифриз, тормозная)",
+      "description": "Плановая замена охлаждающей и тормозной жидкостей.",
+      "estimatedDealerWorkRub": 27600,
+      "estimatedIndependentWorkRub": 13800,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Охлаждающая жидкость",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + тормозные диски)",
+      "description": "Проверка коррозии и остатка дисков/колодок.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (редукторы и тест ВВБ)",
+      "description": "Повторная замена масла в редукторах и тест SOH.",
+      "estimatedDealerWorkRub": 23000,
+      "estimatedIndependentWorkRub": 11500,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в электроредукторах",
+          "action": "replace",
+          "fluidId": "reducer-oil"
+        },
+        {
+          "name": "Диагностика SOH тяговой батареи",
+          "action": "check"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (тормозная жидкость)",
+      "description": "Замена тормозной жидкости и осмотр ходовой.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Проверка изоляции ВВБ, инверторов и подвески.",
+      "estimatedDealerWorkRub": 22080,
+      "estimatedIndependentWorkRub": 11040,
+      "tasks": [
+        {
+          "name": "Моторное масло 0W-20",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Тест изоляции ВВ-системы и подвески",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС-генератора (L2E15M + 2xEV)",
+      "oemNumber": "X01-1012001",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 1400,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 610/3",
+          "tier": "premium",
+          "approxPriceRub": 820,
+          "notes": "Сверяйте резьбу по VIN"
+        },
+        {
+          "brand": "MAHLE / Knecht",
+          "partNumber": "OC 196",
+          "tier": "premium",
+          "approxPriceRub": 760
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр ДВС-генератора",
+      "oemNumber": "X01-1109101",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 1800,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95125",
+          "tier": "optimal",
+          "approxPriceRub": 860
+        },
+        {
+          "brand": "SAT",
+          "partNumber": "ST-X01-1109101",
+          "tier": "budget",
+          "approxPriceRub": 660
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "X01-3707110",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 6600,
+      "unit": "компл. 4 шт.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 5400
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2550
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный HEPA / CN95)",
+      "oemNumber": "X01-8107001",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 2150,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF001LIX",
+          "tier": "optimal",
+          "approxPriceRub": 1150
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9996C",
+          "tier": "budget",
+          "approxPriceRub": 790
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "X01-3501080",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 9200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4491",
+          "tier": "optimal",
+          "approxPriceRub": 4650
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN0792",
+          "tier": "premium",
+          "approxPriceRub": 6500
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "X01-3502080",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 6800,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 70000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4492",
+          "tier": "optimal",
+          "approxPriceRub": 3750
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN0793",
+          "tier": "premium",
+          "approxPriceRub": 4950
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (650 / 475 мм)",
+      "oemNumber": "X01-5205120",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 3100,
+      "unit": "пара",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 864 S",
+          "tier": "premium",
+          "approxPriceRub": 2550
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF650 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1200
+        }
+      ]
+    },
+    {
+      "id": "battery-12v-agm",
+      "category": "Электрика и АКБ",
+      "name": "Сервисный аккумулятор 12В (70 А·ч (AGM))",
+      "oemNumber": "3703010-L3AGM",
+      "oemBrand": "LiXiang",
+      "approxOemPriceRub": 22500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK700",
+          "tier": "optimal",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "570901076",
+          "tier": "premium",
+          "approxPriceRub": 19500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (генератор L2E15M + 2xEV)",
+      "viscosity": "0W-20",
+      "specifications": [
+        "API SP",
+        "ACEA C5",
+        "ILSAC GF-6A"
+      ],
+      "volumeL": "4.2 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "approxPriceRub": 4600,
+      "recommendedBrands": [
+        "ZIC Zero 20 0W-20",
+        "LUKOIL Genesis Armortech JP 0W-20"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "Zero 20 0W-20 (4 л)",
+          "sku": "162675",
+          "approxPriceRub": 4450
+        },
+        {
+          "brand": "LUKOIL",
+          "name": "Genesis Armortech JP 0W-20 (4 л)",
+          "sku": "3149925",
+          "approxPriceRub": 3850
+        }
+      ],
+      "notes": "Меняйте масло каждые 10 000 км пробега именно бензинового генератора или раз в год."
+    },
+    {
+      "id": "reducer-oil",
+      "system": "Полный привод",
+      "name": "Масло в электроредукторах (передний и задний)",
+      "viscosity": "EV Reducer Oil / ATF LV",
+      "specifications": [
+        "Castrol ON EV / BOT 351 аналоги"
+      ],
+      "volumeL": "1.1 л (перед.) / 1.3–1.4 л (зад.)",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "Castrol ON EV Transmission Fluid",
+        "Ravenol EV / ATF ULV"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "EV / ATF (1 л)",
+          "sku": "1211145-001",
+          "approxPriceRub": 2450
+        }
+      ],
+      "notes": "Строго диэлектрическая маловязкая жидкость для электроприводов — не путайте с 75W-90!"
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (контуры ДВС и ВВБ)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "Low-Conductivity EV Coolant"
+      ],
+      "volumeL": "10–13 л",
+      "intervalKm": 60000,
+      "intervalMonths": 60,
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "approxPriceRub": 5600,
+      "recommendedBrands": [
+        "Coolstream EV Low Conductivity",
+        "Оригинал LiXiang"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "EV Low Conductivity (5 кг)",
+          "sku": "CS-010205",
+          "approxPriceRub": 3450
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "l2e15m"
+      ],
+      "approxPriceRub": 1250,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей 12В",
+      "location": "Слева под приборной панелью (за крышкой)",
+      "accessTip": "Обслуживайте только 12В цепи! Оранжевые высоковольтные кабели трогать запрещено.",
+      "imageNote": "Основные цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F02",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём диагностики OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F05",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Розетка 12В (консоль / багажник)",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB и беспроводные зарядки",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F12",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев и массаж сидений",
+          "symptom": "Не работают сиденья"
+        },
+        {
+          "slot": "F16",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Экраны мультимедиа и приборка",
+          "symptom": "Чёрные экраны"
+        },
+        {
+          "slot": "F20",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F24",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Камеры 360° и радары",
+          "symptom": "Ошибка ассистентов"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Передний блок предохранителей 12В (под капотом)",
+      "location": "Под кожухом в переднем отсеке рядом с 12В АКБ",
+      "accessTip": "Высоковольтный контур обслуживают только сертифицированные сервисы!",
+      "imageNote": "Самостоятельная проверка — только 12В цепи.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Электровентилятор радиатора / теплового насоса",
+          "symptom": "Ошибка охлаждения ВВБ"
+        },
+        {
+          "slot": "EF05",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Компрессор пневмоподвески (при наличии)",
+          "symptom": "Ошибка пневмы"
+        },
+        {
+          "slot": "EF12",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос генератора",
+          "symptom": "Не запускается ДВС"
+        },
+        {
+          "slot": "EF18",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев заднего стекла и зеркал",
+          "symptom": "Не греет стекло"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Гидроблок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Главное реле питания 12В",
+          "symptom": "Авто не просыпается"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания в генераторе 1.5T",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация при работе ДВС"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "АИ-95, замена свечей"
+      ]
+    },
+    {
+      "code": "P0562",
+      "title": "Низкое напряжение бортсети 12В",
+      "system": "CAN-шина / электрика",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Гирлянда ошибок при старте"
+      ],
+      "causes": [
+        "Разряд 12В АКБ AGM"
+      ],
+      "solutions": [
+        "Зарядка или замена 12В АКБ"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Ошибки ABS/ESP и рекуперации"
+      ],
+      "causes": [
+        "Грязь или обрыв"
+      ],
+      "solutions": [
+        "Очистка/замена датчика"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с блоком привода",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Ограничение движения"
+      ],
+      "causes": [
+        "Просадка 12В АКБ"
+      ],
+      "solutions": [
+        "Зарядка 12В, диагностика"
+      ]
+    },
+    {
+      "code": "U0121",
+      "title": "Потеря связи с ABS/ESP",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Ограничение скорости"
+      ],
+      "causes": [
+        "EF25, слабый заряд 12В"
+      ],
+      "solutions": [
+        "Проверить EF25 и АКБ 12В"
+      ]
+    },
+    {
+      "code": "B1400",
+      "title": "Сбой компрессора пневмоподвески (при наличии)",
+      "system": "Подвеска / пневма",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Ошибка подвески"
+      ],
+      "causes": [
+        "Влага в осушителе, EF05"
+      ],
+      "solutions": [
+        "Отогрев и просушка"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "handles-ice",
+      "title": "Примерзание выдвижных ручек зимой",
+      "mileageRange": "Зимой",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Обледенение механизма после мойки.",
+      "fix": "Продувка и силиконовая смазка.",
+      "approxCostRub": "0–500 ₽"
+    },
+    {
+      "id": "rust-brakes",
+      "title": "Коррозия тормозных дисков из-за рекуперации",
+      "mileageRange": "Любой пробег",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Фрикционные тормоза редко работают в городе.",
+      "fix": "Периодическое торможение педалью и ежегодная смазка суппортов.",
+      "approxCostRub": "0–3 500 ₽"
+    },
+    {
+      "id": "tax-epts",
+      "title": "Разная 30-минутная мощность в ЭПТС",
+      "mileageRange": "При покупке",
+      "frequency": "Частая",
+      "system": "Документы",
+      "description": "Значение зависит от партии и лаборатории СБКТС.",
+      "fix": "Проверять графу мощности до покупки в калькуляторе налога.",
+      "approxCostRub": "0 ₽"
+    },
+    {
+      "id": "charge-adapter",
+      "title": "Зарядка в РФ через порт GB/T",
+      "mileageRange": "Постоянно",
+      "frequency": "Частая",
+      "system": "Зарядка",
+      "description": "Нужен адаптер для европейских станций CCS2 / Type 2.",
+      "fix": "Покупка качественного переходника CCS2→GB/T.",
+      "approxCostRub": "18 000–55 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько л.с. в ЭПТС у LiXiang L6 для налога?",
+      "answer": "Пиковая мощность — 408 л.с., но в ЭПТС обычно указывается 30-минутная длительная мощность (~197 л.с.). Точный расчёт — на knrauto.ru/tools/transportnyj-nalog/."
+    },
+    {
+      "question": "Какое обслуживание требуется LiXiang L6?",
+      "answer": "Замена масла в генераторе L2E15M + 2xEV (4.2 л, 0W-20) каждые 10 тыс. км пробега ДВС, масло в редукторах раз в 40 тыс. км."
+    },
+    {
+      "question": "Какое масло заливать в электроредукторы Лисян Л6?",
+      "answer": "Только специализированную низковязкую диэлектрическую жидкость (EV Reducer Oil)."
+    },
+    {
+      "question": "Какая разболтовка дисков и шины на LiXiang L6?",
+      "answer": "5×120, ЦО 64.1 мм, вылет ET45, момент затяжки 140 Н·м. Размеры: 255/50 R20, 265/45 R21."
+    },
+    {
+      "question": "Какой 12В аккумулятор стоит на LiXiang L6?",
+      "answer": "70 А·ч (AGM), корпус Европейский L3 AGM (278 × 175 × 190 мм (L3 AGM)), обратная полярность."
+    },
+    {
+      "question": "Какой клиренс у LiXiang L6?",
+      "answer": "180 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на LiXiang L6?",
+      "answer": "В профильном сервисе с аналогами — около 11 500–15 000 ₽."
+    }
+  ]
+}
