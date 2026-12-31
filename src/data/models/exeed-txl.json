@@ -1,0 +1,171 @@
+{
+  "id": "exeed-txl",
+  "brand": { "slug": "exeed", "name": "Exeed", "nameRu": "Эксид", "country": "Китай" },
+  "slug": "txl",
+  "name": "TXL",
+  "nameRu": "ТХЛ",
+  "generation": "I поколение (рестайлинг 2021–2024 и обновление 2024+)",
+  "years": "2021–2026",
+  "bodyType": "Премиальный среднеразмерный кроссовер",
+  "popularityRank": 13,
+  "updatedAt": "2026-12-31",
+  "summary": "Полноприводный кроссовер премиум-бренда концерна Chery. Оснащается 1.6T GDI (SQRF4J16, 186 л.с., 7DCT) и 2.0T GDI (SQRF4J20, 197 л.с., 7DCT или классический 8AT в версии 2024+).",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 210,
+  "tankVolumeL": 55,
+  "techSpecs": [
+    { "label": "Двигатели", "value": "SQRF4J16 (1.6T) / SQRF4J20 (2.0T)" },
+    { "label": "Коробка передач", "value": "7DCT (Getrag) / 8AT (2024+)" },
+    { "label": "Масло ДВС", "value": "0W-20 / 5W-30 API SP (4.3 / 5.2 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "125–130 Н·м" },
+    { "label": "Разболтовка", "value": "5×108, ЦО 60.1 мм" },
+    { "label": "Шины (штатные)", "value": "225/55 R19 / 245/45 R20" },
+    { "label": "Давление в шинах", "value": "2.3–2.4 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "70 А·ч L3 EFB/AGM (обр. пол.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (8.5–9.0 л)" },
+    { "label": "Клиренс", "value": "210 мм" },
+    { "label": "Топливный бак", "value": "55 л" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Гайка/болт M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "125–130 Н·м",
+    "tirePressureBar": "2.3 бар (R19) / 2.4 бар (R20)",
+    "spareWheel": "Докатка T135/80 R17",
+    "sizes": [
+      { "rim": "7.0J × R19", "tire": "225/55 R19", "width": "7.0J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "8.0J × R20", "tire": "245/45 R20", "width": "8.0J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.5J × R18", "tire": "235/55 R18", "width": "7.5J", "offsetEt": "ET45", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3)",
+      "capacityAh": "70 А·ч",
+      "ccaA": "640–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 (EFB / AGM)",
+      "notes": "Из-за обилия электроники, панорамы и зимнего пакета оптимальна замена на EFB/AGM 70 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 70 А·ч 660A (L3)", "sku": "L3.70.066.A", "approxPriceRub": 10800 },
+        { "brand": "Topla", "model": "EFB Stop&Go 70 А·ч 680A", "sku": "118070", "approxPriceRub": 12200 },
+        { "brand": "Exide", "model": "AGM 70 А·ч 760A (L3)", "sku": "EK700", "approxPriceRub": 16800 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Неразборная блок-фара" },
+      { "position": "ДХО и ПТФ", "type": "LED", "note": "С подсветкой поворотов" },
+      { "position": "Подсветка номера", "type": "LED", "note": "Штатная светодиодная" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Exeed TXL (2021–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Полный справочник владельца Exeed TXL (1.6T SQRF4J16 и 2.0T SQRF4J20, 7DCT/8AT, 4WD): ТО-0…ТО-10, артикулы, аналоги с % экономии, масла, шины и ошибки OBD-II." },
+    "to": { "title": "Регламент ТО Exeed TXL (ТО-0 — ТО-10) + калькулятор и CSV", "description": "График ТО Эксид ТХЛ до 100 000 км: замена масла, 7DCT / 8AT, муфта 4WD, свечи. Калькулятор стоимости и экспорт CSV." },
+    "rashodniki": { "title": "Расходники и аналоги Exeed TXL: фильтры, колодки, диски, свечи", "description": "OEM-артикулы и проверенные аналоги на Exeed TXL с % экономии и поиском на Ozon, Яндекс Маркете и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Exeed TXL (1.6T / 2.0T): объёмы, 7DCT, 8AT, 4WD", "description": "Объёмы и допуски жидкостей Эксид ТХЛ: 0W-20 / 5W-30 API SP, DCTF/ATF, муфта BorgWarner, редукторы." },
+    "predohraniteli": { "title": "Предохранители Exeed TXL: интерактивная SVG-схема блоков", "description": "Схема блоков предохранителей в салоне и под капотом с живым поиском по потребителю." },
+    "oshibki": { "title": "Коды ошибок OBD-II и детские болячки Exeed TXL", "description": "Частые коды ошибок Exeed TXL (P0300, P0171, P0299, P0420, P0700, C0035, U0100) и типовые неисправности." },
+    "shiny": { "title": "Шины, диски (5×108, ЦО 60.1, ET45), давление и АКБ Exeed TXL", "description": "Размеры шин и дисков R18–R20, разболтовка 5×108, шинный калькулятор, АКБ L3 EFB/AGM и лампы." }
+  },
+  "engines": [
+    { "id": "sqrf4j16", "code": "SQRF4J16", "name": "1.6T GDI (186 л.с., 4WD, 7DCT)", "displacement": "1.6 л (1598 см³)", "fuel": "Бензин АИ-95", "powerHp": 186, "torqueNm": 275, "drive": "4WD", "transmission": "7DCT (Getrag)", "oilVolumeL": 4.3, "powertrainType": "ice", "taxPowerHp": 186, "notes": "Прямой впрыск (GDI), цепной ГРМ. Строго API SP и АИ-95." },
+    { "id": "sqrf4j20", "code": "SQRF4J20", "name": "2.0T GDI (197 л.с., 4WD, 7DCT / 8AT)", "displacement": "2.0 л (1998 см³)", "fuel": "Бензин АИ-95", "powerHp": 197, "torqueNm": 375, "drive": "4WD", "transmission": "7DCT380 / 8AT (2024+)", "oilVolumeL": 5.2, "powertrainType": "ice", "taxPowerHp": 197, "notes": "Прямой впрыск (GDI), алюминиевый блок. С 2024 года доступен классический 8-ступенчатый автомат." }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла после обкатки.", "estimatedDealerWorkRub": 4200, "estimatedIndependentWorkRub": 2200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ежегодное ТО", "description": "Масло, масляный и салонный фильтры.", "estimatedDealerWorkRub": 8500, "estimatedIndependentWorkRub": 3900, "tasks": [{ "name": "Моторное масло (4.3–5.2 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "Расширенное ТО (воздушный фильтр)", "description": "Замена воздушного фильтра и обслуживание суппортов.", "estimatedDealerWorkRub": 10500, "estimatedIndependentWorkRub": 4900, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Смазка направляющих суппортов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "Среднее ТО (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 15200, "estimatedIndependentWorkRub": 7200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (7DCT, муфта 4WD, редукторы)", "description": "Обслуживание робота и полного привода.", "estimatedDealerWorkRub": 23500, "estimatedIndependentWorkRub": 11500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в 7DCT / 8AT", "action": "replace", "fluidId": "dct-oil" }, { "name": "Масло в муфте 4WD", "action": "replace", "fluidId": "haldex-oil" }, { "name": "Масло в редукторах", "action": "replace", "fluidId": "gear-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "Плановое ТО + ходовая", "description": "Проверка подвески и тормозных колодок.", "estimatedDealerWorkRub": 11500, "estimatedIndependentWorkRub": 5400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка колодок и подвески", "action": "check", "consumableId": "front-pads" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (свечи, антифриз, тормозная)", "description": "Замена антифриза, тормозной и свечей, мойка радиаторов.", "estimatedDealerWorkRub": 24800, "estimatedIndependentWorkRub": 12200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "Плановое ТО + диски", "description": "Замер толщины тормозных дисков.", "estimatedDealerWorkRub": 11900, "estimatedIndependentWorkRub": 5700, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Замер дисков", "action": "check", "consumableId": "front-discs" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (7DCT, 4WD, приводной ремень)", "description": "Повторная замена масла в трансмиссии и приводной ремень.", "estimatedDealerWorkRub": 26200, "estimatedIndependentWorkRub": 13000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в КПП и муфте 4WD", "action": "replace", "fluidId": "dct-oil" }, { "name": "Приводной ремень", "action": "replace", "consumableId": "drive-belt" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости.", "estimatedDealerWorkRub": 15600, "estimatedIndependentWorkRub": 7500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (проверка ГРМ)", "description": "Контроль цепи ГРМ, чистка дросселя, эндоскопия.", "estimatedDealerWorkRub": 20500, "estimatedIndependentWorkRub": 10200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Контроль цепи ГРМ и катализатора", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter", "category": "Фильтры", "name": "Масляный фильтр двигателя (1.6T / 2.0T)", "oemNumber": "F4J16-1012010", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 920, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 712/94", "tier": "premium", "approxPriceRub": 890 }, { "brand": "Filtron", "partNumber": "OP 570/1", "tier": "optimal", "approxPriceRub": 520 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "T1D-1109111", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 1250, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95089", "tier": "optimal", "approxPriceRub": 620 }, { "brand": "Filtron", "partNumber": "AP 196/9", "tier": "optimal", "approxPriceRub": 740 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "T15-8107011", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 1350, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF001CHE", "tier": "optimal", "approxPriceRub": 820 }, { "brand": "BIG Filter", "partNumber": "GB-9991C", "tier": "budget", "approxPriceRub": 490 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "M32T-3501080", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 5600, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 35000, "analogs": [{ "brand": "NIBK", "partNumber": "PN0712", "tier": "premium", "approxPriceRub": 4400 }, { "brand": "Sangsin (Hi-Q)", "partNumber": "SP4371", "tier": "optimal", "approxPriceRub": 2950 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "M32T-3502080", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 4100, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4372", "tier": "optimal", "approxPriceRub": 2350 }, { "brand": "Miles", "partNumber": "E410491", "tier": "budget", "approxPriceRub": 1750 }] },
+    { "id": "front-discs", "category": "Тормозная система", "name": "Передние тормозные диски (1 шт.)", "oemNumber": "M32T-3501075", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 8400, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 65000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SD4371", "tier": "optimal", "approxPriceRub": 5400 }, { "brand": "Miles", "partNumber": "K002205", "tier": "budget", "approxPriceRub": 4300 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "F4J20-3707110", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 5400, "unit": "компл. 4 шт.", "compatibleEngines": ["all"], "intervalKm": 30000, "analogs": [{ "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 5400 }, { "brand": "TORCH", "partNumber": "LD7RIU", "tier": "optimal", "approxPriceRub": 2300 }] },
+    { "id": "drive-belt", "category": "Трансмиссия и ремни", "name": "Приводной ремень навесного оборудования", "oemNumber": "F4J20-1007073", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 2400, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 80000, "analogs": [{ "brand": "Gates", "partNumber": "6PK1240", "tier": "premium", "approxPriceRub": 1850 }, { "brand": "Contitech", "partNumber": "6PK1240", "tier": "optimal", "approxPriceRub": 1750 }] },
+    { "id": "stab-links", "category": "Подвеска и рулевое", "name": "Стойка переднего стабилизатора", "oemNumber": "M32T-2906023", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 2100, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 45000, "analogs": [{ "brand": "CTR", "partNumber": "CL0651", "tier": "premium", "approxPriceRub": 1350 }, { "brand": "Lynxauto", "partNumber": "C7590LR", "tier": "optimal", "approxPriceRub": 990 }] },
+    { "id": "battery-70ah", "category": "Электрика и АКБ", "name": "Аккумулятор EFB 70 А·ч (L3)", "oemNumber": "M32T-3703010", "oemBrand": "Exeed / Chery", "approxOemPriceRub": 14500, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 60000, "analogs": [{ "brand": "Topla", "partNumber": "118070", "tier": "premium", "approxPriceRub": 12200 }, { "brand": "Mutlu", "partNumber": "L3.70.066.A", "tier": "optimal", "approxPriceRub": 10800 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil", "system": "Двигатель", "name": "Моторное масло", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ACEA C5 / C3"], "volumeL": "4.3 л (1.6T) / 5.2 л (2.0T)", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["all"], "approxPriceRub": 5600, "recommendedBrands": ["LUKOIL Genesis Armortech CN 5W-30", "ZIC Zero 20 0W-20"], "recommendedProducts": [{ "brand": "LUKOIL", "name": "Genesis Armortech CN 5W-30 (4 л)", "sku": "3473440", "approxPriceRub": 3650 }, { "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }], "notes": "Строго API SP против LSPI для прямого впрыска GDI." },
+    { "id": "dct-oil", "system": "Коробка передач", "name": "Масло для КПП (7DCT / 8AT 2024+)", "viscosity": "DCTF / ATF AW-1", "specifications": ["Getrag 7DCTF", "ATF (для 8AT)"], "volumeL": "4.8–5.5 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 7900, "recommendedBrands": ["ZIC DCTF Multi", "LUKOIL DCTF"], "recommendedProducts": [{ "brand": "ZIC", "name": "DCTF Multi (4 л)", "sku": "162665", "approxPriceRub": 4600 }, { "brand": "LUKOIL", "name": "DCTF (4 л)", "sku": "3689578", "approxPriceRub": 4200 }] },
+    { "id": "haldex-oil", "system": "Полный привод", "name": "Масло в муфте 4WD (BorgWarner)", "viscosity": "AWD Coupling Oil", "specifications": ["BorgWarner AWD / Haldex"], "volumeL": "0.65–0.75 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 3600, "recommendedBrands": ["Febi 101172"], "recommendedProducts": [{ "brand": "Febi", "name": "101172 (0.85 л)", "sku": "101172", "approxPriceRub": 2650 }] },
+    { "id": "gear-oil", "system": "Полный привод", "name": "Масло в редукторах", "viscosity": "75W-90", "specifications": ["API GL-5"], "volumeL": "0.5 л / 0.65 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 1950, "recommendedBrands": ["ZIC GFT 75W-90"], "recommendedProducts": [{ "brand": "ZIC", "name": "GFT 75W-90 (1 л)", "sku": "132629", "approxPriceRub": 1050 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Антифриз", "viscosity": "Готовый раствор -40 °C", "specifications": ["G12+", "OAT"], "volumeL": "8.5–9.0 л", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["all"], "approxPriceRub": 2900, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["all"], "approxPriceRub": 1050, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Блок предохранителей в салоне",
+      "location": "Слева под приборной панелью",
+      "accessTip": "Откройте сервисную крышку над площадкой левой ноги.",
+      "imageNote": "Схема продублирована на крышке.",
+      "fuses": [
+        { "slot": "RF02", "amperage": "10A", "type": "micro", "consumer": "Разъём OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "RF05", "amperage": "15A", "type": "micro", "consumer": "Прикуриватель / 12В", "symptom": "Нет питания 12В" },
+        { "slot": "RF07", "amperage": "10A", "type": "micro", "consumer": "USB и беспроводная зарядка", "symptom": "Не заряжаются телефоны" },
+        { "slot": "RF11", "amperage": "20A", "type": "micro", "consumer": "Обогрев и вентиляция сидений", "symptom": "Не работают сиденья" },
+        { "slot": "RF13", "amperage": "15A", "type": "micro", "consumer": "Обогрев руля", "symptom": "Не греет руль" },
+        { "slot": "RF16", "amperage": "15A", "type": "micro", "consumer": "Экраны приборки и ГУ", "symptom": "Чёрный экран" },
+        { "slot": "RF20", "amperage": "15A", "type": "micro", "consumer": "Омыватель стекла", "symptom": "Не брызгает омывайка" },
+        { "slot": "RF22", "amperage": "20A", "type": "micro", "consumer": "Панорамная крыша", "symptom": "Люк не открывается" },
+        { "slot": "RF29", "amperage": "10A", "type": "micro", "consumer": "Камеры 360° и парктроники", "symptom": "Нет картинки" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Блок предохранителей под капотом",
+      "location": "Слева в моторном отсеке около АКБ",
+      "accessTip": "Освободите фиксаторы крышки.",
+      "imageNote": "Силовые вставки проверяйте при снятой клемме АКБ.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Вентилятор охлаждения", "symptom": "Перегрев двигателя" },
+        { "slot": "EF04", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла", "symptom": "Не оттаивает стекло" },
+        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Нет запуска" },
+        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троение, P0300" },
+        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)", "symptom": "Ошибка U0100" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "EF28", "amperage": "25A", "type": "micro", "consumer": "Муфта полного привода 4WD", "symptom": "Ошибка 4WD" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле зажигания", "symptom": "Нет питания ЭБУ" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация"], "causes": ["Свечи, катушки, топливо"], "solutions": ["Проверка свечей и катушек"] },
+    { "code": "P0171", "title": "Бедная смесь (Банк 1)", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Расход выше"], "causes": ["Подсос воздуха"], "solutions": ["Дымогенератор впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбина", "severity": "medium", "canDrive": true, "symptoms": ["Нет тяги"], "causes": ["Патрубок наддува"], "solutions": ["Опрессовка"] },
+    { "code": "P0420", "title": "Эффективность катализатора ниже порога", "system": "Двигатель / выхлоп", "severity": "low", "canDrive": true, "symptoms": ["Check Engine"], "causes": ["Старение катализатора"], "solutions": ["Эндоскопия"] },
+    { "code": "P0700", "title": "Ошибка от блока КПП (7DCT / 8AT)", "system": "КПП / 7DCT", "severity": "high", "canDrive": false, "symptoms": ["Аварийный режим"], "causes": ["Код в TCM"], "solutions": ["Считать TCM, проверить масло"] },
+    { "code": "C0035", "title": "Датчик ABS переднего левого колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["ABS/ESP"], "causes": ["Грязь или обрыв"], "solutions": ["Очистить ступицу"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Гирлянда ошибок"], "causes": ["Просадка АКБ"], "solutions": ["Проверить АКБ и EF14"] },
+    { "code": "U0121", "title": "Потеря связи с ABS/ESP", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["ABS/ESP"], "causes": ["Слабый АКБ"], "solutions": ["Проверить EF25 и заряд"] }
+  ],
+  "commonIssues": [
+    { "id": "brake-wear", "title": "Интенсивный износ передних колодок и дисков", "mileageRange": "20 000–45 000 км", "frequency": "Частая", "system": "Тормоза", "description": "При активной езде штатные колодки скрипят и пылят.", "fix": "Замена на Sangsin SP4371 / NIBK PN0712.", "approxCostRub": "4 500–7 000 ₽" },
+    { "id": "adas-winter", "title": "Временное отключение радара/камеры в сильный снегопад", "mileageRange": "Зимой", "frequency": "Частая", "system": "ADAS", "description": "Обледенение передней решётки.", "fix": "Очистка эмблемы и зоны камеры на лобовом.", "approxCostRub": "0 ₽" },
+    { "id": "awd-service", "title": "Потемнение масла в муфте 4WD к 40 тыс. км", "mileageRange": "35 000–45 000 км", "frequency": "Средняя", "system": "Полный привод", "description": "Требуется регулярное обслуживание.", "fix": "Замена масла раз в 40 000 км.", "approxCostRub": "5 500–8 000 ₽" },
+    { "id": "battery-winter", "title": "Просадка штатного АКБ в мороз", "mileageRange": "Зимой", "frequency": "Средняя", "system": "Электрика", "description": "Большой экран и обогревы.", "fix": "Замена на EFB/AGM 70 А·ч.", "approxCostRub": "10 800–16 800 ₽" },
+    { "id": "screen-glitches", "title": "Подвисания мультимедиа / CarPlay", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Мультимедиа", "description": "Решается обновлением ПО.", "fix": "Перепрошивка ГУ у дилера.", "approxCostRub": "0–2 500 ₽" }
+  ],
+  "faq": [
+    { "question": "Какое масло лить в Exeed TXL (1.6T и 2.0T)?", "answer": "Синтетику 0W-20 или 5W-30 с допуском API SP (4.3 л для 1.6T, 5.2 л для 2.0T)." },
+    { "question": "Чем отличаются Exeed TXL 2021–2023 и рестайлинг 2024+?", "answer": "В обновлении 2024+ на версии 2.0T вместо робота 7DCT стал доступен классический 8-ступенчатый автомат и обновился интерьер." },
+    { "question": "Какая разболтовка и вылет дисков на Exeed TXL?", "answer": "5×108, ЦО 60.1 мм, штатный вылет ET45. Размеры: 225/55 R19 и 245/45 R20." },
+    { "question": "Какой бензин заливать в Эксид ТХЛ?", "answer": "Строго АИ-95 (прямой впрыск GDI и высокая степень сжатия)." },
+    { "question": "Какой аккумулятор подходит на Exeed TXL?", "answer": "Европейский корпус L3 (278×175×190 мм), обратная полярность, 70 А·ч (EFB или AGM)." },
+    { "question": "Где находится предохранитель прикуривателя?", "answer": "В салонном блоке слева под приборной панелью, позиция RF05 (15A)." },
+    { "question": "Сколько стоит ТО-1 на Exeed TXL?", "answer": "В профильном сервисе с аналогами около 10 500–13 500 ₽, у дилера — 18 000–24 000 ₽." }
+  ]
+}

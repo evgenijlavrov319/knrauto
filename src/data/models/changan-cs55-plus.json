@@ -1,0 +1,163 @@
+{
+  "id": "changan-cs55-plus",
+  "brand": { "slug": "changan", "name": "Changan", "nameRu": "Чанган", "country": "Китай" },
+  "slug": "cs55-plus",
+  "name": "CS55 Plus",
+  "nameRu": "ЦС55 Плюс",
+  "generation": "II поколение (включая Uni-S)",
+  "years": "2022–2026",
+  "bodyType": "Компактный кроссовер",
+  "popularityRank": 12,
+  "updatedAt": "2026-12-31",
+  "summary": "Массовый кроссовер Changan (на части рынка продаётся как Uni-S). Оснащается бодрым 1.5T Blue Core (JL473ZQ7, 181 л.с., прямой впрыск) в паре с 7-ступенчатым мокрым роботом 7DCT и передним приводом.",
+  "assembly": "Китай (официальные поставки)",
+  "groundClearanceMm": 171,
+  "tankVolumeL": 55,
+  "techSpecs": [
+    { "label": "Двигатель", "value": "JL473ZQ7 1.5T (181 л.с.)" },
+    { "label": "Коробка передач", "value": "7DCT (мокрый робот)" },
+    { "label": "Масло ДВС", "value": "0W-20 API SP (4.2 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "120 Н·м" },
+    { "label": "Разболтовка", "value": "5×114.3, ЦО 67.1 мм" },
+    { "label": "Шины (штатные)", "value": "225/55 R19" },
+    { "label": "Давление в шинах", "value": "2.3 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "60–65 А·ч L2 (обр. пол.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (7.0–7.5 л)" },
+    { "label": "Клиренс", "value": "171 мм" },
+    { "label": "Топливный бак", "value": "55 л" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×114.3",
+    "centerBoreMm": "67.1 мм",
+    "fasteners": "Гайка M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "120 Н·м",
+    "tirePressureBar": "2.3 бар (передние и задние)",
+    "spareWheel": "Докатка T125/80 R17",
+    "sizes": [
+      { "rim": "7.5J × R19", "tire": "225/55 R19", "width": "7.5J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.0J × R18", "tire": "225/60 R18", "width": "7.0J", "offsetEt": "ET45", "type": "Допустимый" },
+      { "rim": "7.0J × R17", "tire": "225/65 R17", "width": "7.0J", "offsetEt": "ET42", "type": "Допустимый" }
+    ],
+    "battery": {
+      "dimensionsMm": "242 × 175 × 190 мм (L2)",
+      "capacityAh": "60–65 А·ч",
+      "ccaA": "540–650 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L2",
+      "notes": "Для зимней эксплуатации рекомендуется EFB-батарея 63–65 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 63 А·ч 600A (L2)", "sku": "L2.63.060.A", "approxPriceRub": 9200 },
+        { "brand": "Topla", "model": "EFB Stop&Go 65 А·ч 650A", "sku": "118066", "approxPriceRub": 10500 },
+        { "brand": "Tyumen Battery", "model": "Premium 64 А·ч 620A", "sku": "6CT-64L", "approxPriceRub": 6800 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Неразборная блок-фара" },
+      { "position": "Задний ход", "type": "W16W / LED", "note": "Зависит от года выпуска" },
+      { "position": "Подсветка номера", "type": "LED", "note": "Штатная светодиодная" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Changan CS55 Plus / Uni-S (2022–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Справочник владельца Changan CS55 Plus / Uni-S (1.5T JL473ZQ7 181 л.с., 7DCT): регламент ТО-0…ТО-10, артикулы и аналоги с % экономии, масла 0W-20, шины R17–R19 и OBD-II." },
+    "to": { "title": "Регламент ТО Changan CS55 Plus (ТО-0 — ТО-10) + калькулятор и CSV", "description": "График ТО Чанган ЦС55 Плюс до 100 000 км: замена масла, робота 7DCT, свечей, антифриза. Калькулятор стоимости и экспорт CSV." },
+    "rashodniki": { "title": "Расходники и аналоги Changan CS55 Plus: фильтры, колодки, диски, свечи", "description": "OEM-артикулы и проверенные аналоги на CS55 Plus / Uni-S с % экономии и поиском на Ozon, Яндекс Маркете и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Changan CS55 Plus (1.5T): 0W-20 API SP (4.2 л), 7DCT", "description": "Объёмы и допуски жидкостей Чанган ЦС55 Плюс: двигатель JL473ZQ7, робот 7DCT, антифриз G12+, тормозная DOT-4." },
+    "predohraniteli": { "title": "Предохранители Changan CS55 Plus: интерактивная SVG-схема блоков", "description": "Расшифровка всех предохранителей CS55 Plus в салоне и под капотом с живым поиском." },
+    "oshibki": { "title": "Коды ошибок OBD-II и детские болячки Changan CS55 Plus / Uni-S", "description": "Частые коды ошибок (P0300, P0171, P0299, P0420, P0700, C0035, U0100) и типовые неисправности." },
+    "shiny": { "title": "Шины, диски (5×114.3, ЦО 67.1, ET45), давление и АКБ Changan CS55 Plus", "description": "Размеры шин и дисков R17, R18, R19, разболтовка 5×114.3, шинный калькулятор и подбор АКБ L2." }
+  },
+  "engines": [
+    { "id": "jl473zq7", "code": "JL473ZQ7", "name": "1.5T Blue Core (181 л.с., 7DCT)", "displacement": "1.5 л (1494 см³)", "fuel": "Бензин АИ-92/95", "powerHp": 181, "torqueNm": 280, "drive": "2WD", "transmission": "7DCT (мокрый робот)", "oilVolumeL": 4.2, "powertrainType": "ice", "taxPowerHp": 181, "notes": "Прямой впрыск (GDI), цепной ГРМ. Строго масло 0W-20 API SP и предпочтительно АИ-95." }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Замена масла после обкатки.", "estimatedDealerWorkRub": 3500, "estimatedIndependentWorkRub": 1900, "tasks": [{ "name": "Моторное масло 0W-20 (4.2 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ежегодное ТО", "description": "Масло, масляный и салонный фильтры.", "estimatedDealerWorkRub": 7100, "estimatedIndependentWorkRub": 3400, "tasks": [{ "name": "Моторное масло (4.2 л)", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "Расширенное ТО (воздушный фильтр)", "description": "Замена воздушного фильтра и обслуживание суппортов.", "estimatedDealerWorkRub": 9000, "estimatedIndependentWorkRub": 4300, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Смазка направляющих суппортов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "Среднее ТО (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости DOT-4.", "estimatedDealerWorkRub": 12800, "estimatedIndependentWorkRub": 6200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "Крупное ТО-40 (робот 7DCT)", "description": "Замена масла в мокром роботе 7DCT.", "estimatedDealerWorkRub": 16500, "estimatedIndependentWorkRub": 8200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в роботе 7DCT", "action": "replace", "fluidId": "dct-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "Плановое ТО + ходовая", "description": "Проверка подвески и тормозных колодок.", "estimatedDealerWorkRub": 9600, "estimatedIndependentWorkRub": 4600, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка подвески", "action": "check", "consumableId": "stab-links" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (свечи, антифриз, тормозная)", "description": "Замена антифриза, тормозной и свечей.", "estimatedDealerWorkRub": 20200, "estimatedIndependentWorkRub": 10200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "Плановое ТО + диски", "description": "Замер толщины тормозных дисков.", "estimatedDealerWorkRub": 10100, "estimatedIndependentWorkRub": 4800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Замер дисков", "action": "check", "consumableId": "front-discs" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "Крупное ТО-80 (7DCT и ремень)", "description": "Повторная замена масла в 7DCT и приводного ремня.", "estimatedDealerWorkRub": 19500, "estimatedIndependentWorkRub": 9800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в 7DCT", "action": "replace", "fluidId": "dct-oil" }, { "name": "Приводной ремень", "action": "replace", "consumableId": "drive-belt" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости.", "estimatedDealerWorkRub": 13400, "estimatedIndependentWorkRub": 6500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (проверка ГРМ)", "description": "Контроль цепи ГРМ, чистка дросселя, эндоскопия.", "estimatedDealerWorkRub": 18200, "estimatedIndependentWorkRub": 9000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка цепи ГРМ и катализатора", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter", "category": "Фильтры", "name": "Масляный фильтр двигателя (1.5T Blue Core)", "oemNumber": "1012010-M01", "oemBrand": "Changan", "approxOemPriceRub": 740, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 610/3", "tier": "premium", "approxPriceRub": 820 }, { "brand": "Filtron", "partNumber": "OP 575", "tier": "optimal", "approxPriceRub": 440 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "1109190-M01", "oemBrand": "Changan", "approxOemPriceRub": 1080, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95101", "tier": "optimal", "approxPriceRub": 610 }, { "brand": "Miles", "partNumber": "AFAD271", "tier": "budget", "approxPriceRub": 480 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "8119010-M01", "oemBrand": "Changan", "approxOemPriceRub": 1150, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF002CHA", "tier": "optimal", "approxPriceRub": 850 }, { "brand": "BIG Filter", "partNumber": "GB-9996C", "tier": "budget", "approxPriceRub": 520 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "3501110-M01", "oemBrand": "Changan", "approxOemPriceRub": 4400, "unit": "компл.", "compatibleEngines": ["jl473zq7"], "intervalKm": 35000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4388", "tier": "optimal", "approxPriceRub": 2650 }, { "brand": "NIBK", "partNumber": "PN0722", "tier": "premium", "approxPriceRub": 3850 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "3502110-M01", "oemBrand": "Changan", "approxOemPriceRub": 3500, "unit": "компл.", "compatibleEngines": ["jl473zq7"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4389", "tier": "optimal", "approxPriceRub": 2150 }, { "brand": "Miles", "partNumber": "E410511", "tier": "budget", "approxPriceRub": 1620 }] },
+    { "id": "front-discs", "category": "Тормозная система", "name": "Передние тормозные диски (1 шт.)", "oemNumber": "3501105-M01", "oemBrand": "Changan", "approxOemPriceRub": 6400, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 70000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SD4388", "tier": "optimal", "approxPriceRub": 4450 }, { "brand": "Miles", "partNumber": "K002229", "tier": "budget", "approxPriceRub": 3650 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "3707100-N01", "oemBrand": "Changan", "approxOemPriceRub": 4600, "unit": "компл. 4 шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 30000, "analogs": [{ "brand": "NGK", "partNumber": "ILZKAR8J8SY", "tier": "premium", "approxPriceRub": 5400 }, { "brand": "TORCH", "partNumber": "LD7RIU", "tier": "optimal", "approxPriceRub": 2200 }] },
+    { "id": "drive-belt", "category": "Трансмиссия и ремни", "name": "Приводной ремень навесного оборудования", "oemNumber": "1025100-N01", "oemBrand": "Changan", "approxOemPriceRub": 2100, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 80000, "analogs": [{ "brand": "Gates", "partNumber": "6PK1240", "tier": "premium", "approxPriceRub": 1850 }, { "brand": "Contitech", "partNumber": "6PK1240", "tier": "optimal", "approxPriceRub": 1750 }] },
+    { "id": "stab-links", "category": "Подвеска и рулевое", "name": "Стойка переднего стабилизатора", "oemNumber": "2906110-M01", "oemBrand": "Changan", "approxOemPriceRub": 1800, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 45000, "analogs": [{ "brand": "CTR", "partNumber": "CL0718", "tier": "premium", "approxPriceRub": 1450 }, { "brand": "Lynxauto", "partNumber": "C7638LR", "tier": "optimal", "approxPriceRub": 1050 }] },
+    { "id": "battery-65ah", "category": "Электрика и АКБ", "name": "Аккумулятор 60–65 А·ч (L2)", "oemNumber": "3703010-M01", "oemBrand": "Changan", "approxOemPriceRub": 11200, "unit": "шт.", "compatibleEngines": ["jl473zq7"], "intervalKm": 60000, "analogs": [{ "brand": "Mutlu", "partNumber": "L2.63.060.A", "tier": "optimal", "approxPriceRub": 9200 }, { "brand": "Topla", "partNumber": "118066", "tier": "premium", "approxPriceRub": 10500 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil", "system": "Двигатель", "name": "Моторное масло", "viscosity": "0W-20", "specifications": ["API SP", "ILSAC GF-6A", "ACEA C5"], "volumeL": "4.2 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["jl473zq7"], "approxPriceRub": 4200, "recommendedBrands": ["LUKOIL Genesis Armortech JP 0W-20", "ZIC Zero 20 0W-20", "S-Oil 7 Red #9 SP"], "recommendedProducts": [{ "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }, { "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }], "notes": "Для прямого впрыска Blue Core обязателен допуск API SP (против LSPI)." },
+    { "id": "dct-oil", "system": "Коробка передач", "name": "Масло для робота 7DCT", "viscosity": "DCTF", "specifications": ["Changan 7DCTF", "BOT 351 C4"], "volumeL": "4.5–5.0 л", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["jl473zq7"], "approxPriceRub": 7200, "recommendedBrands": ["ZIC DCTF Multi", "LUKOIL DCTF"], "recommendedProducts": [{ "brand": "ZIC", "name": "DCTF Multi (4 л)", "sku": "162665", "approxPriceRub": 4600 }, { "brand": "LUKOIL", "name": "DCTF (4 л)", "sku": "3689578", "approxPriceRub": 4200 }] },
+    { "id": "coolant", "system": "Охлаждение", "name": "Антифриз", "viscosity": "Готовый раствор -40 °C", "specifications": ["G12+", "OAT"], "volumeL": "7.0–7.5 л", "intervalKm": 60000, "intervalMonths": 60, "compatibleEngines": ["jl473zq7"], "approxPriceRub": 2500, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["jl473zq7"], "approxPriceRub": 980, "recommendedBrands": ["ATE SL.6", "Rosdot 6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Блок предохранителей в салоне",
+      "location": "Слева под приборной панелью",
+      "accessTip": "Откройте сервисную крышку слева от руля.",
+      "imageNote": "Схема слотов на крышке.",
+      "fuses": [
+        { "slot": "IF02", "amperage": "10A", "type": "micro", "consumer": "Разъём OBD-II", "symptom": "Не питается сканер" },
+        { "slot": "IF05", "amperage": "15A", "type": "micro", "consumer": "Прикуриватель / 12В", "symptom": "Нет питания 12В" },
+        { "slot": "IF07", "amperage": "10A", "type": "micro", "consumer": "USB и зарядка", "symptom": "Не заряжаются устройства" },
+        { "slot": "IF11", "amperage": "20A", "type": "micro", "consumer": "Обогрев передних сидений", "symptom": "Нет подогрева" },
+        { "slot": "IF16", "amperage": "15A", "type": "micro", "consumer": "Мультимедийный экран", "symptom": "Чёрный экран ГУ" },
+        { "slot": "IF20", "amperage": "15A", "type": "micro", "consumer": "Стеклоомыватель", "symptom": "Не брызгает омывайка" },
+        { "slot": "IF29", "amperage": "10A", "type": "micro", "consumer": "Камеры 360° и парктроники", "symptom": "Нет картинки" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Блок предохранителей под капотом",
+      "location": "Слева в моторном отсеке около АКБ",
+      "accessTip": "Нажмите фиксаторы и снимите крышку.",
+      "imageNote": "Крупные вставки проверяйте при снятой клемме АКБ.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Вентилятор охлаждения", "symptom": "Перегрев двигателя" },
+        { "slot": "EF08", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "Не запускается" },
+        { "slot": "EF11", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троение, P0300" },
+        { "slot": "EF14", "amperage": "20A", "type": "micro", "consumer": "ЭБУ двигателя (ECM)", "symptom": "Ошибка U0100" },
+        { "slot": "EF25", "amperage": "40A", "type": "maxi", "consumer": "Блок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R01", "amperage": "Relay", "type": "relay", "consumer": "Главное реле зажигания", "symptom": "Нет питания ЭБУ" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация"], "causes": ["Свечи, катушки, топливо"], "solutions": ["Проверка свечей и катушек"] },
+    { "code": "P0171", "title": "Бедная смесь (Банк 1)", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Расход выше"], "causes": ["Подсос воздуха"], "solutions": ["Дымогенератор впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбина", "severity": "medium", "canDrive": true, "symptoms": ["Нет тяги"], "causes": ["Патрубок наддува"], "solutions": ["Опрессовка"] },
+    { "code": "P0420", "title": "Низкая эффективность катализатора", "system": "Двигатель / выхлоп", "severity": "low", "canDrive": true, "symptoms": ["Check Engine"], "causes": ["Износ катализатора"], "solutions": ["Эндоскопия"] },
+    { "code": "P0700", "title": "Ошибка от блока 7DCT", "system": "КПП / 7DCT", "severity": "high", "canDrive": false, "symptoms": ["Аварийный режим"], "causes": ["Код в TCM"], "solutions": ["Считать TCM, проверить DCTF"] },
+    { "code": "C0035", "title": "Датчик ABS переднего левого колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["ABS/ESP"], "causes": ["Грязь или обрыв"], "solutions": ["Очистить ступицу"] },
+    { "code": "U0100", "title": "Потеря связи с ECM", "system": "CAN-шина / электрика", "severity": "high", "canDrive": false, "symptoms": ["Гирлянда ошибок"], "causes": ["Просадка АКБ"], "solutions": ["Проверить АКБ и EF14"] }
+  ],
+  "commonIssues": [
+    { "id": "dct-lowspeed", "title": "Небольшие заминки 7DCT при старте в горку / в пробках", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Трансмиссия", "description": "Характерная особенность мокрого робота Changan.", "fix": "Замена масла DCTF раз в 40 000 км и адаптация.", "approxCostRub": "5 500–9 000 ₽" },
+    { "id": "winter-warmth", "title": "Долгий прогрев салона на холостом ходу зимой", "mileageRange": "Зимой", "frequency": "Частая", "system": "Климат", "description": "Высокий КПД мотора 1.5T.", "fix": "Использование автозапуска и штатных обогревов.", "approxCostRub": "0 ₽" },
+    { "id": "stiff-r19", "title": "Жёсткая отработка неровностей на штатных R19", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Шины", "description": "Профиль 225/55 R19 чувствует стыки.", "fix": "Переход на зимние 225/60 R18.", "approxCostRub": "от 38 000 ₽" },
+    { "id": "brake-squeal", "title": "Скрип штатных колодок", "mileageRange": "10 000–35 000 км", "frequency": "Средняя", "system": "Тормоза", "description": "В сырую погоду на малых скоростях.", "fix": "Замена на Sangsin SP4388.", "approxCostRub": "3 500–5 500 ₽" },
+    { "id": "paint-chips", "title": "Тонкий слой ЛКП на капоте", "mileageRange": "Любой пробег", "frequency": "Средняя", "system": "Кузов", "description": "Появляются сколы на трассе.", "fix": "Полиуретановая плёнка на зоны риска.", "approxCostRub": "15 000–30 000 ₽" }
+  ],
+  "faq": [
+    { "question": "Какое масло лить в Changan CS55 Plus / Uni-S?", "answer": "Синтетику 0W-20 с допуском API SP (объём при замене — 4.2 л)." },
+    { "question": "Когда менять масло в роботе 7DCT на CS55 Plus?", "answer": "Оптимальный интервал в РФ — каждые 40 000 км (~4.5–5.0 л DCTF)." },
+    { "question": "Какая разболтовка и вылет дисков на CS55 Plus?", "answer": "5×114.3, ЦО 67.1 мм, штатный вылет ET45. Заводской размер: 225/55 R19." },
+    { "question": "Какой бензин заливать?", "answer": "Формально допустим АИ-92, но из-за прямого впрыска и турбины (181 л.с.) рекомендуется АИ-95." },
+    { "question": "Какой аккумулятор подходит на CS55 Plus?", "answer": "Европейский корпус L2 (242×175×190 мм), обратная полярность, 60–65 А·ч." },
+    { "question": "Где находится предохранитель прикуривателя?", "answer": "В салонном блоке слева под приборной панелью, позиция IF05 (15A)." },
+    { "question": "Сколько стоит ТО-1 на CS55 Plus?", "answer": "В профильном сервисе с аналогами около 9 000–12 000 ₽, у дилера — 15 000–19 000 ₽." }
+  ]
+}
