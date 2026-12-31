@@ -8,7 +8,8 @@ interface Props {
 
 const { defaultModelId = ALL_MODELS[0]?.id || '', lockModel = false } = Astro.props;
 
-const modelsPayload = ALL_MODELS.filter((m) => m.wheelsAndBattery).map((m) => ({
+const sourceModels = lockModel ? ALL_MODELS.filter((m) => m.id === defaultModelId) : ALL_MODELS;
+const modelsPayload = sourceModels.filter((m) => m.wheelsAndBattery).map((m) => ({
   id: m.id,
   name: `${m.brand.name} ${m.name}`,
   clearanceMm: m.groundClearanceMm,
