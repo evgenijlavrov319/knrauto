@@ -1,0 +1,1175 @@
+{
+  "id": "lynk-co-03",
+  "brand": {
+    "slug": "lynk-co",
+    "name": "Lynk & Co",
+    "nameRu": "Линк энд Ко",
+    "country": "Китай"
+  },
+  "slug": "03",
+  "name": "03",
+  "nameRu": "03",
+  "generation": "I–II поколение",
+  "years": "2021–2026",
+  "bodyType": "Седан C-класса (CMA)",
+  "popularityRank": 191,
+  "updatedAt": "2026-12-31",
+  "summary": "Lynk & Co 03 (2021–2026) — седан c-класса (cma) с двигателем JLH-4G20TDC (254 л.с.) и трансмиссией 7DCT / 8АКПП.",
+  "assembly": "Китай (официальные поставки / импорт)",
+  "groundClearanceMm": 145,
+  "tankVolumeL": 50,
+  "techSpecs": [
+    {
+      "label": "Двигатель",
+      "value": "JLH-4G20TDC (254 л.с.)"
+    },
+    {
+      "label": "Коробка передач",
+      "value": "7DCT / 8АКПП"
+    },
+    {
+      "label": "Масло ДВС",
+      "value": "0W-20 (5.6 л)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "115–125 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "5×108, ЦО 63.4 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "225/45 R18"
+    },
+    {
+      "label": "АКБ",
+      "value": "70 А·ч (AGM) (Европейский L3 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "145 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "50 л (Бензин АИ-95)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "63.4 мм",
+    "fasteners": "Болт/гайка M12×1.5 (ключ 19)",
+    "wheelTorqueNm": "115–125 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Докатка",
+    "sizes": [
+      {
+        "rim": "7.5J × R18",
+        "tire": "225/45 R18",
+        "width": "7.5J",
+        "offsetEt": "ET45",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "278 × 175 × 190 мм (L3 AGM)",
+      "capacityAh": "70 А·ч (AGM)",
+      "ccaA": "720–760 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L3 AGM",
+      "notes": "Обязательна технология AGM для стабильного питания электроники.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 70 А·ч 760A (L3)",
+          "sku": "EK700",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 70 А·ч 760A",
+          "sku": "570901076",
+          "approxPriceRub": 19500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "EFB 70 А·ч 660A (L3)",
+          "sku": "L3.70.066.A",
+          "approxPriceRub": 10800
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "Задний ход",
+        "type": "LED / W16W",
+        "note": "По комплектации"
+      },
+      {
+        "position": "Подсветка номера",
+        "type": "LED",
+        "note": "Штатная светодиодная"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "Lynk & Co 03 (2021–2026): ТО, расходники, масла, шины, предохранители и ошибки",
+      "description": "Справочник владельца Lynk & Co 03 (JLH-4G20TDC, 7DCT / 8АКПП): регламент ТО, артикулы, аналоги, масло 0W-20, шины 5×108, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО Lynk & Co 03 (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания Линк энд Ко 03 до 100 000 км: JLH-4G20TDC, КПП, фильтры, жидкости."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги Lynk & Co 03: фильтры, колодки, свечи, АКБ",
+      "description": "OEM-артикулы и аналоги на Lynk & Co 03 с поиском на Ozon, Яндекс Маркете и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в Lynk & Co 03: JLH-4G20TDC (5.6 л), КПП, антифриз",
+      "description": "Допуски и объёмы жидкостей Линк энд Ко 03."
+    },
+    "predohraniteli": {
+      "title": "Предохранители Lynk & Co 03: интерактивная SVG-схема блоков",
+      "description": "Схема предохранителей салона и капота Lynk & Co 03 с живым поиском."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки Lynk & Co 03",
+      "description": "Коды ошибок и особенности эксплуатации Lynk & Co 03 в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (5×108, ЦО 63.4 мм), давление и АКБ Lynk & Co 03",
+      "description": "Размеры шин 225/45 R18, момент затяжки 115–125 Н·м, шинный калькулятор."
+    }
+  },
+  "engines": [
+    {
+      "id": "jlh-4g20tdc",
+      "code": "JLH-4G20TDC",
+      "name": "2.0T л (254 л.с.)",
+      "displacement": "2.0T л",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 254,
+      "torqueNm": 350,
+      "drive": "2WD",
+      "transmission": "7DCT / 8АКПП",
+      "oilVolumeL": 5.6
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после обкатки и осмотр ходовой.",
+      "estimatedDealerWorkRub": 4600,
+      "estimatedIndependentWorkRub": 2300,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Плановая замена масла и фильтров.",
+      "estimatedDealerWorkRub": 9200,
+      "estimatedIndependentWorkRub": 4600,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка воздушного фильтра",
+          "action": "check",
+          "consumableId": "air-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (воздушный фильтр + суппорты)",
+      "description": "Замена воздушного фильтра и чистка направляющих суппортов.",
+      "estimatedDealerWorkRub": 11224,
+      "estimatedIndependentWorkRub": 5612,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр ДВС",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Смазка направляющих суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости DOT-4 LV.",
+      "estimatedDealerWorkRub": 15180,
+      "estimatedIndependentWorkRub": 7590,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "ТО-40 (обслуживание КПП)",
+      "description": "Профилактическая замена масла в КПП.",
+      "estimatedDealerWorkRub": 17020,
+      "estimatedIndependentWorkRub": 8510,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в АКПП Aisin 8AT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + ходовая)",
+      "description": "Осмотр колодок, дисков и подвески.",
+      "estimatedDealerWorkRub": 11776,
+      "estimatedIndependentWorkRub": 5888,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Осмотр тормозов",
+          "action": "check",
+          "consumableId": "front-pads"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз, свечи, тормозная)",
+      "description": "Комплексное обновление технических жидкостей.",
+      "estimatedDealerWorkRub": 27600,
+      "estimatedIndependentWorkRub": 13800,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Антифриз",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + подвеска)",
+      "description": "Диагностика сайлентблоков и рулевой рейки.",
+      "estimatedDealerWorkRub": 11960,
+      "estimatedIndependentWorkRub": 5980,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "ТО-80 (повторное ТО КПП)",
+      "description": "Повторное обновление масел трансмиссии.",
+      "estimatedDealerWorkRub": 20240,
+      "estimatedIndependentWorkRub": 10120,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в АКПП Aisin 8AT",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости.",
+      "estimatedDealerWorkRub": 16100,
+      "estimatedIndependentWorkRub": 8050,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Диагностика ГРМ, мойка радиаторов и проверка ходовой.",
+      "estimatedDealerWorkRub": 22080,
+      "estimatedIndependentWorkRub": 11040,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика ГРМ, радиаторов и ходовой",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (JLH-4G20TDC)",
+      "oemNumber": "LYNK-CO-1012010",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 1350,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 712/94",
+          "tier": "premium",
+          "approxPriceRub": 820
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-1197",
+          "tier": "optimal",
+          "approxPriceRub": 480
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "LYNK-CO-1109100",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 1650,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95114",
+          "tier": "optimal",
+          "approxPriceRub": 680
+        },
+        {
+          "brand": "Nordfil",
+          "partNumber": "AN1241",
+          "tier": "budget",
+          "approxPriceRub": 540
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "LYNK-CO-8107000",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 1550,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF003CHR",
+          "tier": "optimal",
+          "approxPriceRub": 740
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9991C",
+          "tier": "budget",
+          "approxPriceRub": 520
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "LYNK-CO-3501080",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 7200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 35000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4258",
+          "tier": "optimal",
+          "approxPriceRub": 2950
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN28014",
+          "tier": "premium",
+          "approxPriceRub": 4200
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "LYNK-CO-3502080",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 5200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 50000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4259",
+          "tier": "optimal",
+          "approxPriceRub": 2450
+        },
+        {
+          "brand": "Marshall",
+          "partNumber": "M2623820",
+          "tier": "budget",
+          "approxPriceRub": 1850
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "LYNK-CO-3707110",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 6200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 30000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 4850
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2250
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 / 450 мм)",
+      "oemNumber": "LYNK-CO-5205100",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 2500,
+      "unit": "пара",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 863 S",
+          "tier": "premium",
+          "approxPriceRub": 2200
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF600 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1050
+        }
+      ]
+    },
+    {
+      "id": "battery-oem",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор 12В (70 А·ч (AGM), Европейский L3 AGM)",
+      "oemNumber": "3703010-L3AGM",
+      "oemBrand": "Lynk & Co",
+      "approxOemPriceRub": 22500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK700",
+          "tier": "optimal",
+          "approxPriceRub": 16800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "570901076",
+          "tier": "premium",
+          "approxPriceRub": 19500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (JLH-4G20TDC)",
+      "viscosity": "0W-20",
+      "specifications": [
+        "VCC RBS0-2AE",
+        "ACEA C5"
+      ],
+      "volumeL": "5.6 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "jlh-4g20tdc"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "ZIC Top 0W-20"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "Top 0W-20 (4 л)",
+          "sku": "162679",
+          "approxPriceRub": 4950
+        }
+      ],
+      "notes": "В городских условиях РФ рекомендуем интервал замены 7 500–8 000 км."
+    },
+    {
+      "id": "trans-oil",
+      "system": "Коробка передач",
+      "name": "Масло в АКПП Aisin 8AT",
+      "viscosity": "ATF AW-1 / WS",
+      "specifications": [
+        "Aisin AW-1",
+        "Toyota WS"
+      ],
+      "volumeL": "4.0 л (частичная)",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "ZIC ATF Multi LF"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ZIC",
+          "name": "ATF Multi LF (4 л)",
+          "sku": "162665",
+          "approxPriceRub": 3650
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (антифриз)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "OAT / G12+"
+      ],
+      "volumeL": "6.5–8.0 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 2400,
+      "recommendedBrands": [
+        "Coolstream Premium"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "Premium (5 кг)",
+          "sku": "CS-010102",
+          "approxPriceRub": 1950
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 1150,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную крышку.",
+      "imageNote": "Цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F04",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Прикуриватель / 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F11",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB и зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F15",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Мультимедиа и приборка",
+          "symptom": "Чёрный экран ГУ"
+        },
+        {
+          "slot": "F19",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев сидений",
+          "symptom": "Не греют сиденья"
+        },
+        {
+          "slot": "F22",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F26",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев руля / стёкла",
+          "symptom": "Не работает привод"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева под капотом рядом с АКБ",
+      "accessTip": "Нажмите защёлки и снимите крышку.",
+      "imageNote": "Силовые цепи ДВС и ABS.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Вентилятор радиатора",
+          "symptom": "Перегрев ДВС"
+        },
+        {
+          "slot": "EF06",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос",
+          "symptom": "Не запускается"
+        },
+        {
+          "slot": "EF10",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Катушки зажигания",
+          "symptom": "Троит / не заводится"
+        },
+        {
+          "slot": "EF14",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев лобового стекла",
+          "symptom": "Не греет лобовое"
+        },
+        {
+          "slot": "EF19",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев заднего стекла",
+          "symptom": "Не работает цепь"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Блок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Реле стартера",
+          "symptom": "Стартер молчит"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация, Check Engine"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "Замена свечей, качественное топливо"
+      ]
+    },
+    {
+      "code": "P0171",
+      "title": "Бедная смесь",
+      "system": "Двигатель / топливная",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Рост расхода"
+      ],
+      "causes": [
+        "Подсос воздуха"
+      ],
+      "solutions": [
+        "Опрессовка впуска"
+      ]
+    },
+    {
+      "code": "P0299",
+      "title": "Недодув турбины",
+      "system": "Двигатель / турбо",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Вялый разгон"
+      ],
+      "causes": [
+        "Патрубок интеркулера"
+      ],
+      "solutions": [
+        "Осмотр впуска"
+      ]
+    },
+    {
+      "code": "P0700",
+      "title": "Ошибка КПП (7DCT / 8АКПП)",
+      "system": "КПП / трансмиссия",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Пинки, аварийный режим"
+      ],
+      "causes": [
+        "Перегрев / уровень масла"
+      ],
+      "solutions": [
+        "Диагностика TCU"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Горят ABS/ESP"
+      ],
+      "causes": [
+        "Грязь / обрыв"
+      ],
+      "solutions": [
+        "Очистка / замена"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с ECM",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Не запускается"
+      ],
+      "causes": [
+        "Слабая АКБ"
+      ],
+      "solutions": [
+        "Проверка АКБ и массы"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "thin-paint",
+      "title": "Чувствительное ЛКП на капоте",
+      "mileageRange": "0–30 000 км",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Сколы при трассовой езде.",
+      "fix": "Оклейка бронеплёнкой.",
+      "approxCostRub": "18 000–35 000 ₽"
+    },
+    {
+      "id": "brakes-rust",
+      "title": "Закисание направляющих суппортов",
+      "mileageRange": "20 000–45 000 км",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Реагенты вызывают неравномерный износ.",
+      "fix": "Чистка и смазка на ТО-2.",
+      "approxCostRub": "1 500–3 500 ₽"
+    },
+    {
+      "id": "arch-noise",
+      "title": "Умеренная шумоизоляция арок",
+      "mileageRange": "0 км",
+      "frequency": "Средняя",
+      "system": "Комфорт",
+      "description": "Гул шин на трассе.",
+      "fix": "Шумоизоляция подкрылков.",
+      "approxCostRub": "12 000–22 000 ₽"
+    },
+    {
+      "id": "multimedia-fw",
+      "title": "Подвисания ГУ в мороз",
+      "mileageRange": "Любой",
+      "frequency": "Средняя",
+      "system": "Электроника",
+      "description": "Медленный отклик до прогрева.",
+      "fix": "Обновление ПО.",
+      "approxCostRub": "0–2 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько масла нужно в Lynk & Co 03?",
+      "answer": "В JLH-4G20TDC заливается 5.6 л масла 0W-20."
+    },
+    {
+      "question": "Какое топливо лить в Линк энд Ко 03?",
+      "answer": "Бензин АИ-95 (бак 50 л)."
+    },
+    {
+      "question": "Разболтовка и шины на Lynk & Co 03?",
+      "answer": "5×108, ЦО 63.4 мм, вылет ET45, момент 115–125 Н·м. Размеры: 225/45 R18."
+    },
+    {
+      "question": "Когда менять масло в КПП (7DCT / 8АКПП)?",
+      "answer": "Каждые 60000 км."
+    },
+    {
+      "question": "Какой аккумулятор подходит для Lynk & Co 03?",
+      "answer": "Европейский L3 AGM (278 × 175 × 190 мм (L3 AGM)), 70 А·ч (AGM)."
+    },
+    {
+      "question": "Какой клиренс у Lynk & Co 03?",
+      "answer": "145 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на Lynk & Co 03?",
+      "answer": "В профильном сервисе — около 9 100–13 100 ₽."
+    }
+  ]
+}

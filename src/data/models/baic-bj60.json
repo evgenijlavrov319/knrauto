@@ -1,0 +1,1220 @@
+{
+  "id": "baic-bj60",
+  "brand": {
+    "slug": "baic",
+    "name": "BAIC",
+    "nameRu": "БАИК",
+    "country": "Китай"
+  },
+  "slug": "bj60",
+  "name": "BJ60",
+  "nameRu": "БДжей60",
+  "generation": "I–II поколение",
+  "years": "2024–2026",
+  "bodyType": "Полноразмерный рамный внедорожник",
+  "popularityRank": 178,
+  "updatedAt": "2026-12-31",
+  "summary": "BAIC BJ60 (2024–2026) — полноразмерный рамный внедорожник с двигателем 4K31TD (266 л.с.) и трансмиссией 8АКПП ZF.",
+  "assembly": "Китай (официальные поставки / импорт)",
+  "groundClearanceMm": 215,
+  "tankVolumeL": 85,
+  "techSpecs": [
+    {
+      "label": "Двигатель",
+      "value": "4K31TD (266 л.с.)"
+    },
+    {
+      "label": "Коробка передач",
+      "value": "8АКПП ZF"
+    },
+    {
+      "label": "Масло ДВС",
+      "value": "5W-30 (5.2 л)"
+    },
+    {
+      "label": "Момент колёс",
+      "value": "130–140 Н·м"
+    },
+    {
+      "label": "Разболтовка",
+      "value": "6×139.7, ЦО 100.1 мм"
+    },
+    {
+      "label": "Шины (штатные)",
+      "value": "275/50 R20"
+    },
+    {
+      "label": "АКБ",
+      "value": "80–85 А·ч (AGM) (Европейский L4 AGM)"
+    },
+    {
+      "label": "Клиренс",
+      "value": "215 мм"
+    },
+    {
+      "label": "Топливный бак",
+      "value": "85 л (Бензин АИ-95)"
+    }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "6×139.7",
+    "centerBoreMm": "100.1 мм",
+    "fasteners": "Гайка M14×1.5 (ключ 21)",
+    "wheelTorqueNm": "130–140 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Полноразмерное",
+    "sizes": [
+      {
+        "rim": "8.0J × R20",
+        "tire": "275/50 R20",
+        "width": "8.0J",
+        "offsetEt": "ET30",
+        "type": "Штатный"
+      }
+    ],
+    "battery": {
+      "dimensionsMm": "315 × 175 × 190 мм (L4 AGM)",
+      "capacityAh": "80–85 А·ч (AGM)",
+      "ccaA": "800–850 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L4 AGM",
+      "notes": "Усиленная AGM-батарея для рамных внедорожников, пикапов и дизелей.",
+      "analogs": [
+        {
+          "brand": "Exide",
+          "model": "AGM 80 А·ч 800A (L4)",
+          "sku": "EK800",
+          "approxPriceRub": 19800
+        },
+        {
+          "brand": "Varta",
+          "model": "Silver Dynamic AGM 80 А·ч 800A",
+          "sku": "580901080",
+          "approxPriceRub": 23500
+        },
+        {
+          "brand": "Mutlu",
+          "model": "AGM 80 А·ч 800A (L4)",
+          "sku": "AGM.L4.80.080.A",
+          "approxPriceRub": 17500
+        }
+      ]
+    },
+    "lamps": [
+      {
+        "position": "Ближний / дальний свет",
+        "type": "LED-модуль",
+        "note": "Неразборная блок-фара"
+      },
+      {
+        "position": "Задний ход",
+        "type": "LED / W16W",
+        "note": "По комплектации"
+      },
+      {
+        "position": "Подсветка номера",
+        "type": "LED",
+        "note": "Штатная светодиодная"
+      }
+    ]
+  },
+  "seo": {
+    "overview": {
+      "title": "BAIC BJ60 (2024–2026): ТО, расходники, масла, шины, предохранители и ошибки",
+      "description": "Справочник владельца BAIC BJ60 (4K31TD, 8АКПП ZF): регламент ТО, артикулы, аналоги, масло 5W-30, шины 6×139.7, предохранители и OBD-II."
+    },
+    "to": {
+      "title": "Регламент ТО BAIC BJ60 (ТО-0 — ТО-10) + калькулятор",
+      "description": "График обслуживания БАИК БДжей60 до 100 000 км: 4K31TD, КПП, фильтры, жидкости."
+    },
+    "rashodniki": {
+      "title": "Расходники и аналоги BAIC BJ60: фильтры, колодки, свечи, АКБ",
+      "description": "OEM-артикулы и аналоги на BAIC BJ60 с поиском на Ozon, Яндекс Маркете и Autodoc."
+    },
+    "maslo": {
+      "title": "Какое масло лить в BAIC BJ60: 4K31TD (5.2 л), КПП, антифриз",
+      "description": "Допуски и объёмы жидкостей БАИК БДжей60."
+    },
+    "predohraniteli": {
+      "title": "Предохранители BAIC BJ60: интерактивная SVG-схема блоков",
+      "description": "Схема предохранителей салона и капота BAIC BJ60 с живым поиском."
+    },
+    "oshibki": {
+      "title": "Ошибки OBD-II и детские болячки BAIC BJ60",
+      "description": "Коды ошибок и особенности эксплуатации BAIC BJ60 в РФ."
+    },
+    "shiny": {
+      "title": "Шины, диски (6×139.7, ЦО 100.1 мм), давление и АКБ BAIC BJ60",
+      "description": "Размеры шин 275/50 R20, момент затяжки 130–140 Н·м, шинный калькулятор."
+    }
+  },
+  "engines": [
+    {
+      "id": "4k31td",
+      "code": "4K31TD",
+      "name": "2.0T + 48V (266 л.с.)",
+      "displacement": "2.0T + 48V",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 266,
+      "torqueNm": 406,
+      "drive": "4WD",
+      "transmission": "8АКПП ZF",
+      "oilVolumeL": 5.2
+    }
+  ],
+  "maintenance": [
+    {
+      "code": "ТО-0",
+      "mileageKm": 5000,
+      "months": 6,
+      "title": "Нулевое ТО (обкатка)",
+      "description": "Замена масла после обкатки и осмотр ходовой.",
+      "estimatedDealerWorkRub": 5100,
+      "estimatedIndependentWorkRub": 2550,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-1",
+      "mileageKm": 10000,
+      "months": 12,
+      "title": "Базовое ТО-10",
+      "description": "Плановая замена масла и фильтров.",
+      "estimatedDealerWorkRub": 10200,
+      "estimatedIndependentWorkRub": 5100,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Проверка воздушного фильтра",
+          "action": "check",
+          "consumableId": "air-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-2",
+      "mileageKm": 20000,
+      "months": 24,
+      "title": "ТО-20 (воздушный фильтр + суппорты)",
+      "description": "Замена воздушного фильтра и чистка направляющих суппортов.",
+      "estimatedDealerWorkRub": 12444,
+      "estimatedIndependentWorkRub": 6222,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр ДВС",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Смазка направляющих суппортов",
+          "action": "service"
+        }
+      ]
+    },
+    {
+      "code": "ТО-3",
+      "mileageKm": 30000,
+      "months": 36,
+      "title": "ТО-30 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости DOT-4 LV.",
+      "estimatedDealerWorkRub": 16830,
+      "estimatedIndependentWorkRub": 8415,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-4",
+      "mileageKm": 40000,
+      "months": 48,
+      "title": "Крупное ТО-40 (КПП и 4WD)",
+      "description": "Замена масла в КПП, муфте/раздатке и редукторах.",
+      "estimatedDealerWorkRub": 21930,
+      "estimatedIndependentWorkRub": 10965,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в АКПП ZF 8HP",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-5",
+      "mileageKm": 50000,
+      "months": 60,
+      "title": "ТО-50 (плановое + ходовая)",
+      "description": "Осмотр колодок, дисков и подвески.",
+      "estimatedDealerWorkRub": 13056,
+      "estimatedIndependentWorkRub": 6528,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Осмотр тормозов",
+          "action": "check",
+          "consumableId": "front-pads"
+        }
+      ]
+    },
+    {
+      "code": "ТО-6",
+      "mileageKm": 60000,
+      "months": 72,
+      "title": "Большое ТО-60 (антифриз, свечи, тормозная)",
+      "description": "Комплексное обновление технических жидкостей.",
+      "estimatedDealerWorkRub": 30600,
+      "estimatedIndependentWorkRub": 15300,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Антифриз",
+          "action": "replace",
+          "fluidId": "coolant"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-7",
+      "mileageKm": 70000,
+      "months": 84,
+      "title": "ТО-70 (плановое + подвеска)",
+      "description": "Диагностика сайлентблоков и рулевой рейки.",
+      "estimatedDealerWorkRub": 13260,
+      "estimatedIndependentWorkRub": 6630,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        }
+      ]
+    },
+    {
+      "code": "ТО-8",
+      "mileageKm": 80000,
+      "months": 96,
+      "title": "Крупное ТО-80 (КПП и 4WD)",
+      "description": "Повторное обновление масел трансмиссии.",
+      "estimatedDealerWorkRub": 22440,
+      "estimatedIndependentWorkRub": 11220,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Масло в АКПП ZF 8HP",
+          "action": "replace",
+          "fluidId": "trans-oil"
+        },
+        {
+          "name": "Масло в узлах 4WD",
+          "action": "replace",
+          "fluidId": "awd-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-9",
+      "mileageKm": 90000,
+      "months": 108,
+      "title": "ТО-90 (свечи и тормозная)",
+      "description": "Замена свечей/топливного фильтра и тормозной жидкости.",
+      "estimatedDealerWorkRub": 17850,
+      "estimatedIndependentWorkRub": 8925,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Свечи зажигания иридиевые (4 шт.)",
+          "action": "replace",
+          "consumableId": "spark-plugs"
+        },
+        {
+          "name": "Тормозная жидкость DOT-4 LV",
+          "action": "replace",
+          "fluidId": "brake-fluid"
+        }
+      ]
+    },
+    {
+      "code": "ТО-10",
+      "mileageKm": 100000,
+      "months": 120,
+      "title": "Рубеж ТО-100 (комплексная ревизия)",
+      "description": "Диагностика ГРМ, мойка радиаторов и проверка ходовой.",
+      "estimatedDealerWorkRub": 24480,
+      "estimatedIndependentWorkRub": 12240,
+      "tasks": [
+        {
+          "name": "Моторное масло",
+          "action": "replace",
+          "fluidId": "engine-oil"
+        },
+        {
+          "name": "Масляный фильтр",
+          "action": "replace",
+          "consumableId": "oil-filter"
+        },
+        {
+          "name": "Воздушный фильтр",
+          "action": "replace",
+          "consumableId": "air-filter"
+        },
+        {
+          "name": "Салонный фильтр",
+          "action": "replace",
+          "consumableId": "cabin-filter"
+        },
+        {
+          "name": "Диагностика ГРМ, радиаторов и ходовой",
+          "action": "service"
+        }
+      ]
+    }
+  ],
+  "consumables": [
+    {
+      "id": "oil-filter",
+      "category": "Фильтры",
+      "name": "Масляный фильтр ДВС (4K31TD)",
+      "oemNumber": "BAIC-1012010",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 1350,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "MANN-FILTER",
+          "partNumber": "W 712/94",
+          "tier": "premium",
+          "approxPriceRub": 820
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-1197",
+          "tier": "optimal",
+          "approxPriceRub": 480
+        }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "category": "Фильтры",
+      "name": "Воздушный фильтр двигателя",
+      "oemNumber": "BAIC-1109100",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 1650,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 20000,
+      "analogs": [
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-95114",
+          "tier": "optimal",
+          "approxPriceRub": 680
+        },
+        {
+          "brand": "Nordfil",
+          "partNumber": "AN1241",
+          "tier": "budget",
+          "approxPriceRub": 540
+        }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "category": "Фильтры",
+      "name": "Салонный фильтр (угольный)",
+      "oemNumber": "BAIC-8107000",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 1550,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 10000,
+      "analogs": [
+        {
+          "brand": "RAF Filter",
+          "partNumber": "RF003CHR",
+          "tier": "optimal",
+          "approxPriceRub": 740
+        },
+        {
+          "brand": "BIG Filter",
+          "partNumber": "GB-9991C",
+          "tier": "budget",
+          "approxPriceRub": 520
+        }
+      ]
+    },
+    {
+      "id": "front-pads",
+      "category": "Тормозная система",
+      "name": "Передние тормозные колодки (комплект)",
+      "oemNumber": "BAIC-3501080",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 8600,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 35000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4258",
+          "tier": "optimal",
+          "approxPriceRub": 4350
+        },
+        {
+          "brand": "NIBK",
+          "partNumber": "PN28014",
+          "tier": "premium",
+          "approxPriceRub": 6200
+        }
+      ]
+    },
+    {
+      "id": "rear-pads",
+      "category": "Тормозная система",
+      "name": "Задние тормозные колодки (комплект)",
+      "oemNumber": "BAIC-3502080",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 6400,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 50000,
+      "analogs": [
+        {
+          "brand": "Sangsin (Hi-Q)",
+          "partNumber": "SP4259",
+          "tier": "optimal",
+          "approxPriceRub": 3450
+        },
+        {
+          "brand": "Marshall",
+          "partNumber": "M2623820",
+          "tier": "budget",
+          "approxPriceRub": 1850
+        }
+      ]
+    },
+    {
+      "id": "spark-plugs",
+      "category": "Зажигание",
+      "name": "Свечи зажигания иридиевые (4 шт.)",
+      "oemNumber": "BAIC-3707110",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 6200,
+      "unit": "компл.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 30000,
+      "analogs": [
+        {
+          "brand": "NGK",
+          "partNumber": "ILZKAR8J8SY",
+          "tier": "premium",
+          "approxPriceRub": 4850
+        },
+        {
+          "brand": "Torch",
+          "partNumber": "LD7RTIP",
+          "tier": "optimal",
+          "approxPriceRub": 2250
+        }
+      ]
+    },
+    {
+      "id": "wipers",
+      "category": "Щётки стеклоочистителя",
+      "name": "Щётки передние (600 / 450 мм)",
+      "oemNumber": "BAIC-5205100",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 2500,
+      "unit": "пара",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 15000,
+      "analogs": [
+        {
+          "brand": "Bosch Aerotwin",
+          "partNumber": "A 863 S",
+          "tier": "premium",
+          "approxPriceRub": 2200
+        },
+        {
+          "brand": "Lynxauto",
+          "partNumber": "XF600 / XF450",
+          "tier": "optimal",
+          "approxPriceRub": 1050
+        }
+      ]
+    },
+    {
+      "id": "battery-oem",
+      "category": "Электрика и АКБ",
+      "name": "Аккумулятор 12В (80–85 А·ч (AGM), Европейский L4 AGM)",
+      "oemNumber": "3703010-L4AGM",
+      "oemBrand": "BAIC",
+      "approxOemPriceRub": 25500,
+      "unit": "шт.",
+      "compatibleEngines": [
+        "all"
+      ],
+      "intervalKm": 60000,
+      "analogs": [
+        {
+          "brand": "Exide",
+          "partNumber": "EK800",
+          "tier": "optimal",
+          "approxPriceRub": 19800
+        },
+        {
+          "brand": "Varta",
+          "partNumber": "580901080",
+          "tier": "premium",
+          "approxPriceRub": 23500
+        }
+      ]
+    }
+  ],
+  "fluids": [
+    {
+      "id": "engine-oil",
+      "system": "Двигатель",
+      "name": "Моторное масло (4K31TD)",
+      "viscosity": "5W-30",
+      "specifications": [
+        "API SN / SP",
+        "ACEA A5/B5"
+      ],
+      "volumeL": "5.2 л",
+      "intervalKm": 10000,
+      "intervalMonths": 12,
+      "compatibleEngines": [
+        "4k31td"
+      ],
+      "approxPriceRub": 4900,
+      "recommendedBrands": [
+        "LUKOIL Genesis FD 5W-30",
+        "ZIC X9 FE 5W-30"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "LUKOIL",
+          "name": "Genesis FD 5W-30 (4 л)",
+          "sku": "3149878",
+          "approxPriceRub": 3650
+        }
+      ],
+      "notes": "В городских условиях РФ рекомендуем интервал замены 7 500–8 000 км."
+    },
+    {
+      "id": "trans-oil",
+      "system": "Коробка передач",
+      "name": "Масло в АКПП ZF 8HP",
+      "viscosity": "ATF Lifeguard 8",
+      "specifications": [
+        "ZF TE-ML 11"
+      ],
+      "volumeL": "5.5–6.5 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 6200,
+      "recommendedBrands": [
+        "Ravenol 8HP Fluid"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "8HP Fluid (4 л)",
+          "sku": "1211124-004",
+          "approxPriceRub": 7900
+        }
+      ]
+    },
+    {
+      "id": "awd-fluid",
+      "system": "Полный привод",
+      "name": "Масло в раздатку и мосты (4WD)",
+      "viscosity": "75W-90 / TF-0870",
+      "specifications": [
+        "API GL-5",
+        "BorgWarner TOD"
+      ],
+      "volumeL": "1.2 л (раздатка) + 2.8 л (мосты)",
+      "intervalKm": 40000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 5600,
+      "recommendedBrands": [
+        "Ravenol TF-0870",
+        "ZIC GFT 75W-90"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Ravenol",
+          "name": "TF-0870 (1 л)",
+          "sku": "1211127-001",
+          "approxPriceRub": 2150
+        },
+        {
+          "brand": "ZIC",
+          "name": "GFT 75W-90 (1 л)",
+          "sku": "132629",
+          "approxPriceRub": 1450
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "system": "Охлаждение",
+      "name": "Охлаждающая жидкость (антифриз)",
+      "viscosity": "Готовый раствор -40 °C",
+      "specifications": [
+        "OAT / G12+"
+      ],
+      "volumeL": "9–11 л",
+      "intervalKm": 60000,
+      "intervalMonths": 48,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 3400,
+      "recommendedBrands": [
+        "Coolstream Premium"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "Coolstream",
+          "name": "Premium (5 кг)",
+          "sku": "CS-010102",
+          "approxPriceRub": 1950
+        }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "system": "Тормозная система",
+      "name": "Тормозная жидкость",
+      "viscosity": "DOT-4 LV",
+      "specifications": [
+        "DOT-4 Class 6"
+      ],
+      "volumeL": "1.0 л",
+      "intervalKm": 30000,
+      "intervalMonths": 24,
+      "compatibleEngines": [
+        "all"
+      ],
+      "approxPriceRub": 1150,
+      "recommendedBrands": [
+        "ATE SL.6"
+      ],
+      "recommendedProducts": [
+        {
+          "brand": "ATE",
+          "name": "SL.6 DOT-4 (1 л)",
+          "sku": "03.9901-6402.2",
+          "approxPriceRub": 1450
+        }
+      ]
+    }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью",
+      "accessTip": "Откройте водительскую дверь и снимите сервисную крышку.",
+      "imageNote": "Цепи комфорта и мультимедиа.",
+      "fuses": [
+        {
+          "slot": "F04",
+          "amperage": "10A",
+          "type": "micro",
+          "consumer": "Разъём OBD-II",
+          "symptom": "Не питается сканер"
+        },
+        {
+          "slot": "F08",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Прикуриватель / 12В",
+          "symptom": "Нет питания 12В"
+        },
+        {
+          "slot": "F11",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "USB и зарядка",
+          "symptom": "Не заряжает телефон"
+        },
+        {
+          "slot": "F15",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Мультимедиа и приборка",
+          "symptom": "Чёрный экран ГУ"
+        },
+        {
+          "slot": "F19",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Обогрев сидений",
+          "symptom": "Не греют сиденья"
+        },
+        {
+          "slot": "F22",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Насос стеклоомывателя",
+          "symptom": "Не брызгает омывайка"
+        },
+        {
+          "slot": "F26",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Электробагажник / люк",
+          "symptom": "Не работает привод"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева под капотом рядом с АКБ",
+      "accessTip": "Нажмите защёлки и снимите крышку.",
+      "imageNote": "Силовые цепи ДВС и ABS.",
+      "fuses": [
+        {
+          "slot": "EF01",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Вентилятор радиатора",
+          "symptom": "Перегрев ДВС"
+        },
+        {
+          "slot": "EF06",
+          "amperage": "20A",
+          "type": "micro",
+          "consumer": "Топливный насос",
+          "symptom": "Не запускается"
+        },
+        {
+          "slot": "EF10",
+          "amperage": "15A",
+          "type": "micro",
+          "consumer": "Катушки зажигания",
+          "symptom": "Троит / не заводится"
+        },
+        {
+          "slot": "EF14",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Обогрев лобового стекла",
+          "symptom": "Не греет лобовое"
+        },
+        {
+          "slot": "EF19",
+          "amperage": "30A",
+          "type": "maxi",
+          "consumer": "Муфта 4WD",
+          "symptom": "Не работает цепь"
+        },
+        {
+          "slot": "EF25",
+          "amperage": "40A",
+          "type": "maxi",
+          "consumer": "Блок ABS / ESP",
+          "symptom": "Ошибки ABS/ESP"
+        },
+        {
+          "slot": "R01",
+          "amperage": "Relay",
+          "type": "relay",
+          "consumer": "Реле стартера",
+          "symptom": "Стартер молчит"
+        }
+      ]
+    }
+  ],
+  "errorCodes": [
+    {
+      "code": "P0300",
+      "title": "Пропуски зажигания",
+      "system": "Двигатель / зажигание",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Вибрация, Check Engine"
+      ],
+      "causes": [
+        "Свечи, катушки, топливо"
+      ],
+      "solutions": [
+        "Замена свечей, качественное топливо"
+      ]
+    },
+    {
+      "code": "P0171",
+      "title": "Бедная смесь",
+      "system": "Двигатель / топливная",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Рост расхода"
+      ],
+      "causes": [
+        "Подсос воздуха"
+      ],
+      "solutions": [
+        "Опрессовка впуска"
+      ]
+    },
+    {
+      "code": "P0299",
+      "title": "Недодув турбины",
+      "system": "Двигатель / турбо",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Вялый разгон"
+      ],
+      "causes": [
+        "Патрубок интеркулера"
+      ],
+      "solutions": [
+        "Осмотр впуска"
+      ]
+    },
+    {
+      "code": "P0700",
+      "title": "Ошибка КПП (8АКПП ZF)",
+      "system": "КПП / трансмиссия",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Пинки, аварийный режим"
+      ],
+      "causes": [
+        "Перегрев / уровень масла"
+      ],
+      "solutions": [
+        "Диагностика TCU"
+      ]
+    },
+    {
+      "code": "C0035",
+      "title": "Датчик ABS переднего колеса",
+      "system": "ABS / ESP",
+      "severity": "medium",
+      "canDrive": true,
+      "symptoms": [
+        "Горят ABS/ESP"
+      ],
+      "causes": [
+        "Грязь / обрыв"
+      ],
+      "solutions": [
+        "Очистка / замена"
+      ]
+    },
+    {
+      "code": "U0100",
+      "title": "Потеря связи с ECM",
+      "system": "CAN-шина / электрика",
+      "severity": "high",
+      "canDrive": false,
+      "symptoms": [
+        "Не запускается"
+      ],
+      "causes": [
+        "Слабая АКБ"
+      ],
+      "solutions": [
+        "Проверка АКБ и массы"
+      ]
+    }
+  ],
+  "commonIssues": [
+    {
+      "id": "thin-paint",
+      "title": "Чувствительное ЛКП на капоте",
+      "mileageRange": "0–30 000 км",
+      "frequency": "Частая",
+      "system": "Кузов",
+      "description": "Сколы при трассовой езде.",
+      "fix": "Оклейка бронеплёнкой.",
+      "approxCostRub": "18 000–35 000 ₽"
+    },
+    {
+      "id": "brakes-rust",
+      "title": "Закисание направляющих суппортов",
+      "mileageRange": "20 000–45 000 км",
+      "frequency": "Частая",
+      "system": "Тормоза",
+      "description": "Реагенты вызывают неравномерный износ.",
+      "fix": "Чистка и смазка на ТО-2.",
+      "approxCostRub": "1 500–3 500 ₽"
+    },
+    {
+      "id": "arch-noise",
+      "title": "Умеренная шумоизоляция арок",
+      "mileageRange": "0 км",
+      "frequency": "Средняя",
+      "system": "Комфорт",
+      "description": "Гул шин на трассе.",
+      "fix": "Шумоизоляция подкрылков.",
+      "approxCostRub": "12 000–22 000 ₽"
+    },
+    {
+      "id": "multimedia-fw",
+      "title": "Подвисания ГУ в мороз",
+      "mileageRange": "Любой",
+      "frequency": "Средняя",
+      "system": "Электроника",
+      "description": "Медленный отклик до прогрева.",
+      "fix": "Обновление ПО.",
+      "approxCostRub": "0–2 000 ₽"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Сколько масла нужно в BAIC BJ60?",
+      "answer": "В 4K31TD заливается 5.2 л масла 5W-30."
+    },
+    {
+      "question": "Какое топливо лить в БАИК БДжей60?",
+      "answer": "Бензин АИ-95 (бак 85 л)."
+    },
+    {
+      "question": "Разболтовка и шины на BAIC BJ60?",
+      "answer": "6×139.7, ЦО 100.1 мм, вылет ET30, момент 130–140 Н·м. Размеры: 275/50 R20."
+    },
+    {
+      "question": "Когда менять масло в КПП (8АКПП ZF)?",
+      "answer": "Каждые 60000 км."
+    },
+    {
+      "question": "Какой аккумулятор подходит для BAIC BJ60?",
+      "answer": "Европейский L4 AGM (315 × 175 × 190 мм (L4 AGM)), 80–85 А·ч (AGM)."
+    },
+    {
+      "question": "Какой клиренс у BAIC BJ60?",
+      "answer": "215 мм."
+    },
+    {
+      "question": "Сколько стоит ТО-1 на BAIC BJ60?",
+      "answer": "В профильном сервисе — около 9 600–13 600 ₽."
+    }
+  ]
+}
