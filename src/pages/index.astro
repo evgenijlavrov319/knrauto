@@ -12,18 +12,6 @@ const websiteJsonLd = {
   url: new URL('/', Astro.site).toString(),
   description: `Технический справочник владельцев китайских автомобилей в РФ: ${ALL_MODELS.length} моделей и ${brands.length} марок. Регламент ТО, артикулы запчастей, масла, шины, предохранители и коды ошибок OBD-II.`,
 };
-
-const readyModel = ALL_MODELS[0];
-const quickSections = readyModel
-  ? [
-      { label: 'ТО и паспорт', href: `/${readyModel.brand.slug}/${readyModel.slug}/to/`, meta: `${readyModel.maintenance.length} интерв. · CSV` },
-      { label: 'Расходники', href: `/${readyModel.brand.slug}/${readyModel.slug}/rashodniki/`, meta: `${readyModel.consumables.length} групп OEM` },
-      { label: 'Масла и SKU', href: `/${readyModel.brand.slug}/${readyModel.slug}/maslo/`, meta: `${readyModel.fluids.length} систем` },
-      { label: 'Шины и АКБ', href: `/${readyModel.brand.slug}/${readyModel.slug}/shiny/`, meta: 'R17–R19 · ET · лампы' },
-      { label: 'Предохранители', href: `/${readyModel.brand.slug}/${readyModel.slug}/predohraniteli/`, meta: `${readyModel.fuseBoxes.reduce((s, b) => s + b.fuses.length, 0)} цепей ISO` },
-      { label: 'Ошибки OBD-II', href: `/${readyModel.brand.slug}/${readyModel.slug}/oshibki/`, meta: `${readyModel.errorCodes.length} кодов` },
-    ]
-  : [];
 ---
 
 <BaseLayout
@@ -50,8 +38,8 @@ const quickSections = readyModel
         <a href="/tools/" class="rounded-lg bg-blue-600 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-blue-700 transition">
           13 инструментов →
         </a>
-        <a href="/haval/jolion/to/" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-slate-800 hover:bg-slate-50 transition">
-          Haval Jolion
+        <a href="/tools/podbor-avto/" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-slate-800 hover:bg-slate-50 transition">
+          Подобрать авто (320)
         </a>
       </div>
     </div>
@@ -87,27 +75,6 @@ const quickSections = readyModel
         ))}
       </div>
     </section>
-
-    <!-- Fast Jump Strip for Ready Model -->
-    {readyModel && (
-      <section class="mt-5 rounded-xl border border-blue-200 bg-blue-50/40 p-4">
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-          <p class="text-xs font-bold uppercase tracking-wider text-blue-800">Эталон — {readyModel.brand.name} {readyModel.name} ({readyModel.years})</p>
-          <span class="tech-mono text-[11px] text-blue-700">{readyModel.engines.map((e) => e.code).join(' / ')}</span>
-        </div>
-        <div class="grid gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
-          {quickSections.map((s) => (
-            <a
-              href={s.href}
-              class="group flex flex-col justify-between rounded-lg border border-blue-100 bg-white px-3.5 py-2.5 hover:border-blue-400 transition"
-            >
-              <span class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-blue-700">{s.label} →</span>
-              <span class="mt-0.5 tech-mono text-[11px] text-slate-500">{s.meta}</span>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
 
     <!-- Brands Hub Links (SEO crawl + quick navigation) -->
     <section id="brands" class="mt-7 scroll-mt-28">

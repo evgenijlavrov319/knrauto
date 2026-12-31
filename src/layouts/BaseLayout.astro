@@ -15,7 +15,7 @@ const {
   description,
   canonicalPath = Astro.url.pathname,
   jsonLd = [],
-  currentModelPath = '/haval/jolion/',
+  currentModelPath = '',
 } = Astro.props;
 
 const canonicalUrl = new URL(canonicalPath, Astro.site).toString();
@@ -60,8 +60,14 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
           <a href="/tools/" class="rounded-md px-2.5 py-1 text-blue-700 bg-blue-50/70 hover:bg-blue-100 transition font-semibold">
             Инструменты
           </a>
-          <a href="/haval/jolion/" class="hidden sm:inline-flex rounded-md px-2.5 py-1 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
-            Haval Jolion
+          <a href="/tools/sravnenie/" class="hidden sm:inline-flex rounded-md px-2.5 py-1 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
+            Сравнение
+          </a>
+          <a href="/tools/rastamozhka-kitaj/" class="hidden md:inline-flex rounded-md px-2.5 py-1 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
+            Растаможка
+          </a>
+          <a href="/#brands" class="hidden sm:inline-flex rounded-md px-2.5 py-1 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
+            Марки
           </a>
           <a href="/#models" class="rounded-md px-2.5 py-1 text-slate-700 hover:bg-slate-100 hover:text-blue-700 transition">
             Модели
@@ -136,16 +142,16 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
             </p>
           </div>
           <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Разделы Haval Jolion</p>
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Инструменты и сервисы</p>
             <ul class="mt-2 grid grid-cols-2 gap-1 text-xs text-slate-600">
-              <li><a href="/haval/jolion/" class="hover:text-blue-600">Обзор модели</a></li>
-              <li><a href="/haval/jolion/to/" class="hover:text-blue-600">ТО и паспорт</a></li>
-              <li><a href="/haval/jolion/rashodniki/" class="hover:text-blue-600">Расходники</a></li>
-              <li><a href="/haval/jolion/maslo/" class="hover:text-blue-600">Масла и SKU</a></li>
-              <li><a href="/haval/jolion/shiny/" class="hover:text-blue-600">Шины, диски и АКБ</a></li>
-              <li><a href="/haval/jolion/predohraniteli/" class="hover:text-blue-600">Предохранители</a></li>
-              <li><a href="/haval/jolion/oshibki/" class="hover:text-blue-600">Ошибки OBD-II</a></li>
-              <li><a href="/tools/" class="font-semibold text-blue-700 hover:text-blue-800">Все инструменты ↗</a></li>
+              <li><a href="/tools/rastamozhka-kitaj/" class="hover:text-blue-600">Растаможка и утиль</a></li>
+              <li><a href="/tools/sravnenie/" class="hover:text-blue-600">Сравнение авто</a></li>
+              <li><a href="/tools/korzina-to/" class="hover:text-blue-600">Корзина к ТО</a></li>
+              <li><a href="/tools/podbor-avto/" class="hover:text-blue-600">Подборщик авто</a></li>
+              <li><a href="/tools/vin-decoder/" class="hover:text-blue-600">Расшифровка VIN</a></li>
+              <li><a href="/tools/garazh/" class="hover:text-blue-600">Мой гараж</a></li>
+              <li><a href="/tools/sovmestimost-diskov/" class="hover:text-blue-600">Совместимость дисков</a></li>
+              <li><a href="/tools/" class="font-semibold text-blue-700 hover:text-blue-800">Все 13 инструментов ↗</a></li>
             </ul>
           </div>
           <div>
