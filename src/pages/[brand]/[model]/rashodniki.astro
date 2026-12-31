@@ -108,7 +108,7 @@ const productsJsonLd = car.consumables.map((c) => ({
         return (
           <details
             id={item.id}
-            open={idx < 2}
+            open={idx === 0}
             data-category={item.category}
             data-engines={item.compatibleEngines.join(',')}
             class="part-card group rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32"

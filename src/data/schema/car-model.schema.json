@@ -55,10 +55,10 @@
     "tankVolumeL": { "type": "number" },
     "seo": {
       "type": "object",
-      "required": ["overview", "to", "rashodniki", "maslo", "predohraniteli", "oshibki"],
+      "required": ["overview", "to", "rashodniki", "maslo", "predohraniteli", "oshibki", "shiny"],
       "additionalProperties": false,
       "patternProperties": {
-        "^(overview|to|rashodniki|maslo|predohraniteli|oshibki)$": {
+        "^(overview|to|rashodniki|maslo|predohraniteli|oshibki|shiny)$": {
           "type": "object",
           "required": ["title", "description"],
           "properties": {

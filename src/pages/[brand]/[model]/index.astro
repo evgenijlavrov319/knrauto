@@ -41,17 +41,24 @@ const sections = [
     stat: `${car.fluids.length} систем`,
   },
   {
-    href: `${base}predohraniteli/`,
+    href: `${base}shiny/`,
     code: '04',
+    title: 'Шины, диски, АКБ и лампы',
+    desc: 'Разболтовка, вылет ET, ЦО, размеры R17–R19, давление, параметры аккумулятора и оптика.',
+    stat: car.wheelsAndBattery ? `${car.wheelsAndBattery.sizes.length} разм. · АКБ` : 'Параметры',
+  },
+  {
+    href: `${base}predohraniteli/`,
+    code: '05',
     title: 'Предохранители и реле',
     desc: 'Интерактивная ISO-сетка (салон / подкапотка), фильтр по амперажу и признаки неисправности.',
     stat: `${car.fuseBoxes.reduce((sum, b) => sum + b.fuses.length, 0)} цепей`,
   },
   {
     href: `${base}oshibki/`,
-    code: '05',
+    code: '06',
     title: 'Коды ошибок OBD-II и болячки',
-    desc: 'Расшифровка частых кодов, критичность, симптомы и типовые неисправности модели.',
+    desc: 'Расшифровка частых кодов, фильтр по системам, симптомы и типовые неисправности модели.',
     stat: `${car.errorCodes.length} кодов`,
   },
 ];

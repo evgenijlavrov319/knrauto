@@ -2,7 +2,7 @@
 interface Props {
   brandSlug: string;
   modelSlug: string;
-  active: 'overview' | 'to' | 'rashodniki' | 'maslo' | 'predohraniteli' | 'oshibki';
+  active: 'overview' | 'to' | 'rashodniki' | 'maslo' | 'shiny' | 'predohraniteli' | 'oshibki';
 }
 
 const { brandSlug, modelSlug, active } = Astro.props;
@@ -13,6 +13,7 @@ const tabs = [
   { id: 'to', label: 'ТО и паспорт', href: `${base}to/` },
   { id: 'rashodniki', label: 'Расходники', href: `${base}rashodniki/` },
   { id: 'maslo', label: 'Масла', href: `${base}maslo/` },
+  { id: 'shiny', label: 'Шины и АКБ', href: `${base}shiny/` },
   { id: 'predohraniteli', label: 'Предохранители', href: `${base}predohraniteli/` },
   { id: 'oshibki', label: 'Ошибки OBD', href: `${base}oshibki/` },
 ] as const;

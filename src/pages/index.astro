@@ -15,11 +15,12 @@ const websiteJsonLd = {
 const readyModel = ALL_MODELS[0];
 const quickSections = readyModel
   ? [
-      { label: 'ТО и паспорт', href: `/${readyModel.brand.slug}/${readyModel.slug}/to/`, meta: `${readyModel.maintenance.length} интервалов • CSV` },
-      { label: 'Расходники и аналоги', href: `/${readyModel.brand.slug}/${readyModel.slug}/rashodniki/`, meta: `${readyModel.consumables.length} групп OEM` },
-      { label: 'Масла и артикулы', href: `/${readyModel.brand.slug}/${readyModel.slug}/maslo/`, meta: `${readyModel.fluids.length} систем` },
+      { label: 'ТО и паспорт', href: `/${readyModel.brand.slug}/${readyModel.slug}/to/`, meta: `${readyModel.maintenance.length} интерв. · CSV` },
+      { label: 'Расходники', href: `/${readyModel.brand.slug}/${readyModel.slug}/rashodniki/`, meta: `${readyModel.consumables.length} групп OEM` },
+      { label: 'Масла и SKU', href: `/${readyModel.brand.slug}/${readyModel.slug}/maslo/`, meta: `${readyModel.fluids.length} систем` },
+      { label: 'Шины и АКБ', href: `/${readyModel.brand.slug}/${readyModel.slug}/shiny/`, meta: 'R17–R19 · ET · лампы' },
       { label: 'Предохранители', href: `/${readyModel.brand.slug}/${readyModel.slug}/predohraniteli/`, meta: `${readyModel.fuseBoxes.reduce((s, b) => s + b.fuses.length, 0)} цепей ISO` },
-      { label: 'Коды ошибок OBD-II', href: `/${readyModel.brand.slug}/${readyModel.slug}/oshibki/`, meta: `${readyModel.errorCodes.length} кодов • ${readyModel.commonIssues.length} болячек` },
+      { label: 'Ошибки OBD-II', href: `/${readyModel.brand.slug}/${readyModel.slug}/oshibki/`, meta: `${readyModel.errorCodes.length} кодов` },
     ]
   : [];
 ---
@@ -61,7 +62,7 @@ const quickSections = readyModel
           <p class="text-xs font-bold uppercase tracking-wider text-blue-800">Быстрый доступ — {readyModel.brand.name} {readyModel.name} ({readyModel.years})</p>
           <span class="tech-mono text-[11px] text-blue-700">{readyModel.engines.map((e) => e.code).join(' / ')}</span>
         </div>
-        <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-5">
+        <div class="grid gap-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
           {quickSections.map((s) => (
             <a
               href={s.href}

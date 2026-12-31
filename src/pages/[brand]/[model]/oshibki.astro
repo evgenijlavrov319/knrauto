@@ -22,6 +22,17 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
   medium: { label: 'Средняя', cls: 'bg-amber-100 text-amber-800 ring-amber-200' },
   low: { label: 'Низкая', cls: 'bg-emerald-100 text-emerald-800 ring-emerald-200' },
 };
+
+function getSystemGroup(sys: string): string {
+  const s = sys.toLowerCase();
+  if (s.includes('7dct') || s.includes('кпп')) return '7DCT';
+  if (s.includes('abs') || s.includes('esp')) return 'ABS / ESP';
+  if (s.includes('can') || s.includes('электр')) return 'CAN / электрика';
+  return 'Двигатель';
+}
+
+const groupNames = ['all', 'Двигатель', '7DCT', 'ABS / ESP', 'CAN / электрика'];
+const groupLabels: Record<string, string> = { all: 'Все системы' };
 ---
 
 <BaseLayout title={car.seo.oshibki.title} description={car.seo.oshibki.description} currentModelPath={base}>
@@ -42,14 +53,14 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
           Коды ошибок OBD-II и болячки {fullName}
         </h1>
         <p class="mt-1 text-xs sm:text-sm text-slate-600">
-          Расшифровка частых кодов, допуск к движению, причины и пошаговая проверка — плюс типовые «детские болячки».
+          Фильтруйте по системе автомобиля или вводите код ошибки / симптом.
         </p>
       </div>
       <span class="tech-mono text-xs text-slate-500">{car.errorCodes.length} кодов · {car.commonIssues.length} болячек</span>
     </div>
 
-    <!-- Search -->
-    <div class="mt-4 rounded-xl border border-slate-200 bg-white p-3 shadow-xs">
+    <!-- Search + System Filter Pills -->
+    <div class="mt-4 space-y-2.5 rounded-xl border border-slate-200 bg-white p-3 shadow-xs">
       <div class="relative">
         <svg class="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="11" cy="11" r="7" />
@@ -58,9 +69,26 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
         <input
           id="error-search"
           type="text"
-          placeholder="Код ошибки или симптом (P0300, U0100, турбина, ABS)..."
+          placeholder="Код ошибки или симптом (P0301, P0700, U0121, турбина, ABS)..."
           class="w-full rounded-lg border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white"
         />
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        {groupNames.map((g) => {
+          const count = g === 'all' ? car.errorCodes.length : car.errorCodes.filter((e) => getSystemGroup(e.system) === g).length;
+          return (
+            <button
+              type="button"
+              data-sys={g}
+              class:list={[
+                'sys-btn rounded-lg px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition',
+                g === 'all' ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200',
+              ]}
+            >
+              {groupLabels[g] || g} <span class="tech-mono opacity-75">{count}</span>
+            </button>
+          );
+        })}
       </div>
     </div>
 
@@ -68,9 +96,11 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
     <section class="mt-4 space-y-3">
       {car.errorCodes.map((err) => {
         const sev = severityMeta[err.severity] || severityMeta.medium;
+        const sysGroup = getSystemGroup(err.system);
         return (
           <article
             id={err.code.toLowerCase()}
+            data-sys-group={sysGroup}
             data-search={`${err.code} ${err.title} ${err.system} ${err.symptoms.join(' ')} ${err.causes.join(' ')}`.toLowerCase()}
             class="error-card rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32"
           >
@@ -146,19 +176,35 @@ const severityMeta: Record<string, { label: string; cls: string }> = {
   </div>
 
   <script>
+    let activeSys = 'all';
     const input = document.getElementById('error-search') as HTMLInputElement | null;
     const emptyEl = document.getElementById('error-empty');
 
-    input?.addEventListener('input', () => {
-      const q = input.value.trim().toLowerCase();
+    function applyFilter() {
+      const q = (input?.value || '').trim().toLowerCase();
       let count = 0;
       document.querySelectorAll<HTMLElement>('.error-card').forEach((card) => {
         const hay = card.dataset.search || '';
-        const ok = !q || hay.includes(q);
+        const grp = card.dataset.sysGroup || '';
+        const ok = (activeSys === 'all' || grp === activeSys) && (!q || hay.includes(q));
         card.classList.toggle('hidden', !ok);
         if (ok) count++;
       });
       emptyEl?.classList.toggle('hidden', count > 0);
+    }
+
+    input?.addEventListener('input', applyFilter);
+    document.querySelectorAll<HTMLButtonElement>('.sys-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeSys = btn.dataset.sys || 'all';
+        document.querySelectorAll<HTMLButtonElement>('.sys-btn').forEach((b) => {
+          const on = b.dataset.sys === activeSys;
+          b.className = on
+            ? 'sys-btn rounded-lg px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition bg-blue-600 text-white'
+            : 'sys-btn rounded-lg px-2.5 py-1.5 text-xs font-semibold cursor-pointer transition bg-slate-100 text-slate-700 hover:bg-slate-200';
+        });
+        applyFilter();
+      });
     });
   </script>
 </BaseLayout>

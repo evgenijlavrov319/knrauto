@@ -128,6 +128,28 @@ export function getSearchIndex(): SearchIndexItem[] {
         });
       }
     }
+    if (m.wheelsAndBattery) {
+      items.push({
+        type: 'part',
+        code: m.wheelsAndBattery.boltPattern,
+        title: `Шины, диски и АКБ (${m.wheelsAndBattery.sizes.map((s) => s.tire).join(', ')})`,
+        subtitle: `ЦО ${m.wheelsAndBattery.centerBoreMm} · Момент ${m.wheelsAndBattery.wheelTorqueNm}`,
+        url: `${baseUrl}shiny/`,
+        brandName: m.brand.name,
+        modelName: m.name,
+      });
+      for (const b of m.wheelsAndBattery.battery.analogs) {
+        items.push({
+          type: 'analog',
+          code: b.sku,
+          title: `АКБ ${b.brand} ${b.model}`,
+          subtitle: `Аккумулятор · ~${b.approxPriceRub.toLocaleString('ru-RU')} ₽`,
+          url: `${baseUrl}shiny/#battery`,
+          brandName: m.brand.name,
+          modelName: m.name,
+        });
+      }
+    }
   }
 
   return items;

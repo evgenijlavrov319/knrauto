@@ -45,7 +45,9 @@ export type ConsumableCategory =
   | 'Тормозная система'
   | 'Зажигание'
   | 'Щётки стеклоочистителя'
-  | 'Трансмиссия и ремни';
+  | 'Трансмиссия и ремни'
+  | 'Подвеска и рулевое'
+  | 'Электрика и АКБ';
 
 export type AnalogTier = 'premium' | 'optimal' | 'budget';
 
@@ -147,6 +149,41 @@ export interface SeoMeta {
   description: string;
 }
 
+export interface WheelsAndBattery {
+  boltPattern: string;
+  centerBoreMm: string;
+  fasteners: string;
+  wheelTorqueNm: string;
+  tirePressureBar: string;
+  spareWheel: string;
+  sizes: {
+    rim: string;
+    tire: string;
+    width: string;
+    offsetEt: string;
+    type: 'Штатный' | 'Допустимый';
+  }[];
+  battery: {
+    dimensionsMm: string;
+    capacityAh: string;
+    ccaA: string;
+    polarity: string;
+    caseType: string;
+    notes: string;
+    analogs: {
+      brand: string;
+      model: string;
+      sku: string;
+      approxPriceRub: number;
+    }[];
+  };
+  lamps: {
+    position: string;
+    type: string;
+    note?: string;
+  }[];
+}
+
 export interface CarModelData {
   id: string;
   brand: BrandInfo;
@@ -163,6 +200,7 @@ export interface CarModelData {
   groundClearanceMm: number;
   tankVolumeL: number;
   techSpecs?: { label: string; value: string }[];
+  wheelsAndBattery?: WheelsAndBattery;
   seo: {
     overview: SeoMeta;
     to: SeoMeta;
@@ -170,6 +208,7 @@ export interface CarModelData {
     maslo: SeoMeta;
     predohraniteli: SeoMeta;
     oshibki: SeoMeta;
+    shiny: SeoMeta;
   };
   engines: EngineSpec[];
   maintenance: MaintenanceStep[];

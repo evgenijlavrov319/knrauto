@@ -1,0 +1,244 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import ModelNav from '../../../components/ModelNav.astro';
+import { ALL_MODELS } from '../../../data/registry';
+import { buildPartLinks, formatRub } from '../../../utils/affiliate';
+import type { CarModelData } from '../../../types/car';
+
+export function getStaticPaths() {
+  return ALL_MODELS.filter((car) => Boolean(car.wheelsAndBattery)).map((car) => ({
+    params: { brand: car.brand.slug, model: car.slug },
+    props: { car },
+  }));
+}
+
+const { car } = Astro.props as { car: CarModelData };
+const wb = car.wheelsAndBattery!;
+const base = `/${car.brand.slug}/${car.slug}/`;
+const fullName = `${car.brand.name} ${car.name}`;
+---
+
+<BaseLayout title={car.seo.shiny.title} description={car.seo.shiny.description} currentModelPath={base}>
+  <ModelNav brandSlug={car.brand.slug} modelSlug={car.slug} active="shiny" />
+
+  <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6 space-y-5">
+    <Breadcrumbs
+      items={[
+        { label: 'Главная', href: '/' },
+        { label: fullName, href: base },
+        { label: 'Шины, диски, АКБ и лампы' },
+      ]}
+    />
+
+    <div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Шины, диски, АКБ и лампы {fullName}
+      </h1>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">
+        Точные параметры колёсных дисков (разболтовка, вылет ET, ЦО), штатные и допустимые размеры резины, подбор аккумулятора и типы ламп.
+      </p>
+    </div>
+
+    <!-- Key Wheel Params Strip -->
+    <section class="grid gap-3 grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Разболтовка</p>
+        <p class="mt-1 tech-mono text-base font-extrabold text-slate-900">{wb.boltPattern}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">ЦО (DIA)</p>
+        <p class="mt-1 tech-mono text-base font-extrabold text-slate-900">{wb.centerBoreMm}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Момент затяжки</p>
+        <p class="mt-1 tech-mono text-base font-extrabold text-blue-700">{wb.wheelTorqueNm}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Крепёж</p>
+        <p class="mt-1 tech-mono text-xs sm:text-sm font-bold text-slate-900">{wb.fasteners}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Давление</p>
+        <p class="mt-1 text-xs font-bold text-slate-900">{wb.tirePressureBar}</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">
+        <p class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">Запаска</p>
+        <p class="mt-1 text-xs font-bold text-slate-900">{wb.spareWheel}</p>
+      </div>
+    </section>
+
+    <!-- Tire & Rim Sizes Table -->
+    <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+      <div class="border-b border-slate-200 bg-slate-50/70 px-4 py-3">
+        <h2 class="text-sm font-bold text-slate-900">Размеры шин и дисков (R17 / R18 / R19)</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[540px] text-left text-xs">
+          <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+            <tr>
+              <th class="px-4 py-2.5 font-semibold">Размер шины</th>
+              <th class="px-4 py-2.5 font-semibold">Параметры диска</th>
+              <th class="px-4 py-2.5 font-semibold">Ширина</th>
+              <th class="px-4 py-2.5 font-semibold">Вылет (ET)</th>
+              <th class="px-4 py-2.5 font-semibold">Статус</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {wb.sizes.map((s) => (
+              <tr class="hover:bg-slate-50/60">
+                <td class="px-4 py-3 tech-mono text-sm font-bold text-slate-900">{s.tire}</td>
+                <td class="px-4 py-3 tech-mono font-semibold text-slate-800">{s.rim}</td>
+                <td class="px-4 py-3 tech-mono text-slate-600">{s.width}</td>
+                <td class="px-4 py-3 tech-mono font-semibold text-blue-700">{s.offsetEt}</td>
+                <td class="px-4 py-3">
+                  <span class:list={[
+                    'rounded px-2 py-0.5 text-[10px] font-bold',
+                    s.type === 'Штатный'
+                      ? 'bg-emerald-50 text-emerald-700 ring-1 ring-inset ring-emerald-200'
+                      : 'bg-slate-100 text-slate-600',
+                  ]}>
+                    {s.type}
+                  </span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Battery Section -->
+    <section id="battery" class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden scroll-mt-32">
+      <div class="border-b border-slate-200 bg-slate-50/70 px-4 py-3">
+        <h2 class="text-sm font-bold text-slate-900">Аккумулятор (АКБ) — параметры и аналоги</h2>
+      </div>
+      <div class="p-4 space-y-4">
+        <dl class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 text-xs">
+          <div class="rounded-lg bg-slate-50 p-3">
+            <dt class="text-[10px] text-slate-500 uppercase">Габариты</dt>
+            <dd class="mt-0.5 tech-mono font-bold text-slate-900">{wb.battery.dimensionsMm}</dd>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3">
+            <dt class="text-[10px] text-slate-500 uppercase">Ёмкость</dt>
+            <dd class="mt-0.5 font-bold text-slate-900">{wb.battery.capacityAh}</dd>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3">
+            <dt class="text-[10px] text-slate-500 uppercase">Пусковой ток</dt>
+            <dd class="mt-0.5 tech-mono font-bold text-slate-900">{wb.battery.ccaA}</dd>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3">
+            <dt class="text-[10px] text-slate-500 uppercase">Полярность</dt>
+            <dd class="mt-0.5 font-bold text-slate-900">{wb.battery.polarity}</dd>
+          </div>
+          <div class="rounded-lg bg-slate-50 p-3">
+            <dt class="text-[10px] text-slate-500 uppercase">Корпус</dt>
+            <dd class="mt-0.5 font-bold text-slate-900">{wb.battery.caseType}</dd>
+          </div>
+        </dl>
+
+        <div class="rounded-lg border border-amber-200 bg-amber-50/80 px-3.5 py-2.5 text-xs text-amber-950">
+          {wb.battery.notes}
+        </div>
+
+        <div class="overflow-x-auto rounded-lg border border-slate-200">
+          <table class="w-full min-w-[600px] text-left text-xs">
+            <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+              <tr>
+                <th class="px-3 py-2 font-semibold">Бренд</th>
+                <th class="px-3 py-2 font-semibold">Модель</th>
+                <th class="px-3 py-2 font-semibold">Артикул (SKU)</th>
+                <th class="px-3 py-2 font-semibold">Ориентир</th>
+                <th class="px-3 py-2 font-semibold text-right">Поиск</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              {wb.battery.analogs.map((b) => {
+                const links = buildPartLinks(b.sku, b.brand);
+                return (
+                  <tr class="hover:bg-slate-50/60">
+                    <td class="px-3 py-2.5 font-bold text-slate-900">{b.brand}</td>
+                    <td class="px-3 py-2.5 text-slate-700">{b.model}</td>
+                    <td class="px-3 py-2.5">
+                      <button
+                        type="button"
+                        data-copy={b.sku}
+                        class="copy-btn inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 tech-mono text-xs font-semibold text-slate-900 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
+                      >
+                        <span>{b.sku}</span>
+                        <span class="copy-label font-sans text-[10px] text-slate-400">копир.</span>
+                      </button>
+                    </td>
+                    <td class="px-3 py-2.5 tech-mono font-bold text-slate-900 whitespace-nowrap">~{formatRub(b.approxPriceRub)}</td>
+                    <td class="px-3 py-2.5 text-right whitespace-nowrap">
+                      <div class="inline-flex gap-1">
+                        {links.map((lnk) => (
+                          <a
+                            href={lnk.url}
+                            target="_blank"
+                            rel="nofollow sponsored noopener"
+                            class={`rounded border px-2 py-0.5 text-[10px] font-semibold transition ${lnk.badgeClass}`}
+                          >
+                            {lnk.label}
+                          </a>
+                        ))}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lamps Table -->
+    <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
+      <div class="border-b border-slate-200 bg-slate-50/70 px-4 py-3">
+        <h2 class="text-sm font-bold text-slate-900">Лампы и оптика</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full min-w-[540px] text-left text-xs">
+          <thead class="border-b border-slate-100 bg-slate-50 text-[10px] uppercase tracking-wider text-slate-500">
+            <tr>
+              <th class="px-4 py-2 font-semibold">Место установки</th>
+              <th class="px-4 py-2 font-semibold">Тип лампы / цоколь</th>
+              <th class="px-4 py-2 font-semibold">Примечание</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {wb.lamps.map((l) => (
+              <tr class="hover:bg-slate-50/60">
+                <td class="px-4 py-2.5 font-semibold text-slate-900">{l.position}</td>
+                <td class="px-4 py-2.5 tech-mono font-bold text-blue-700 whitespace-nowrap">{l.type}</td>
+                <td class="px-4 py-2.5 text-slate-600">{l.note || '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    document.querySelectorAll<HTMLButtonElement>('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy || '';
+        try {
+          await navigator.clipboard.writeText(text);
+          const lbl = btn.querySelector('.copy-label');
+          if (lbl) {
+            const orig = lbl.textContent;
+            lbl.textContent = 'готово';
+            lbl.classList.add('text-emerald-600');
+            setTimeout(() => {
+              lbl.textContent = orig;
+              lbl.classList.remove('text-emerald-600');
+            }, 1200);
+          }
+        } catch {}
+      });
+    });
+  </script>
+</BaseLayout>
