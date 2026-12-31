@@ -1,0 +1,188 @@
+{
+  "id": "jetour-dashing",
+  "brand": { "slug": "jetour", "name": "Jetour", "nameRu": "Джетур", "country": "Китай" },
+  "slug": "dashing",
+  "name": "Dashing",
+  "nameRu": "Дашинг",
+  "generation": "I поколение",
+  "years": "2023–2026",
+  "bodyType": "Городской кроссовер",
+  "popularityRank": 17,
+  "updatedAt": "2026-12-31",
+  "summary": "Популярный молодёжный кроссовер суббренда Chery (Jetour) с ярким дизайном и крупным экраном мультимедиа. По технической части унифицирован с Chery/Omoda: двигатели 1.5T (SQRE4T15C, 147 л.с.) и 1.6T (SQRF4J16, 190 л.с.), коробки 6МКПП / 6DCT / 7DCT, передний привод.",
+  "assembly": "Китай / РФ (Калининград, Автотор)",
+  "groundClearanceMm": 160,
+  "tankVolumeL": 57,
+  "techSpecs": [
+    { "label": "Двигатели", "value": "1.5T (147 л.с.) / 1.6T (190 л.с.)" },
+    { "label": "Коробки передач", "value": "6МКПП / 6DCT / 7DCT" },
+    { "label": "Масло ДВС", "value": "5W-30 (1.5T: 4.7 л) / 0W-20–5W-30 (1.6T: 4.3 л)" },
+    { "label": "Свечной зазор", "value": "0.7–0.8 мм" },
+    { "label": "Момент колёс", "value": "110–120 Н·м" },
+    { "label": "Разболтовка", "value": "5×108, ЦО 60.1 мм" },
+    { "label": "Шины (штатные)", "value": "235/60 R18 · 235/55 R19 · 255/45 R20" },
+    { "label": "Давление в шинах", "value": "2.3 бар (холодные)" },
+    { "label": "Щётки (перед.)", "value": "600 / 450 мм (кнопка)" },
+    { "label": "АКБ", "value": "60–65 А·ч L2 (обр. пол.)" },
+    { "label": "Антифриз", "value": "G12+ OAT (6.5–7.5 л)" },
+    { "label": "Клиренс", "value": "160 мм" },
+    { "label": "Топливный бак", "value": "57 л" }
+  ],
+  "wheelsAndBattery": {
+    "boltPattern": "5×108",
+    "centerBoreMm": "60.1 мм",
+    "fasteners": "Болт M12×1.5 (ключ 17/19)",
+    "wheelTorqueNm": "110–120 Н·м",
+    "tirePressureBar": "2.3 бар (холодные шины)",
+    "spareWheel": "Докатка T125/80 R17",
+    "sizes": [
+      { "rim": "7.0J × R18", "tire": "235/60 R18", "width": "7.0J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "7.5J × R19", "tire": "235/55 R19", "width": "7.5J", "offsetEt": "ET45", "type": "Штатный" },
+      { "rim": "8.0J × R20", "tire": "255/45 R20", "width": "8.0J", "offsetEt": "ET45", "type": "Штатный" }
+    ],
+    "battery": {
+      "dimensionsMm": "242 × 175 × 190 мм (L2)",
+      "capacityAh": "60–65 А·ч",
+      "ccaA": "540–650 A (EN)",
+      "polarity": "Обратная (- / +)",
+      "caseType": "Европейский L2",
+      "notes": "Штатной 60 А·ч достаточно, но при частых коротких поездках и активных зимних обогревах лучше ставить EFB L2 63–65 А·ч.",
+      "analogs": [
+        { "brand": "Mutlu", "model": "EFB 63 А·ч 600A (L2)", "sku": "L2.63.060.A", "approxPriceRub": 9200 },
+        { "brand": "Topla", "model": "EFB Stop&Go 65 А·ч 650A", "sku": "118066", "approxPriceRub": 10500 },
+        { "brand": "Tyumen Battery", "model": "Premium 64 А·ч 620A", "sku": "6CT-64L", "approxPriceRub": 6800 }
+      ]
+    },
+    "lamps": [
+      { "position": "Ближний / дальний свет", "type": "LED-модуль", "note": "Двухъярусная неразборная оптика" },
+      { "position": "ДХО", "type": "LED-лента", "note": "Интегрирована в верхний ярус" },
+      { "position": "Задний ход", "type": "LED", "note": "Встроенный модуль" }
+    ]
+  },
+  "seo": {
+    "overview": { "title": "Jetour Dashing (2023–2026): ТО, расходники, масла, шины, предохранители и ошибки", "description": "Полный справочник владельца Jetour Dashing (1.5T 147 л.с. и 1.6T 190 л.с.): регламент ТО, OEM-артикулы Chery/Jetour с аналогами, масла, шины 5×108 R18/R19/R20, предохранители и OBD-II." },
+    "to": { "title": "Регламент ТО Jetour Dashing (ТО-0 — ТО-10) + калькулятор", "description": "График ТО Джетур Дашинг до 100 000 км: замена масла в 1.5T/1.6T, обслуживание 6DCT/7DCT, свечи, антифриз, тормозная жидкость." },
+    "rashodniki": { "title": "Расходники и аналоги Jetour Dashing: фильтры, колодки, свечи, щётки", "description": "Проверенные аналоги и оригинальные артикулы на Jetour Dashing с экономией % и поиском на Ozon, Яндекс Маркете и Autodoc." },
+    "maslo": { "title": "Какое масло лить в Jetour Dashing: 1.5T (4.7 л), 1.6T (4.3 л), 6DCT / 7DCT", "description": "Объёмы и допуски жидкостей Джетур Дашинг: моторные масла 5W-30/0W-20, трансмиссионное в робот Getrag 6DCT/7DCT, антифриз G12+." },
+    "predohraniteli": { "title": "Предохранители Jetour Dashing: интерактивная SVG-схема блоков", "description": "Схема предохранителей салонного и подкапотного блоков Джетур Дашинг с живым поиском по потребителю." },
+    "oshibki": { "title": "Ошибки OBD-II и детские болячки Jetour Dashing (1.5T / 1.6T / DCT)", "description": "Коды ошибок и частые особенности эксплуатации Jetour Dashing в РФ: выдвижные ручки, ГУ, ЛКП, 6DCT/7DCT." },
+    "shiny": { "title": "Шины, диски (5×108, ЦО 60.1), давление и АКБ Jetour Dashing", "description": "Заводские размеры 235/60 R18, 235/55 R19 и 255/45 R20, момент затяжки 110–120 Н·м, подбор АКБ и шинный калькулятор." }
+  },
+  "engines": [
+    {
+      "id": "sqre4t15c",
+      "code": "SQRE4T15C",
+      "name": "1.5T (147 л.с., распределённый впрыск)",
+      "displacement": "1.5 л (1498 см³)",
+      "fuel": "Бензин АИ-92/95",
+      "powerHp": 147,
+      "torqueNm": 210,
+      "drive": "2WD",
+      "transmission": "6МКПП / 6DCT (сухой робот)",
+      "oilVolumeL": 4.7,
+      "notes": "Надёжный и неприхотливый чугунный турбомотор Chery, допускающий АИ-92."
+    },
+    {
+      "id": "sqrf4j16",
+      "code": "SQRF4J16",
+      "name": "1.6T TGDI (190 л.с., прямой впрыск)",
+      "displacement": "1.6 л (1598 см³)",
+      "fuel": "Бензин АИ-95",
+      "powerHp": 190,
+      "torqueNm": 275,
+      "drive": "2WD",
+      "transmission": "7DCT (мокрый робот Getrag 730DHA)",
+      "oilVolumeL": 4.3,
+      "notes": "Более динамичный алюминиевый двигатель с прямым впрыском — строго АИ-95 и качественное масло API SP / ACEA C5."
+    }
+  ],
+  "maintenance": [
+    { "code": "ТО-0", "mileageKm": 5000, "months": 6, "title": "Нулевое ТО (обкатка)", "description": "Ревизия подвески, замена масла после обкатки.", "estimatedDealerWorkRub": 4000, "estimatedIndependentWorkRub": 2200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Осмотр ходовой и ПО мультимедиа", "action": "check" }] },
+    { "code": "ТО-1", "mileageKm": 10000, "months": 12, "title": "Базовое ТО-10", "description": "Замена масла и фильтров по регламенту.", "estimatedDealerWorkRub": 7800, "estimatedIndependentWorkRub": 3800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Проверка воздушного фильтра", "action": "check", "consumableId": "air-filter" }] },
+    { "code": "ТО-2", "mileageKm": 20000, "months": 24, "title": "ТО-20 (воздушный фильтр + суппорты)", "description": "Замена воздушного фильтра, чистка направляющих суппортов.", "estimatedDealerWorkRub": 9200, "estimatedIndependentWorkRub": 4500, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр ДВС", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Обслуживание тормозных механизмов", "action": "service" }] },
+    { "code": "ТО-3", "mileageKm": 30000, "months": 36, "title": "ТО-30 (свечи и тормозная жидкость)", "description": "Замена свечей (обязательно для 1.6T) и тормозной жидкости.", "estimatedDealerWorkRub": 13500, "estimatedIndependentWorkRub": 6800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания (4 шт.)", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-4", "mileageKm": 40000, "months": 48, "title": "ТО-40 (масло в 6DCT / 7DCT)", "description": "Профилактическая замена масла в роботизированной КПП (6DCT / 7DCT).", "estimatedDealerWorkRub": 15200, "estimatedIndependentWorkRub": 7400, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в роботе 6DCT / 7DCT", "action": "replace", "fluidId": "dct-oil" }] },
+    { "code": "ТО-5", "mileageKm": 50000, "months": 60, "title": "ТО-50 (плановое + осмотр ремня)", "description": "Базовое ТО и диагностика ходовой части.", "estimatedDealerWorkRub": 10200, "estimatedIndependentWorkRub": 5000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-6", "mileageKm": 60000, "months": 72, "title": "Большое ТО-60 (свечи, антифриз, тормозная)", "description": "Комплексная замена расходников, антифриза и свечей.", "estimatedDealerWorkRub": 24800, "estimatedIndependentWorkRub": 12200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Антифриз G12+", "action": "replace", "fluidId": "coolant" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-7", "mileageKm": 70000, "months": 84, "title": "ТО-70 (плановое + проверка тормозов)", "description": "Плановая замена масла/фильтров и оценка остатка дисков.", "estimatedDealerWorkRub": 10200, "estimatedIndependentWorkRub": 5000, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }] },
+    { "code": "ТО-8", "mileageKm": 80000, "months": 96, "title": "ТО-80 (повторная замена масла DCT)", "description": "Замена масла в КПП и ревизия подвески.", "estimatedDealerWorkRub": 16800, "estimatedIndependentWorkRub": 8200, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Масло в роботе 6DCT / 7DCT", "action": "replace", "fluidId": "dct-oil" }] },
+    { "code": "ТО-9", "mileageKm": 90000, "months": 108, "title": "ТО-90 (свечи и тормозная)", "description": "Замена свечей и тормозной жидкости.", "estimatedDealerWorkRub": 14000, "estimatedIndependentWorkRub": 6900, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Свечи зажигания", "action": "replace", "consumableId": "spark-plugs" }, { "name": "Тормозная жидкость DOT-4", "action": "replace", "fluidId": "brake-fluid" }] },
+    { "code": "ТО-10", "mileageKm": 100000, "months": 120, "title": "Рубеж ТО-100 (комплексная диагностика)", "description": "Проверка цепи (1.6T) / ремня ГРМ (1.5T), сцепления DCT и ходовой.", "estimatedDealerWorkRub": 19500, "estimatedIndependentWorkRub": 9800, "tasks": [{ "name": "Моторное масло", "action": "replace", "fluidId": "engine-oil-15" }, { "name": "Масляный фильтр", "action": "replace", "consumableId": "oil-filter-15" }, { "name": "Воздушный фильтр", "action": "replace", "consumableId": "air-filter" }, { "name": "Салонный фильтр", "action": "replace", "consumableId": "cabin-filter" }, { "name": "Диагностика ГРМ и сцепления DCT", "action": "service" }] }
+  ],
+  "consumables": [
+    { "id": "oil-filter-15", "category": "Фильтры", "name": "Масляный фильтр ДВС 1.5T (SQRE4T15C)", "oemNumber": "480-1012010", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 750, "unit": "шт.", "compatibleEngines": ["sqre4t15c"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 712/94", "tier": "premium", "approxPriceRub": 790 }, { "brand": "BIG Filter", "partNumber": "GB-1131", "tier": "optimal", "approxPriceRub": 390 }, { "brand": "FILTRON", "partNumber": "OP 575", "tier": "optimal", "approxPriceRub": 490 }] },
+    { "id": "oil-filter-16", "category": "Фильтры", "name": "Масляный фильтр ДВС 1.6T (SQRF4J16)", "oemNumber": "F4J16-1012030", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1150, "unit": "шт.", "compatibleEngines": ["sqrf4j16"], "intervalKm": 10000, "analogs": [{ "brand": "MANN-FILTER", "partNumber": "W 7015", "tier": "premium", "approxPriceRub": 850 }, { "brand": "BIG Filter", "partNumber": "GB-1197", "tier": "optimal", "approxPriceRub": 480 }] },
+    { "id": "air-filter", "category": "Фильтры", "name": "Воздушный фильтр двигателя", "oemNumber": "151000149AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1350, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 20000, "analogs": [{ "brand": "BIG Filter", "partNumber": "GB-95107", "tier": "optimal", "approxPriceRub": 590 }, { "brand": "Nordfil", "partNumber": "AN1206", "tier": "optimal", "approxPriceRub": 540 }] },
+    { "id": "cabin-filter", "category": "Фильтры", "name": "Салонный фильтр (угольный)", "oemNumber": "301001157AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 1250, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 10000, "analogs": [{ "brand": "RAF Filter", "partNumber": "RF003CHR", "tier": "optimal", "approxPriceRub": 680 }, { "brand": "BIG Filter", "partNumber": "GB-9991C", "tier": "budget", "approxPriceRub": 490 }] },
+    { "id": "front-pads", "category": "Тормозная система", "name": "Передние тормозные колодки (комплект)", "oemNumber": "204000516AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 5800, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 35000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4258", "tier": "optimal", "approxPriceRub": 2850 }, { "brand": "NIBK", "partNumber": "PN28014", "tier": "premium", "approxPriceRub": 4200 }, { "brand": "Marshall", "partNumber": "M2623819", "tier": "budget", "approxPriceRub": 2050 }] },
+    { "id": "rear-pads", "category": "Тормозная система", "name": "Задние тормозные колодки (комплект)", "oemNumber": "204000518AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 4500, "unit": "компл.", "compatibleEngines": ["all"], "intervalKm": 50000, "analogs": [{ "brand": "Sangsin (Hi-Q)", "partNumber": "SP4259", "tier": "optimal", "approxPriceRub": 2350 }, { "brand": "Marshall", "partNumber": "M2623820", "tier": "budget", "approxPriceRub": 1750 }] },
+    { "id": "spark-plugs", "category": "Зажигание", "name": "Свечи зажигания иридиевые (4 шт.)", "oemNumber": "F4J16-3707010", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 5200, "unit": "компл. 4 шт.", "compatibleEngines": ["all"], "intervalKm": 30000, "notes": "Для 1.5T и 1.6T артикулы различаются — обязательно сверяйте по VIN перед заказом.", "analogs": [{ "brand": "NGK", "partNumber": "SILZKAR7E8S", "tier": "premium", "approxPriceRub": 4400 }, { "brand": "Torch", "partNumber": "LD7RTIP", "tier": "optimal", "approxPriceRub": 2150 }] },
+    { "id": "wipers", "category": "Щётки стеклоочистителя", "name": "Щётки передние (600 + 450 мм)", "oemNumber": "605000017AA", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 2450, "unit": "пара", "compatibleEngines": ["all"], "intervalKm": 15000, "analogs": [{ "brand": "Bosch Aerotwin", "partNumber": "A 863 S", "tier": "premium", "approxPriceRub": 2150 }, { "brand": "Lynxauto", "partNumber": "XF600 / XF450", "tier": "optimal", "approxPriceRub": 1050 }] },
+    { "id": "battery-l2", "category": "Электрика и АКБ", "name": "Аккумулятор 12В 60–65 А·ч (L2, обр. пол.)", "oemNumber": "T15-3703010", "oemBrand": "Chery / Jetour", "approxOemPriceRub": 13900, "unit": "шт.", "compatibleEngines": ["all"], "intervalKm": 60000, "analogs": [{ "brand": "Mutlu", "partNumber": "L2.63.060.A", "tier": "optimal", "approxPriceRub": 9200 }, { "brand": "Topla", "partNumber": "118066", "tier": "premium", "approxPriceRub": 10500 }] }
+  ],
+  "fluids": [
+    { "id": "engine-oil-15", "system": "Двигатель", "name": "Моторное масло 1.5T (SQRE4T15C)", "viscosity": "5W-30 / 5W-40", "specifications": ["API SN / SP", "ACEA A3/B4"], "volumeL": "4.7 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["sqre4t15c"], "approxPriceRub": 4200, "recommendedBrands": ["LUKOIL Genesis Armortech 5W-30", "ZIC X9 5W-30"], "recommendedProducts": [{ "brand": "LUKOIL", "name": "Genesis Armortech 5W-30 (4+1 л)", "sku": "3149878", "approxPriceRub": 4250 }, { "brand": "ZIC", "name": "X9 5W-30 (4 л)", "sku": "162613", "approxPriceRub": 3550 }] },
+    { "id": "engine-oil-16", "system": "Двигатель", "name": "Моторное масло 1.6T (SQRF4J16)", "viscosity": "0W-20 / 5W-30", "specifications": ["API SP", "ACEA C5 / ILSAC GF-6A"], "volumeL": "4.3 л", "intervalKm": 10000, "intervalMonths": 12, "compatibleEngines": ["sqrf4j16"], "approxPriceRub": 4600, "recommendedBrands": ["ZIC Zero 20 0W-20", "LUKOIL Genesis Armortech JP 0W-20"], "recommendedProducts": [{ "brand": "ZIC", "name": "Zero 20 0W-20 (4 л)", "sku": "162675", "approxPriceRub": 4450 }, { "brand": "LUKOIL", "name": "Genesis Armortech JP 0W-20 (4 л)", "sku": "3149925", "approxPriceRub": 3850 }] },
+    { "id": "dct-oil", "system": "Коробка передач", "name": "Масло в робот 6DCT / 7DCT (Getrag)", "viscosity": "DCTF", "specifications": ["Getrag / Magna 7DCT300 / 730DHA"], "volumeL": "3.8–4.2 л (7DCT) / 1.7 л (6DCT)", "intervalKm": 40000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 6200, "recommendedBrands": ["Fuchs Titan FFL-3 / FFL-7", "Ravenol DCT/DSG Getriebe Fluid"], "recommendedProducts": [{ "brand": "Ravenol", "name": "DCT/DSG (4 л)", "sku": "1212106-004", "approxPriceRub": 6800 }], "notes": "В сухом роботе 6DCT меняется только редукторное масло (~1.7 л); в мокром 7DCT — полный контур сцеплений и мехатроника (~4 л при частичной)." },
+    { "id": "coolant", "system": "Охлаждение", "name": "Охлаждающая жидкость (антифриз)", "viscosity": "Готовый раствор -40 °C", "specifications": ["OAT / G12+"], "volumeL": "6.5–7.5 л", "intervalKm": 60000, "intervalMonths": 48, "compatibleEngines": ["all"], "approxPriceRub": 2400, "recommendedBrands": ["Coolstream Premium"], "recommendedProducts": [{ "brand": "Coolstream", "name": "Premium (5 кг)", "sku": "CS-010102", "approxPriceRub": 1950 }] },
+    { "id": "brake-fluid", "system": "Тормозная система", "name": "Тормозная жидкость", "viscosity": "DOT-4", "specifications": ["DOT-4 Class 6"], "volumeL": "1.0 л", "intervalKm": 30000, "intervalMonths": 24, "compatibleEngines": ["all"], "approxPriceRub": 1100, "recommendedBrands": ["ATE SL.6"], "recommendedProducts": [{ "brand": "ATE", "name": "SL.6 DOT-4 (1 л)", "sku": "03.9901-6402.2", "approxPriceRub": 1450 }] }
+  ],
+  "fuseBoxes": [
+    {
+      "id": "cabin",
+      "name": "Салонный блок предохранителей",
+      "location": "Слева под приборной панелью (за нижней накладкой)",
+      "accessTip": "Аккуратно подденьте пластиковую крышку со стороны водительской двери.",
+      "imageNote": "Основные низковольтные потребители салона.",
+      "fuses": [
+        { "slot": "F03", "amperage": "10A", "type": "micro", "consumer": "Разъём диагностики OBD-II", "symptom": "Не работает сканер" },
+        { "slot": "F08", "amperage": "15A", "type": "micro", "consumer": "Прикуриватель / розетка 12В", "symptom": "Нет питания 12В" },
+        { "slot": "F12", "amperage": "15A", "type": "micro", "consumer": "USB и беспроводная зарядка", "symptom": "Не заряжает телефон" },
+        { "slot": "F16", "amperage": "15A", "type": "micro", "consumer": "Центральный планшет 15.6\" (ГУ)", "symptom": "Чёрный экран мультимедиа" },
+        { "slot": "F20", "amperage": "20A", "type": "micro", "consumer": "Обогрев и вентиляция сидений", "symptom": "Не греют сиденья" },
+        { "slot": "F23", "amperage": "15A", "type": "micro", "consumer": "Насос стеклоомывателя", "symptom": "Не брызгает омыватель" },
+        { "slot": "F27", "amperage": "20A", "type": "micro", "consumer": "Выдвижные дверные ручки", "symptom": "Ручки не выезжают" }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Подкапотный блок предохранителей",
+      "location": "Слева в моторном отсеке за АКБ",
+      "accessTip": "Снимите крышку, нажав на боковые фиксаторы. Используйте штатный пинцет.",
+      "imageNote": "Силовые цепи двигателя, охлаждения и тормозов.",
+      "fuses": [
+        { "slot": "EF01", "amperage": "40A", "type": "maxi", "consumer": "Электровентилятор радиатора", "symptom": "Перегрев двигателя" },
+        { "slot": "EF05", "amperage": "20A", "type": "micro", "consumer": "Топливный насос", "symptom": "ДВС не запускается" },
+        { "slot": "EF09", "amperage": "15A", "type": "micro", "consumer": "Катушки зажигания", "symptom": "Троит / пропуски" },
+        { "slot": "EF13", "amperage": "30A", "type": "maxi", "consumer": "Обогрев лобового стекла", "symptom": "Не работает обогрев" },
+        { "slot": "EF18", "amperage": "30A", "type": "maxi", "consumer": "Обогрев заднего стекла и зеркал", "symptom": "Не греет заднее стекло" },
+        { "slot": "EF24", "amperage": "40A", "type": "maxi", "consumer": "Гидроблок ABS / ESP", "symptom": "Ошибки ABS/ESP" },
+        { "slot": "R02", "amperage": "Relay", "type": "relay", "consumer": "Главное реле зажигания", "symptom": "Не включается зажигание" }
+      ]
+    }
+  ],
+  "errorCodes": [
+    { "code": "P0300", "title": "Множественные пропуски зажигания", "system": "Двигатель / зажигание", "severity": "high", "canDrive": false, "symptoms": ["Вибрация, Check Engine"], "causes": ["Свечи, катушки, топливо"], "solutions": ["Замена свечей, заправка АИ-95"] },
+    { "code": "P0171", "title": "Бедная смесь", "system": "Двигатель / топливная", "severity": "medium", "canDrive": true, "symptoms": ["Рост расхода, неровный ХХ"], "causes": ["Подсос воздуха во впуске"], "solutions": ["Проверка герметичности впуска"] },
+    { "code": "P0299", "title": "Недодув турбины", "system": "Двигатель / турбо", "severity": "medium", "canDrive": true, "symptoms": ["Снижение динамики"], "causes": ["Патрубок интеркулера, клапан вестгейта"], "solutions": ["Осмотр тракта наддува"] },
+    { "code": "P0700", "title": "Общая ошибка блока управления DCT", "system": "КПП / DCT", "severity": "high", "canDrive": false, "symptoms": ["Рывки, аварийный режим"], "causes": ["Перегрев сцепления или низкое напряжение"], "solutions": ["Остыть, считать коды TCU"] },
+    { "code": "P0562", "title": "Низкое напряжение бортсети", "system": "CAN-шина / электрика", "severity": "medium", "canDrive": true, "symptoms": ["Ошибки ассистентов при старте"], "causes": ["Разряженная АКБ 12В"], "solutions": ["Зарядить или заменить АКБ"] },
+    { "code": "C0035", "title": "Датчик скорости переднего левого колеса", "system": "ABS / ESP", "severity": "medium", "canDrive": true, "symptoms": ["Горят индикаторы ABS/ESP"], "causes": ["Грязь или обрыв"], "solutions": ["Очистка/замена датчика"] },
+    { "code": "U0140", "title": "Потеря связи с блоком кузова (BCM)", "system": "CAN-шина / электрика", "severity": "medium", "canDrive": true, "symptoms": ["Сбой ручек/света/экрана"], "causes": ["Сбой ПО, просадка АКБ"], "solutions": ["Перезагрузка клеммой, обновление ПО"] }
+  ],
+  "commonIssues": [
+    { "id": "door-handles", "title": "Примерзание выдвижных ручек дверей зимой", "mileageRange": "Зимой", "frequency": "Частая", "system": "Кузов", "description": "После мойки или ледяного дождя ручки заклинивают в закрытом положении.", "fix": "Продувка и обработка силиконовой смазкой после мойки.", "approxCostRub": "0–500 ₽" },
+    { "id": "tablet-glitches", "title": "Подвисания экрана мультимедиа (управление климатом)", "mileageRange": "0–30 000 км", "frequency": "Частая", "system": "Электроника", "description": "Так как управление климатом и зеркалами вынесено в экран, зависания доставляют дискомфорт.", "fix": "Обновление прошивки ГУ у дилера (выходят регулярные патчи).", "approxCostRub": "0–3 000 ₽" },
+    { "id": "dct-traffic", "title": "Рывки робота 6DCT в плотных пробках", "mileageRange": "10 000–50 000 км", "frequency": "Средняя", "system": "Трансмиссия", "description": "На 1.5T с сухим сцеплением 6DCT возможен перегрев в режиме «газ-тормоз».", "fix": "Избегать долгого ползания на тормозе, делать адаптацию КПП и менять масло вовремя.", "approxCostRub": "2 500–6 000 ₽" },
+    { "id": "thin-paint", "title": "Тонкое ЛКП и отсутствие оцинковки крыши", "mileageRange": "0–30 000 км", "frequency": "Средняя", "system": "Кузов", "description": "Сколы на кромке капота и передней части крыши.", "fix": "Оклейка бронеплёнкой.", "approxCostRub": "18 000–35 000 ₽" }
+  ],
+  "faq": [
+    { "question": "Чем отличается Jetour Dashing 1.5T от 1.6T?", "answer": "1.5T (SQRE4T15C, 147 л.с.) — распределённый впрыск под АИ-92, 6МКПП или 6DCT. 1.6T (SQRF4J16, 190 л.с.) — прямой впрыск под АИ-95 и более выносливый мокрый робот 7DCT." },
+    { "question": "Какой бензин заливать в Jetour Dashing?", "answer": "В 1.5T допустим АИ-92/95, в 1.6T — строго АИ-95 (бак 57 л)." },
+    { "question": "Сколько масла заливать в двигатель Джетур Дашинг?", "answer": "В мотор 1.5T — 4.7 л (5W-30 API SN/SP), в 1.6T — 4.3 л (0W-20 или 5W-30 API SP / ACEA C5)." },
+    { "question": "Какая разболтовка и размеры колёс на Jetour Dashing?", "answer": "5×108, ЦО 60.1 мм, вылет ET45, момент затяжки 110–120 Н·м. Заводские размеры: 235/60 R18, 235/55 R19, 255/45 R20." },
+    { "question": "Есть ли полный привод у Jetour Dashing в РФ?", "answer": "Первое поколение официально поставлялось в РФ с передним приводом, в 2024–2025 появились версии AWD 1.6T с 8АКПП — проверяйте комплектацию по VIN." },
+    { "question": "От каких моделей подходят расходники на Джетур Дашинг?", "answer": "По фильтрам и тормозам большая часть унифицирована с Chery Tiggo 7 Pro Max и Omoda C5 (проверяйте по VIN)." },
+    { "question": "Сколько стоит ТО-1 на Jetour Dashing?", "answer": "В профильном сервисе с аналогами — около 8 500–12 000 ₽." }
+  ]
+}

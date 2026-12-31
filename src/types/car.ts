@@ -10,7 +10,7 @@ export interface EngineSpec {
   code: string;
   name: string;
   displacement: string;
-  fuel: 'Бензин АИ-92' | 'Бензин АИ-95' | 'Бензин АИ-92/95' | 'Дизель' | 'Гибрид';
+  fuel: 'Бензин АИ-92' | 'Бензин АИ-95' | 'Бензин АИ-92/95' | 'Дизель' | 'Гибрид' | 'Электро';
   powerHp: number;
   torqueNm: number;
   drive: '2WD' | '4WD' | '2WD / 4WD';

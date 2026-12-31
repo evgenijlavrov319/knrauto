@@ -36,7 +36,7 @@ const quickSections = readyModel
       <div class="max-w-2xl">
         <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
           <span class="rounded bg-blue-50 px-2 py-0.5 text-blue-700 ring-1 ring-inset ring-blue-200">knrauto.ru</span>
-          <span class="text-slate-500 tech-mono">{ALL_MODELS.length} готовая модель · {MVP_ROADMAP.length} в плане · {searchIndex.length} записей в поиске</span>
+          <span class="text-slate-500 tech-mono">{ALL_MODELS.length} моделей в каталоге · {searchIndex.length} записей в поиске</span>
         </div>
         <h1 class="mt-2.5 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
           Технический справочник китайских авто
@@ -79,7 +79,7 @@ const quickSections = readyModel
     <!-- Dense Top-15 Models Grid -->
     <section id="models" class="mt-8 scroll-mt-28">
       <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <h2 class="text-lg font-bold text-slate-900">Модели в каталоге (Топ-15 РФ)</h2>
+        <h2 class="text-lg font-bold text-slate-900">Модели в каталоге ({ALL_MODELS.length})</h2>
         <p class="text-xs text-slate-500">Haval Jolion заполнен как эталон; остальные добавляются по единой JSON-схеме</p>
       </div>
 
