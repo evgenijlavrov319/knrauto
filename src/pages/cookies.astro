@@ -1,0 +1,128 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Политика использования файлов Cookie — КНР.Авто (knrauto.ru)"
+  description="Какие файлы cookie и локальные данные браузера использует сайт knrauto.ru, как изменить или сбросить согласие и отключить cookie в браузере."
+>
+  <div class="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8 space-y-5">
+    <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'Политика Cookie' }]} />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Политика использования файлов Cookie</h1>
+      <p class="mt-1.5 text-xs text-slate-500">Редакция от 1 января 2027 г. · Сайт: https://knrauto.ru</p>
+    </header>
+
+    <section class="rounded-xl border border-blue-200 bg-blue-50/40 p-5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-blue-800">Ваш текущий выбор</p>
+          <p id="cookie-status-text" class="mt-0.5 text-sm font-bold text-slate-900">Проверяем настройки…</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button data-open-cookie-settings type="button" class="rounded-lg bg-blue-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-blue-700 transition cursor-pointer">
+            Изменить настройки cookie
+          </button>
+          <button id="cookie-reset-btn" type="button" class="rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition cursor-pointer">
+            Сбросить выбор
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <article class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs space-y-5 text-sm leading-relaxed text-slate-700">
+      <section class="space-y-2">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">Что такое cookie и локальное хранилище</h2>
+        <p>
+          Файлы cookie и локальное хранилище браузера — это небольшие фрагменты данных, которые сохраняются на вашем устройстве при посещении сайта. Они позволяют запоминать ваши настройки и сохранять прогресс работы с интерактивными инструментами без создания аккаунта.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">Какие категории используются на КНР.Авто</h2>
+        <div class="overflow-x-auto rounded-lg border border-slate-200">
+          <table class="w-full min-w-[500px] text-left text-xs">
+            <thead class="border-b border-slate-200 bg-slate-50 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+              <tr>
+                <th class="px-4 py-2.5">Категория</th>
+                <th class="px-4 py-2.5">Назначение</th>
+                <th class="px-4 py-2.5">Согласие</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="px-4 py-3 font-bold text-slate-900">Необходимые и функциональные</td>
+                <td class="px-4 py-3">Сохранение выбранного режима cookie, записей «Моего гаража», отметок в чек-листе приёмки авто и чек-листах ТО. Данные хранятся только в вашем браузере и не передаются на наш сервер.</td>
+                <td class="px-4 py-3 font-semibold text-emerald-700">Всегда активны</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-bold text-slate-900">Аналитические</td>
+                <td class="px-4 py-3">Обезличенная статистика посещаемости и популярности разделов и калькуляторов (при подключении счётчиков веб-аналитики) для улучшения качества справочника.</td>
+                <td class="px-4 py-3 font-semibold text-slate-700">По вашему выбору</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">Как отключить cookie в браузере</h2>
+        <p>Вы можете в любой момент ограничить или удалить файлы cookie в настройках вашего браузера:</p>
+        <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm">
+          <li><strong>Google Chrome:</strong> Настройки → Конфиденциальность и безопасность → Сторонние файлы cookie.</li>
+          <li><strong>Яндекс Браузер:</strong> Настройки → Сайты → Расширенные настройки сайтов → Файлы cookie.</li>
+          <li><strong>Safari:</strong> Настройки → Конфиденциальность → Блокировать все cookie / Управлять данными веб-сайтов.</li>
+          <li><strong>Mozilla Firefox:</strong> Настройки → Приватность и защита → Куки и данные сайтов.</li>
+        </ul>
+        <p class="text-xs text-slate-500">
+          Обратите внимание: при полной очистке данных сайтов в браузере сохранённые записи в «Моём гараже» и чек-листах будут удалены. Рекомендуем периодически сохранять резервную копию в разделе «Мой гараж».
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900">Дополнительная информация</h2>
+        <p>
+          Подробнее об обработке данных читайте в <a href="/privacy/" class="font-semibold text-blue-600 hover:underline">Политике конфиденциальности</a>. По всем вопросам пишите на <a href="mailto:info@knrauto.ru" class="font-semibold text-blue-600 hover:underline">info@knrauto.ru</a>.
+        </p>
+      </section>
+    </article>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const KEY = 'knrauto_cookie_consent_v1';
+      const statusEl = document.getElementById('cookie-status-text');
+      const resetBtn = document.getElementById('cookie-reset-btn');
+
+      function updateStatus() {
+        if (!statusEl) return;
+        try {
+          const raw = localStorage.getItem(KEY);
+          if (!raw) {
+            statusEl.textContent = 'Выбор ещё не сделан';
+            return;
+          }
+          const data = JSON.parse(raw);
+          statusEl.textContent = data && data.analytics
+            ? 'Разрешены все cookie (необходимые + аналитические)'
+            : 'Разрешены только необходимые и функциональные';
+        } catch {
+          statusEl.textContent = 'Не удалось прочитать настройки';
+        }
+      }
+
+      updateStatus();
+      window.addEventListener('knrauto:cookie-consent', updateStatus);
+
+      resetBtn?.addEventListener('click', () => {
+        try { localStorage.removeItem(KEY); } catch {}
+        updateStatus();
+        if (typeof window.knrautoOpenCookieSettings === 'function') {
+          window.knrautoOpenCookieSettings();
+        }
+      });
+    })();
+  </script>
+</BaseLayout>

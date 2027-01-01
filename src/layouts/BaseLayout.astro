@@ -8,6 +8,7 @@ interface Props {
   canonicalPath?: string;
   jsonLd?: Record<string, unknown>[];
   currentModelPath?: string;
+  noindex?: boolean;
 }
 
 const {
@@ -16,6 +17,7 @@ const {
   canonicalPath = Astro.url.pathname,
   jsonLd = [],
   currentModelPath = '',
+  noindex = false,
 } = Astro.props;
 
 const canonicalUrl = new URL(canonicalPath, Astro.site).toString();
@@ -31,6 +33,7 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonicalUrl} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ru_RU" />
@@ -39,7 +42,7 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta name="theme-color" content="#1d4ed8" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
     {jsonLd.map((schema) => (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}
@@ -134,7 +137,7 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
 
     <footer class="mt-14 border-t border-slate-200 bg-white">
       <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-        <div class="grid gap-6 md:grid-cols-3 text-sm">
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-sm">
           <div>
             <p class="font-bold text-slate-900">КНР.Авто <span class="tech-mono text-xs font-normal text-slate-500">knrauto.ru</span></p>
             <p class="mt-1.5 text-xs leading-relaxed text-slate-600">
@@ -152,6 +155,21 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
               <li><a href="/tools/garazh/" class="hover:text-blue-600">Мой гараж</a></li>
               <li><a href="/tools/sovmestimost-diskov/" class="hover:text-blue-600">Совместимость дисков</a></li>
               <li><a href="/tools/" class="font-semibold text-blue-700 hover:text-blue-800">Все 13 инструментов ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Информация</p>
+            <ul class="mt-2 space-y-1 text-xs text-slate-600">
+              <li><a href="/about/" class="hover:text-blue-600">О проекте</a></li>
+              <li><a href="/contacts/" class="hover:text-blue-600">Контакты</a></li>
+              <li><a href="/privacy/" class="hover:text-blue-600">Политика конфиденциальности</a></li>
+              <li><a href="/cookies/" class="hover:text-blue-600">Политика Cookie</a></li>
+              <li><a href="/terms/" class="hover:text-blue-600">Пользовательское соглашение</a></li>
+              <li>
+                <button id="open-cookie-settings" data-open-cookie-settings type="button" class="text-left text-slate-600 hover:text-blue-600 cursor-pointer">
+                  Настройки cookie
+                </button>
+              </li>
             </ul>
           </div>
           <div>
@@ -355,6 +373,80 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
           dropdown?.classList.add('hidden');
         }
       });
+    </script>
+
+    <!-- Cookie Consent Banner -->
+    <div
+      id="cookie-banner"
+      role="dialog"
+      aria-label="Уведомление об использовании файлов cookie"
+      class="hidden fixed bottom-3 left-3 right-3 z-50 mx-auto max-w-4xl rounded-xl border border-slate-200 bg-white/95 backdrop-blur p-3.5 sm:p-4 shadow-lg print:hidden"
+    >
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-xs leading-relaxed text-slate-700">
+          Мы используем файлы cookie и память браузера, чтобы сохранять ваши настройки в инструментах (гараж, чек-листы) и улучшать работу сайта. Подробнее — в
+          <a href="/cookies/" class="font-semibold text-blue-600 hover:underline">Политике Cookie</a> и
+          <a href="/privacy/" class="font-semibold text-blue-600 hover:underline">Политике конфиденциальности</a>.
+        </p>
+        <div class="flex shrink-0 flex-wrap gap-2">
+          <button
+            id="cookie-accept-necessary"
+            type="button"
+            class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition cursor-pointer"
+          >
+            Только необходимые
+          </button>
+          <button
+            id="cookie-accept-all"
+            type="button"
+            class="rounded-lg bg-blue-600 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-blue-700 transition cursor-pointer"
+          >
+            Принять все
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script is:inline>
+      (() => {
+        const KEY = 'knrauto_cookie_consent_v1';
+        const banner = document.getElementById('cookie-banner');
+        const btnAll = document.getElementById('cookie-accept-all');
+        const btnNec = document.getElementById('cookie-accept-necessary');
+
+        function readConsent() {
+          try {
+            const raw = localStorage.getItem(KEY);
+            if (!raw) return null;
+            const parsed = JSON.parse(raw);
+            return parsed && typeof parsed === 'object' && parsed.v === 1 ? parsed : null;
+          } catch {
+            return null;
+          }
+        }
+
+        function saveConsent(analytics) {
+          const detail = { necessary: true, analytics: Boolean(analytics), v: 1, ts: Date.now() };
+          try { localStorage.setItem(KEY, JSON.stringify(detail)); } catch {}
+          banner?.classList.add('hidden');
+          window.dispatchEvent(new CustomEvent('knrauto:cookie-consent', { detail }));
+        }
+
+        window.knrautoOpenCookieSettings = () => {
+          banner?.classList.remove('hidden');
+        };
+
+        if (!readConsent()) {
+          banner?.classList.remove('hidden');
+        }
+
+        btnAll?.addEventListener('click', () => saveConsent(true));
+        btnNec?.addEventListener('click', () => saveConsent(false));
+
+        document.querySelectorAll('[data-open-cookie-settings]').forEach((el) => {
+          el.addEventListener('click', () => window.knrautoOpenCookieSettings());
+        });
+      })();
     </script>
   </body>
 </html>

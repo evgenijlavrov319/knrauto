@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { ALL_MODELS, getUniqueBrands } from '../data/registry';
+
+const brandsCount = getUniqueBrands().length;
+const modelsCount = ALL_MODELS.length;
+---
+
+<BaseLayout
+  title="О проекте — КНР.Авто (knrauto.ru)"
+  description={`О техническом справочнике владельцев китайских автомобилей КНР.Авто: ${brandsCount} марки, ${modelsCount} моделей, 13 интерактивных инструментов и порядок обновления данных.`}
+>
+  <div class="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8 space-y-5">
+    <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'О проекте' }]} />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">О проекте КНР.Авто</h1>
+      <p class="mt-2 text-sm leading-relaxed text-slate-600">
+        <strong>КНР.Авто (knrauto.ru)</strong> — независимый технический справочник и набор практических калькуляторов для владельцев и покупателей китайских автомобилей в России.
+      </p>
+    </header>
+
+    <section class="grid gap-3 sm:grid-cols-3">
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="tech-mono text-2xl font-extrabold text-blue-600">{brandsCount}</p>
+        <p class="mt-0.5 text-xs font-semibold text-slate-700">китайских марок в каталоге</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="tech-mono text-2xl font-extrabold text-blue-600">{modelsCount}</p>
+        <p class="mt-0.5 text-xs font-semibold text-slate-700">моделей (ДВС, гибриды, EV)</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs">
+        <p class="tech-mono text-2xl font-extrabold text-blue-600">13</p>
+        <p class="mt-0.5 text-xs font-semibold text-slate-700">интерактивных инструментов</p>
+      </div>
+    </section>
+
+    <article class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs space-y-5 text-sm leading-relaxed text-slate-700">
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">Зачем мы создали справочник</h2>
+        <p>
+          Информация по обслуживанию китайских автомобилей часто разбросана по форумам, чатам и устаревшим таблицам. Наша цель — собрать в одном быстром и понятном месте проверенные базовые данные без лишней воды: регламент ТО, артикулы оригинальных запчастей и популярных аналогов, объёмы и допуски жидкостей, размеры шин и дисков, схемы предохранителей и расшифровку частых кодов ошибок OBD-II.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">Что есть на странице каждой модели</h2>
+        <ul class="list-disc pl-5 space-y-1">
+          <li><strong>Обзор и двигатели:</strong> модификации, мощность (включая ориентир 30-минутной мощности для гибридов и EV), клиренс, объём бака.</li>
+          <li><strong>Регламент ТО:</strong> перечень работ от ТО-0 до ТО-10 с расчётом ориентировочной стоимости у дилера и со своими запчастями.</li>
+          <li><strong>Расходники и аналоги:</strong> фильтры, колодки, свечи, щётки, АКБ и ссылки для быстрого поиска на Ozon, Яндекс Маркете и Autodoc.</li>
+          <li><strong>Масла и тех. жидкости:</strong> вязкость, допуски, объёмы заливки для ДВС, КПП, узлов 4WD, охлаждения и тормозной системы.</li>
+          <li><strong>Шины, диски, АКБ и лампы:</strong> разболтовка, вылет ET, ЦО, момент затяжки и параметры аккумулятора.</li>
+          <li><strong>Предохранители и реле:</strong> интерактивная схема салонного и подкапотного блоков с поиском по потребителю.</li>
+          <li><strong>Коды ошибок и особенности:</strong> расшифровка частых кодов OBD-II и распространённые нюансы эксплуатации.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">Интерактивные инструменты</h2>
+        <p>
+          Помимо справочных таблиц, на сайте работают <a href="/tools/" class="font-semibold text-blue-600 hover:underline">13 бесплатных инструментов</a>: калькулятор растаможки и утильсбора, транспортный налог для ДВС и гибридов, сравнение 2–3 моделей по стоимости владения, конструктор корзины расходников к ТО, расшифровщик VIN, подборщик авто по параметрам, совместимость дисков, шинный калькулятор, чек-лист приёмки авто, диагност ошибок OBD-II и личная сервисная книжка «Мой гараж».
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-bold text-slate-900">Точность и обновление данных</h2>
+        <p>
+          База моделей регулярно пополняется и уточняется. Поскольку производители могут менять комплектации и каталожные номера в зависимости от года выпуска, рынка сбыта и завода сборки, <strong>перед покупкой запчастей обязательно проверяйте применимость по VIN-номеру</strong>.
+        </p>
+        <p>
+          Нашли неточность в артикуле, объёме масла или хотите предложить новую модель? Напишите нам через страницу <a href="/contacts/" class="font-semibold text-blue-600 hover:underline">Контакты</a>.
+        </p>
+      </section>
+    </article>
+  </div>
+</BaseLayout>

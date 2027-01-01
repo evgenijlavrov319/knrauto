@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Контакты и обратная связь — КНР.Авто (knrauto.ru)"
+  description="Как связаться с редакцией КНР.Авто: сообщить о неточности в артикуле или расчёте, предложить модель, вопросы по сотрудничеству и для правообладателей."
+>
+  <div class="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8 space-y-5">
+    <Breadcrumbs items={[{ label: 'Главная', href: '/' }, { label: 'Контакты' }]} />
+
+    <header class="rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs">
+      <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Контакты и обратная связь</h1>
+      <p class="mt-2 text-sm text-slate-600">
+        Заметили неточность в артикуле, объёме жидкости или расчёте калькулятора? Хотите предложить модель или обсудить сотрудничество? Напишите нам.
+      </p>
+    </header>
+
+    <div class="grid gap-5 md:grid-cols-12">
+      <aside class="md:col-span-5 space-y-4">
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-3">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Электронная почта</p>
+          <div class="flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
+            <a href="mailto:info@knrauto.ru" class="tech-mono text-sm font-bold text-blue-700 hover:underline">info@knrauto.ru</a>
+            <button id="copy-email-btn" type="button" class="rounded bg-white border border-slate-300 px-2 py-1 text-[11px] font-semibold text-slate-700 hover:bg-slate-100 cursor-pointer">
+              Копировать
+            </button>
+          </div>
+          <p class="text-xs leading-relaxed text-slate-500">
+            Обычно отвечаем в течение 1–2 рабочих дней.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-2 text-xs leading-relaxed text-slate-600">
+          <p class="text-sm font-bold text-slate-900">По каким вопросам писать</p>
+          <ul class="list-disc pl-4 space-y-1">
+            <li>Уточнение OEM-артикулов, аналогов и объёмов заливки.</li>
+            <li>Добавление отсутствующей модели или поколения.</li>
+            <li>Замечания по работе калькуляторов (утильсбор, ТО, налог, шины).</li>
+            <li>Вопросы сотрудничества и размещения материалов.</li>
+            <li>Обращения правообладателей и вопросы по <a href="/privacy/" class="text-blue-600 hover:underline">персональным данным</a>.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <section class="md:col-span-7 rounded-xl border border-slate-200 bg-white p-5 shadow-xs space-y-4">
+        <h2 class="text-base font-bold text-slate-900">Сформировать обращение</h2>
+        <div class="space-y-3">
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Тема</span>
+            <select id="fb-topic" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900">
+              <option value="Ошибка в артикуле / данных">Ошибка в артикуле / данных</option>
+              <option value="Предложить модель">Предложить модель</option>
+              <option value="Работа калькулятора">Работа калькулятора</option>
+              <option value="Сотрудничество / реклама">Сотрудничество / реклама</option>
+              <option value="Правообладателям">Правообладателям</option>
+            </select>
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Модель или ссылка на страницу (необязательно)</span>
+            <input id="fb-ref" type="text" placeholder="Например: Haval Jolion, https://knrauto.ru/haval/jolion/maslo/" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900" />
+          </label>
+
+          <label class="block">
+            <span class="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-500">Сообщение</span>
+            <textarea id="fb-msg" rows="5" placeholder="Опишите суть вопроса или уточнение..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900"></textarea>
+          </label>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <a id="fb-mailto" href="mailto:info@knrauto.ru" class="rounded-lg bg-blue-600 px-4 py-2 text-xs sm:text-sm font-semibold text-white hover:bg-blue-700 transition">
+            Открыть в почтовом клиенте
+          </a>
+          <button id="fb-copy" type="button" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs sm:text-sm font-semibold text-slate-800 hover:bg-slate-50 transition cursor-pointer">
+            Скопировать текст обращения
+          </button>
+        </div>
+        <p id="fb-status" class="hidden text-xs font-semibold text-emerald-700"></p>
+      </section>
+    </div>
+  </div>
+
+  <script is:inline>
+    (() => {
+      const el = (id) => document.getElementById(id);
+      const email = 'info@knrauto.ru';
+
+      function buildMessage() {
+        const topic = el('fb-topic').value;
+        const ref = el('fb-ref').value.trim();
+        const msg = el('fb-msg').value.trim();
+        const subject = `[КНР.Авто] ${topic}`;
+        const body = [
+          `Тема: ${topic}`,
+          ref ? `Модель / страница: ${ref}` : '',
+          '',
+          msg || '(опишите ваше сообщение)',
+        ].filter((line, i, arr) => !(line === '' && arr[i - 1] === '')).join('\n');
+        return { subject, body };
+      }
+
+      function updateMailto() {
+        const { subject, body } = buildMessage();
+        el('fb-mailto').href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      }
+
+      function flash(msg) {
+        const st = el('fb-status');
+        st.textContent = msg;
+        st.classList.remove('hidden');
+        setTimeout(() => st.classList.add('hidden'), 2400);
+      }
+
+      ['fb-topic', 'fb-ref', 'fb-msg'].forEach((id) => {
+        el(id).addEventListener('input', updateMailto);
+        el(id).addEventListener('change', updateMailto);
+      });
+      updateMailto();
+
+      el('fb-copy').addEventListener('click', async () => {
+        const { subject, body } = buildMessage();
+        try {
+          await navigator.clipboard.writeText(`Кому: ${email}\nТема: ${subject}\n\n${body}`);
+          flash('Текст обращения скопирован!');
+        } catch {}
+      });
+
+      el('copy-email-btn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(email);
+          el('copy-email-btn').textContent = 'Скопировано';
+          setTimeout(() => { el('copy-email-btn').textContent = 'Копировать'; }, 1800);
+        } catch {}
+      });
+    })();
+  </script>
+</BaseLayout>
