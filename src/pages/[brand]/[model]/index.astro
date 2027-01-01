@@ -23,7 +23,7 @@ const sections = [
     href: `${base}to/`,
     code: '01',
     title: 'Регламент ТО и калькулятор',
-    desc: `${car.maintenance[0]?.code}–${car.maintenance[car.maintenance.length - 1]?.code}, интерактивный чек-лист, смета (OEM / аналоги) и экспорт CSV.`,
+    desc: `${car.maintenance[0]?.code}–${car.maintenance[car.maintenance.length - 1]?.code}: список работ, расчёт стоимости у дилера и со своими запчастями.`,
     stat: `${car.maintenance.length} этапов`,
   },
   {
@@ -37,7 +37,7 @@ const sections = [
     href: `${base}maslo/`,
     code: '03',
     title: 'Масла и тех. жидкости',
-    desc: 'Допуски, объёмы, предупреждения (LSPI) и конкретные артикулы (SKU) популярных масел.',
+    desc: 'Допуски, вязкость, объёмы заливки и проверенные артикулы масел для двигателя и КПП.',
     stat: `${car.fluids.length} систем`,
   },
   {
