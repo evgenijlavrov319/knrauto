@@ -43,6 +43,7 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
     <meta property="og:url" content={canonicalUrl} />
     <meta name="theme-color" content="#1d4ed8" />
     <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
+    <meta name="yandex-verification" content="4ac3fa48aabbe997" />
     {jsonLd.map((schema) => (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}
