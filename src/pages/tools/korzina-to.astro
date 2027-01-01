@@ -15,7 +15,7 @@ const jsonLd = {
 
 <BaseLayout
   title="Конструктор корзины расходников к ТО (артикулы и аналоги) | КНР.Авто"
-  description="Соберите набор запчастей к нужному ТО (ТО-0 — ТО-10) для 320 китайских авто: выбор оригинала или аналогов, расчёт сметы, копирование списка артикулов и поиск на Ozon, Я.Маркете и Autodoc."
+  description="Соберите набор запчастей к нужному ТО (ТО-0 — ТО-10) для 320 китайских авто: выбор оригинала или аналогов, расчёт сметы, копирование списка артикулов и быстрый поиск в Яндексе."
   jsonLd={[jsonLd]}
 >
   <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 space-y-5">
@@ -115,12 +115,11 @@ const jsonLd = {
 
       function linksHtml(brand, sku) {
         const q = encodeURIComponent(`${brand} ${sku}`.trim());
-        const clean = encodeURIComponent(String(sku || '').replace(/[^A-Za-z0-9]/g, ''));
+        const copyText = String(sku || '').trim();
         return `
           <div class="mt-1.5 flex flex-wrap gap-1.5 print:hidden">
-            <a href="https://www.ozon.ru/search/?text=${q}" target="_blank" rel="noopener nofollow" class="rounded bg-blue-50 px-1.5 py-0.5 text-[10px] font-semibold text-blue-700 hover:bg-blue-100">Ozon ↗</a>
-            <a href="https://market.yandex.ru/search?text=${q}" target="_blank" rel="noopener nofollow" class="rounded bg-amber-50 px-1.5 py-0.5 text-[10px] font-semibold text-amber-800 hover:bg-amber-100">Я.Маркет ↗</a>
-            <a href="https://www.autodoc.ru/price/${clean}" target="_blank" rel="noopener nofollow" class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-700 hover:bg-slate-200">Autodoc ↗</a>
+            <button type="button" data-copy-sku="${esc(copyText)}" class="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold text-slate-700 hover:bg-blue-50 hover:text-blue-700 hover:border-blue-200 cursor-pointer transition">Копировать</button>
+            <a href="https://yandex.ru/search/?text=${q}" target="_blank" rel="noopener nofollow" class="rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 text-[10px] font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-900 hover:border-amber-200 transition">Найти в Яндексе ↗</a>
           </div>
         `;
       }
@@ -288,6 +287,19 @@ const jsonLd = {
         currentId = e.target.value;
         itemTierOverrides = {};
         loadMilestone(currentTo);
+      });
+
+      el('tc-items').addEventListener('click', async (e) => {
+        const btn = e.target.closest('[data-copy-sku]');
+        if (!btn) return;
+        const sku = btn.dataset.copySku || '';
+        if (!sku) return;
+        try {
+          await navigator.clipboard.writeText(sku);
+          const prev = btn.textContent;
+          btn.textContent = 'Скопировано ✓';
+          setTimeout(() => { btn.textContent = prev; }, 1600);
+        } catch {}
       });
 
       el('tc-copy').addEventListener('click', async () => {
