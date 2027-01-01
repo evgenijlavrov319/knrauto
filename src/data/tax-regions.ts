@@ -32,7 +32,7 @@ export function getTaxRateForHp(region: TaxRegion, hp: number): number {
  * Always remind users to verify current regional legislation and local exemptions (e.g. EV).
  */
 export const TAX_REGIONS: TaxRegion[] = [
-  { id: 'moscow', name: 'Москва', rates: [12, 25, 35, 45, 50, 65, 75, 150], evExemptionNote: 'Льгота для чистых электромобилей (BEV); гибриды облагаются налогом.' },
+  { id: 'moscow', name: 'Москва', rates: [15, 34, 35, 50, 75, 75, 75, 150], evExemptionNote: 'Освобождение для чистых электромобилей (BEV) при соблюдении условий закона г. Москвы № 33; гибриды облагаются налогом.' },
   { id: 'mo', name: 'Московская область', rates: [10, 34, 34, 49, 49, 72, 72, 150], evExemptionNote: 'Для электромобилей действуют региональные льготы.' },
   { id: 'spb', name: 'Санкт-Петербург', rates: [24, 35, 35, 50, 50, 75, 75, 150], evExemptionNote: 'Возможна льгота на BEV до 150 л.с. — уточняйте актуальный закон СПб.' },
   { id: 'tatarstan', name: 'Республика Татарстан', rates: [10, 35, 35, 50, 50, 75, 75, 150] },

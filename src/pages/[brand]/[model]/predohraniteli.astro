@@ -180,7 +180,7 @@ const firstFuse = car.fuseBoxes[0]?.fuses[0];
 
     <!-- Interactive SVG Schematic + Selected Fuse Detail Card -->
     <section class="mt-4 grid gap-4 lg:grid-cols-12">
-      <div class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-8 space-y-4">
+      <div class="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-8 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <h2 class="text-xs font-bold uppercase tracking-wider text-slate-600">Интерактивная схема блоков предохранителей</h2>
           <span class="text-[11px] text-slate-400">Нажмите на элемент на схеме</span>
@@ -288,7 +288,7 @@ const firstFuse = car.fuseBoxes[0]?.fuses[0];
       </div>
 
       <!-- Selected Fuse Detail Panel -->
-      <aside class="rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-4 lg:sticky lg:top-28 self-start" aria-live="polite">
+      <aside class="min-w-0 rounded-xl border border-slate-200 bg-white p-4 shadow-xs lg:col-span-4 lg:sticky lg:top-28 self-start" aria-live="polite">
         <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Выбранный слот на схеме</p>
         {firstFuse && (
           <div id="fuse-detail" class="mt-2.5 space-y-3">
@@ -532,5 +532,25 @@ const firstFuse = car.fuseBoxes[0]?.fuses[0];
         applyFilters();
       });
     });
+
+    // Select exact fuse slot when navigated from search (?box=...&slot=...)
+    const qParams = new URLSearchParams(window.location.search);
+    const qBox = qParams.get('box');
+    const qSlot = qParams.get('slot');
+    if (qBox) {
+      const boxBtn = document.querySelector<HTMLButtonElement>(`.box-tab[data-box="${CSS.escape(qBox)}"]`);
+      if (boxBtn) boxBtn.click();
+    }
+    if (qSlot) {
+      const selector = qBox
+        ? `.fuse-grid-box[data-grid-box="${CSS.escape(qBox)}"] .fuse-svg-node[data-slot="${CSS.escape(qSlot)}"]`
+        : `.fuse-svg-node[data-slot="${CSS.escape(qSlot)}"]`;
+      const target = document.querySelector<SVGGElement>(selector)
+        || document.querySelector<SVGGElement>(`.fuse-svg-node[data-slot="${CSS.escape(qSlot)}"]`);
+      if (target) {
+        selectNode(target);
+        target.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+      }
+    }
   </script>
 </BaseLayout>

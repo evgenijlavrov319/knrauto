@@ -1071,7 +1071,7 @@ export function getSearchIndex(): SearchIndexItem[] {
           code: `${f.slot} (${f.amperage})`,
           title: f.consumer,
           subtitle: f.symptom ? `${box.name} • ${f.symptom}` : box.name,
-          url: `${baseUrl}predohraniteli/#${box.id}`,
+          url: `${baseUrl}predohraniteli/?box=${encodeURIComponent(box.id)}&slot=${encodeURIComponent(f.slot)}#${box.id}`,
           brandName: m.brand.name,
           modelName: m.name,
         });

@@ -136,6 +136,15 @@ const jsonLd = {
         return { label: 'OEM', brand: '', sku: c.sku, price: c.op };
       }
 
+      function syncUrl() {
+        try {
+          const u = new URL(location.href);
+          if (currentId) u.searchParams.set('model', currentId);
+          if (currentTo) u.searchParams.set('to', currentTo);
+          history.replaceState(null, '', u.pathname + u.search);
+        } catch {}
+      }
+
       function loadMilestone(code) {
         const car = partsDb[currentId];
         if (!car) return;
@@ -145,6 +154,7 @@ const jsonLd = {
         checkedSet = new Set();
         m.fIds.forEach((id) => checkedSet.add(`f:${id}`));
         m.cIds.forEach((id) => checkedSet.add(`c:${id}`));
+        syncUrl();
         render();
       }
 
@@ -152,6 +162,7 @@ const jsonLd = {
         const car = partsDb[currentId];
         if (!car) return { rows: [], parts: 0, work: 0, dealerTotal: 0 };
         const m = car.m.find((x) => x.code === currentTo) || car.m[0];
+        const isDealer = el('tc-service').value === 'dealer';
         const rows = [];
         let parts = 0;
         let dealerParts = 0;
@@ -161,10 +172,11 @@ const jsonLd = {
           const isReq = m.fIds.includes(f.id);
           const sku = f.rec ? f.rec.s : f.vis;
           const brand = f.rec ? f.rec.b : '';
-          const price = f.p;
+          const dealerFluidPrice = Math.round(f.p * 1.15);
+          const price = isDealer ? dealerFluidPrice : f.p;
           if (checkedSet.has(key)) {
             parts += price;
-            dealerParts += Math.round(price * 1.2);
+            dealerParts += dealerFluidPrice;
           }
           rows.push({ key, name: `${f.n} (${f.v})`, cat: 'Жидкость', isReq, brand, sku, price, isFluid: true });
         });
@@ -181,9 +193,9 @@ const jsonLd = {
           rows.push({ key, name: c.n, cat: c.cat, isReq, brand: v.brand, sku: v.sku, price: v.price, effTier, isFluid: false, oemSku: c.sku });
         });
 
-        const work = el('tc-service').value === 'dealer' ? m.dw : m.iw;
+        const work = isDealer ? m.dw : m.iw;
         const dealerTotal = dealerParts + m.dw;
-        return { m, rows, parts, work, dealerTotal };
+        return { m, rows, parts, work, dealerTotal, isDealer };
       }
 
       function render() {
@@ -199,7 +211,7 @@ const jsonLd = {
           btn.addEventListener('click', () => loadMilestone(btn.dataset.to));
         });
 
-        const { m, rows, parts, work, dealerTotal } = getSummary();
+        const { m, rows, parts, work, dealerTotal, isDealer } = getSummary();
         el('tc-title').textContent = `${car.n} · ${m.code} (${m.km.toLocaleString('ru-RU')} км) — ${m.t}`;
         el('tc-model-link').href = `${car.u}rashodniki/`;
 
@@ -253,7 +265,9 @@ const jsonLd = {
         el('tc-parts').textContent = fmt(parts);
         el('tc-work').textContent = fmt(work);
         el('tc-total').textContent = fmt(total);
-        el('tc-save').textContent = save > 0 ? `Экономия vs дилер: ~${fmt(save)}` : 'Оценка по прайсу дилера';
+        el('tc-save').textContent = save > 0
+          ? (isDealer ? `Экономия на аналогах: ~${fmt(save)}` : `Экономия vs дилер (OEM): ~${fmt(save)}`)
+          : 'Базовый прайс дилера (OEM + наценка 15% на жидкости)';
       }
 
       document.querySelectorAll('.tc-tier').forEach((btn) => {

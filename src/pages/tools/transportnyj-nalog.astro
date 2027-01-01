@@ -169,18 +169,33 @@ const catalogOptions = [
       const rate = override !== '' ? Math.max(0, Number(override)) : b.rate;
       const annual = hp * rate;
 
-      annualEl.textContent = fmt(annual);
-      monthlyEl.textContent = `≈ ${fmt(annual / 12)} / мес.`;
+      const item = catalogOptions.find((o) => o.id === presetSel.value);
+      const isManualHp = item ? Number(hpInput.value) !== Number(item.taxPowerHp) : true;
+      const isBevExempt = Boolean(item && item.powertrainType === 'ev' && region.evExemptionNote && (region.id === 'moscow' || region.id === 'mo'));
+
+      if (isBevExempt) {
+        annualEl.textContent = '0 ₽ (льгота BEV)';
+        monthlyEl.textContent = `Без льготы: ${fmt(annual)} / год`;
+      } else {
+        annualEl.textContent = fmt(annual);
+        monthlyEl.textContent = `≈ ${fmt(annual / 12)} / мес.`;
+      }
       rateEl.textContent = `${rate} ₽/л.с.`;
       bracketEl.textContent = override !== '' ? 'Ручная ставка' : `${region.name}: ${b.label}`;
 
-      const item = catalogOptions.find((o) => o.id === presetSel.value);
       if (item) {
         typeEl.textContent = item.powertrainType === 'ev' ? 'Электромобиль (BEV)' : item.powertrainType === 'hybrid' ? 'Гибрид (EREV/PHEV)' : 'Бензин / ДВС';
-        peakEl.textContent = item.powertrainType === 'ice' ? `Полная мощность: ${item.peakHp} л.с.` : `Пик: ${item.peakHp} л.с. → в ЭПТС: ~${item.taxPowerHp} л.с.`;
-        noteBox.textContent = item.notes;
+        if (isManualHp) {
+          peakEl.textContent = `Введено вручную: ${hp} л.с. (у модели: ${item.taxPowerHp} л.с.)`;
+          noteBox.textContent = `Расчёт выполнен для введённой мощности ${hp} л.с., а не для штатных ${item.taxPowerHp} л.с. модели ${item.label}. Проверьте значение в графе «Мощность двигателя» вашего ЭПТС или СТС.`;
+        } else {
+          peakEl.textContent = item.powertrainType === 'ice' ? `Полная мощность: ${item.peakHp} л.с.` : `Пик: ${item.peakHp} л.с. → в ЭПТС: ~${item.taxPowerHp} л.с.`;
+          noteBox.textContent = item.notes;
+        }
         if (item.powertrainType === 'ev' && region.evExemptionNote) {
-          evBox.textContent = `Региональная льгота: ${region.evExemptionNote}`;
+          evBox.textContent = isBevExempt
+            ? `Базовый расчёт без льготы: ${fmt(annual)} / год. Региональная льгота: ${region.evExemptionNote}`
+            : `Региональная льгота: ${region.evExemptionNote}`;
           evBox.classList.remove('hidden');
         } else {
           evBox.classList.add('hidden');
@@ -193,10 +208,22 @@ const catalogOptions = [
       }
     }
 
+    function syncUrl(modelId) {
+      try {
+        const u = new URL(window.location.href);
+        if (modelId) u.searchParams.set('model', modelId);
+        else u.searchParams.delete('model');
+        window.history.replaceState(null, '', u.pathname + u.search);
+      } catch {}
+    }
+
     presetSel?.addEventListener('change', () => {
       const item = catalogOptions.find((o) => o.id === presetSel.value);
       if (item) {
         hpInput.value = String(item.taxPowerHp);
+        syncUrl(item.modelId);
+      } else {
+        syncUrl('');
       }
       calculate();
     });

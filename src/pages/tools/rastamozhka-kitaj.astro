@@ -5,7 +5,7 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
-  name: 'Калькулятор утильсбора и растаможки авто из Китая в РФ (2026)',
+  name: 'Калькулятор утильсбора и растаможки авто из Китая в РФ (2027)',
   url: new URL('/tools/rastamozhka-kitaj/', Astro.site).toString(),
   applicationCategory: 'FinanceApplication',
   operatingSystem: 'All',
@@ -14,8 +14,8 @@ const jsonLd = {
 ---
 
 <BaseLayout
-  title="Калькулятор растаможки и утильсбора авто из Китая в РФ (2026) | КНР.Авто"
-  description="Расчёт пошлины, акциза, НДС и утильсбора 2026 при ввозе автомобиля из Китая в Россию: ДВС, гибриды (EREV/PHEV) и электромобили (BEV). Льготный и коммерческий утильсбор."
+  title="Калькулятор растаможки и утильсбора авто из Китая в РФ (2027) | КНР.Авто"
+  description="Расчёт пошлины, акциза, НДС 22% и утильсбора 2027 при ввозе автомобиля из Китая в Россию: ДВС, гибриды (EREV/PHEV) и электромобили (BEV). Льготный (≤160 л.с.) и коммерческий утильсбор."
   jsonLd={[jsonLd]}
 >
   <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6 space-y-5">
@@ -29,7 +29,7 @@ const jsonLd = {
 
     <header class="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
       <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
-        <span class="rounded bg-blue-50 px-2 py-0.5 text-blue-700 ring-1 ring-inset ring-blue-200">2026</span>
+        <span class="rounded bg-blue-50 px-2 py-0.5 text-blue-700 ring-1 ring-inset ring-blue-200">2027</span>
         <span class="tech-mono text-slate-500">ДВС • Гибрид (EREV/PHEV) • Электро (BEV)</span>
       </div>
       <h1 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
@@ -37,7 +37,7 @@ const jsonLd = {
       </h1>
       <p class="mt-1.5 text-xs sm:text-sm text-slate-600 max-w-3xl">
         Выберите одну из 320 моделей каталога (объём, мощность и тип силовой установки подтянутся автоматически) или введите параметры вручную.
-        Сравнение <strong>льготного</strong> и <strong>коммерческого</strong> утильсбора, ориентировочной пошлины, НДС и итоговой цены «под ключ».
+        Сравнение <strong>льготного</strong> (≤ 3.0 л и ≤ 160 л.с. / 117,68 кВт) и <strong>коммерческого</strong> утильсбора 2027 года, пошлины, НДС 22% и итоговой цены «под ключ».
       </p>
     </header>
 
@@ -57,7 +57,7 @@ const jsonLd = {
             <select id="cu-mode" class="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs sm:text-sm font-semibold text-slate-900">
               <option value="personal">Физлицо «для себя» (льготный утиль)</option>
               <option value="commercial">Физлицо на перепродажу (комм. утиль)</option>
-              <option value="legal">Юрлицо (пошлина + акциз + НДС 20%)</option>
+              <option value="legal">Юрлицо (пошлина + акциз + НДС 22%)</option>
             </select>
           </label>
 
@@ -141,7 +141,7 @@ const jsonLd = {
             <div class="flex justify-between gap-2"><dt class="text-slate-600">Таможенный сбор</dt><dd id="r-fee" class="tech-mono font-bold text-slate-900">—</dd></div>
             <div class="flex justify-between gap-2"><dt id="r-duty-lbl" class="text-slate-600">Таможенная пошлина</dt><dd id="r-duty" class="tech-mono font-bold text-slate-900">—</dd></div>
             <div id="row-excise" class="hidden flex justify-between gap-2"><dt class="text-slate-600">Акциз (по л.с.)</dt><dd id="r-excise" class="tech-mono font-bold text-slate-900">—</dd></div>
-            <div id="row-vat" class="hidden flex justify-between gap-2"><dt class="text-slate-600">НДС 20%</dt><dd id="r-vat" class="tech-mono font-bold text-slate-900">—</dd></div>
+            <div id="row-vat" class="hidden flex justify-between gap-2"><dt class="text-slate-600">НДС 22%</dt><dd id="r-vat" class="tech-mono font-bold text-slate-900">—</dd></div>
             <div class="flex justify-between gap-2"><dt id="r-util-lbl" class="text-slate-600">Утилизационный сбор</dt><dd id="r-util" class="tech-mono font-bold text-blue-700">—</dd></div>
             <div class="flex justify-between gap-2 border-t border-slate-100 pt-2"><dt class="text-slate-600">Логистика, брокер, СБКТС/ЭПТС</dt><dd id="r-log" class="tech-mono font-bold text-slate-900">—</dd></div>
           </dl>
@@ -164,9 +164,9 @@ const jsonLd = {
 
         <div class="rounded-xl border border-slate-200 bg-white p-4 text-[11px] leading-relaxed text-slate-600 space-y-1.5">
           <p class="font-bold text-slate-900">Важно о методике расчёта</p>
-          <p>• Ориентировочные ставки ЕТС и утильсбора РФ (база 20 000 ₽ × коэффициент 2026 года). С 2025–2026 гг. для коммерческого ввоза, EV/гибридов и ДВС &gt;3.0 л действуют повышенные коэффициенты.</p>
+          <p>• Ориентировочные ставки ЕТС, НДС 22% и утильсбора РФ (база 20 000 ₽ × коэффициент 2027 года по Постановлению № 1291). Для физлица льготный утильсбор действует только при объёме ≤ 3.0 л и мощности ≤ 160 л.с. (≤ 117,68 кВт).</p>
           <p>• При льготном утильсборе нельзя продавать авто в течение 12 месяцев после выпуска, иначе ФТС доначислит коммерческий утильсбор.</p>
-          <p>• Для последовательных гибридов и BEV уточняйте методику ФТС (30-минутная мощность в ЭПТС) у таможенного брокера перед покупкой.</p>
+          <p>• Для последовательных гибридов и BEV уточняйте методику ФТС (30-минутная мощность в ЭПТС) и точные кВт из документов у таможенного брокера перед покупкой.</p>
         </div>
       </aside>
     </div>
@@ -200,28 +200,42 @@ const jsonLd = {
         return 1740;
       }
 
-      // Commercial/2026 baseline coefficients (x 20 000 RUB)
-      function utilCommercial(pt, age, cc) {
+      function hpToKw(hp) {
+        return hp * 0.73549875;
+      }
+
+      // 2027 commercial/progressive coefficients (base 20 000 RUB, M1, Постановление № 1291)
+      function utilCommercial(pt, age, cc, hp = 150) {
         const isNew = age === 'new';
+        const kw = hpToKw(hp);
         if (pt === 'ev' || pt === 'hybrid') {
-          return 20000 * (isNew ? 33.37 : 58.7);
+          if (kw <= 58.84) return 20000 * (isNew ? 36.7 : 64.57);
+          return 20000 * (isNew ? 45.0 : 82.1);
         }
-        if (cc <= 1000) return 20000 * (isNew ? 9.01 : 23.0);
-        if (cc <= 2000) return 20000 * (isNew ? 33.37 : 58.7);
-        if (cc <= 3000) return 20000 * (isNew ? 93.77 : 141.97);
-        if (cc <= 3500) return 20000 * (isNew ? 107.67 : 164.84);
-        return 20000 * (isNew ? 137.11 : 180.24);
+        if (cc <= 1000) return 20000 * (isNew ? 9.91 : 25.3);
+        if (cc <= 2000) {
+          if (kw <= 117.68) return 20000 * (isNew ? 36.71 : 64.57);
+          if (kw <= 139.75) return 20000 * (isNew ? 45.0 : 82.1);
+          if (kw <= 161.81) return 20000 * (isNew ? 47.64 : 87.12);
+          if (kw <= 183.87) return 20000 * (isNew ? 50.64 : 91.96);
+          return 20000 * (isNew ? 57.96 : 105.6);
+        }
+        if (cc <= 3000) return 20000 * (isNew ? 103.15 : 156.17);
+        if (cc <= 3500) return 20000 * (isNew ? 118.44 : 181.32);
+        return 20000 * (isNew ? 150.82 : 198.26);
       }
 
       function utilPersonal(pt, age, cc, hp) {
+        const kw = hpToKw(hp);
         if (pt === 'ev' || pt === 'hybrid') {
-          // 2026 rule sensitivity: note elevated util for EV/EREV >= 160 hp or commercial import
-          return hp <= 160 ? 20000 * (age === 'new' ? 0.17 : 0.26) : utilCommercial(pt, age, cc);
+          // Preferential rate applies only to low 30-min power (<= 80 hp / 58.84 kW)
+          return kw <= 58.84 ? 20000 * (age === 'new' ? 0.17 : 0.26) : utilCommercial(pt, age, cc, hp);
         }
-        if (cc <= 3000) {
+        // ICE preferential rate: strictly <= 3 000 cc AND <= 160 hp (117.68 kW)
+        if (cc <= 3000 && kw <= 117.68) {
           return 20000 * (age === 'new' ? 0.17 : 0.26);
         }
-        return utilCommercial(pt, age, cc);
+        return utilCommercial(pt, age, cc, hp);
       }
 
       function calcDutyPersonalIce(carRub, cc, age, eur) {
@@ -262,6 +276,7 @@ const jsonLd = {
         const age = el('cu-age').value;
         const cc = Math.max(0, Number(el('cu-cc').value) || 0);
         const hp = Math.max(1, Number(el('cu-hp').value) || 1);
+        const kw = hpToKw(hp);
         const price = Math.max(0, Number(el('cu-price').value) || 0);
         const cur = el('cu-cur').value;
         const cny = Math.max(1, Number(el('cu-cny').value) || 13.5);
@@ -278,7 +293,7 @@ const jsonLd = {
         if (useEvOrLegal) {
           duty = carRub * (pt === 'ev' ? 0.15 : age === 'new' ? 0.15 : 0.2);
           excise = hp * excisePerHp(hp);
-          vat = (carRub + duty + excise) * 0.2;
+          vat = (carRub + duty + excise) * 0.22;
           dutyLbl = pt === 'ev' ? 'Пошлина (EV 15%)' : 'Пошлина (15–20%)';
         } else {
           duty = calcDutyPersonalIce(carRub, cc, age, eur);
@@ -286,12 +301,12 @@ const jsonLd = {
         }
 
         const uPers = utilPersonal(pt, age, cc, hp);
-        const uComm = utilCommercial(pt, age, cc);
+        const uComm = utilCommercial(pt, age, cc, hp);
         const util = mode === 'personal' ? uPers : uComm;
         const total = carRub + fee + duty + excise + vat + util + log;
 
         el('cu-total').textContent = fmt(total);
-        el('cu-car-rub').textContent = `Таможня + утиль: ${fmt(fee + duty + excise + vat + util)}`;
+        el('cu-car-rub').textContent = `Таможня + утиль: ${fmt(fee + duty + excise + vat + util)} (${kw.toFixed(1)} кВт)`;
         el('r-car').textContent = fmt(carRub);
         el('r-fee').textContent = fmt(fee);
         el('r-duty-lbl').textContent = dutyLbl;
@@ -302,32 +317,44 @@ const jsonLd = {
         el('r-vat').textContent = fmt(vat);
         el('r-util-lbl').textContent = mode === 'personal' && util === uPers && uPers < uComm
           ? 'Утильсбор (льготный физлицу)'
-          : 'Утильсбор (коммерческий)';
+          : 'Утильсбор (повышенный / комм. 2027)';
         el('r-util').textContent = fmt(util);
         el('r-log').textContent = fmt(log);
 
         const diff = uComm - uPers;
         el('cu-delta').innerHTML = diff > 0
           ? `Экономия на льготном утильсборе: <strong class="tech-mono text-emerald-700">${fmt(diff)}</strong> (${fmt(uPers)} vs ${fmt(uComm)}).`
-          : `Для этой конфигурации применяется повышенный утильсбор <strong class="tech-mono text-slate-900">${fmt(uComm)}</strong>.`;
+          : `Для ${hp} л.с. (${kw.toFixed(1)} кВт) льготный утильсбор не применяется — заложен коэффициент 2027 года: <strong class="tech-mono text-slate-900">${fmt(uComm)}</strong>.`;
 
         let note = '';
         if (pt === 'ev' || pt === 'hybrid') {
-          note = 'Для гибридов и BEV таможня часто считает пошлину 15%, акциз по мощности и НДС 20%. В 2026 году мощные электромобили/гибриды (>160 л.с. по ЭПТС) могут попадать под коммерческий утильсбор.';
+          note = `Для гибридов и BEV таможня считает пошлину 15%, акциз по мощности и НДС 22%. В 2027 году при 30-минутной мощности >80 л.с. (>58,84 кВт) применяется повышенный утильсбор.`;
         } else if (cc > 3000) {
-          note = 'Объём двигателя более 3 000 см³ не подпадает под льготный утильсбор — применяется коммерческая ставка.';
+          note = 'Объём двигателя более 3 000 см³ не подпадает под льготный утильсбор — применяется коммерческая ставка 2027 года.';
+        } else if (kw > 117.68) {
+          note = `Мощность ${hp} л.с. (${kw.toFixed(1)} кВт) превышает льготный порог 160 л.с. (117,68 кВт) — применяется прогрессивная ставка утильсбора 2027 года.`;
         } else if (mode === 'personal') {
-          note = 'Льготный утильсбор доступен при ввозе физлицом для личного пользования (не более 1 авто в год) без продажи 12 месяцев.';
+          note = 'Льготный утильсбор (3 400 / 5 200 ₽) доступен при ввозе физлицом для личного пользования (≤3.0 л, ≤160 л.с. / 117,68 кВт, не более 1 авто в год) без продажи 12 месяцев.';
         } else {
-          note = 'Коммерческий режим / перепродажа: заложен полный коэффициент утильсбора без ограничения срока владения.';
+          note = 'Коммерческий режим / перепродажа: заложен полный коэффициент утильсбора 2027 года без ограничения срока владения.';
         }
         el('cu-note').textContent = note;
 
         const mText = el('cu-model').selectedOptions[0]?.textContent || 'Свой расчёт';
-        lastReport = `Расчёт ввоза из Китая (КНР.Авто)\nМодель: ${mText}\nРежим: ${mode} | Тип: ${pt} | Возраст: ${age} | ${cc} см³ | ${hp} л.с.\nЦена в Китае: ${fmt(carRub)}\nСбор: ${fmt(fee)}\nПошлина: ${fmt(duty)}${useEvOrLegal ? `\nАкциз: ${fmt(excise)}\nНДС 20%: ${fmt(vat)}` : ''}\nУтильсбор: ${fmt(util)}\nЛогистика/СБКТС: ${fmt(log)}\nИТОГО: ${fmt(total)}\nhttps://knrauto.ru/tools/rastamozhka-kitaj/`;
+        lastReport = `Расчёт ввоза из Китая (КНР.Авто, ставки 2027)\nМодель: ${mText}\nРежим: ${mode} | Тип: ${pt} | Возраст: ${age} | ${cc} см³ | ${hp} л.с. (${kw.toFixed(1)} кВт)\nЦена в Китае: ${fmt(carRub)}\nСбор: ${fmt(fee)}\nПошлина: ${fmt(duty)}${useEvOrLegal ? `\nАкциз: ${fmt(excise)}\nНДС 22%: ${fmt(vat)}` : ''}\nУтильсбор: ${fmt(util)}\nЛогистика/СБКТС: ${fmt(log)}\nИТОГО: ${fmt(total)}\nhttps://knrauto.ru/tools/rastamozhka-kitaj/`;
+      }
+
+      function syncUrl(modelId) {
+        try {
+          const u = new URL(location.href);
+          if (modelId) u.searchParams.set('model', modelId);
+          else u.searchParams.delete('model');
+          history.replaceState(null, '', u.pathname + u.search);
+        } catch {}
       }
 
       function applyModel(id) {
+        syncUrl(id);
         const m = catalog.find((x) => x.id === id);
         if (!m) return;
         el('cu-pt').value = m.pt === 'ev' ? 'ev' : m.pt === 'hybrid' ? 'hybrid' : 'ice';

@@ -292,13 +292,15 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
           ensureSearchIndex();
           return;
         }
+        const qNorm = q.replace(/[\s-]+/g, '');
+        const tokens = q.split(/\s+/).filter(Boolean);
         const matches = searchIndex
-          .filter(
-            (i) =>
-              i.c.toLowerCase().includes(q) ||
-              i.n.toLowerCase().includes(q) ||
-              i.s.toLowerCase().includes(q)
-          )
+          .filter((i) => {
+            const hay = `${i.c} ${i.n} ${i.s} ${i.b || ''} ${i.r || ''}`.toLowerCase();
+            if (tokens.every((tok) => hay.includes(tok))) return true;
+            if (qNorm.length >= 4 && i.c.toLowerCase().replace(/[\s-]+/g, '').includes(qNorm)) return true;
+            return false;
+          })
           .slice(0, 12);
 
         dropdown.classList.remove('hidden');
