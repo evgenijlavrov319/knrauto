@@ -102,7 +102,7 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
             type="text"
             autocomplete="off"
             spellcheck="false"
-            placeholder="Артикул, фильтр, масло, ошибка, пред...."
+            placeholder="Поиск: Хавал Джолион, масло, колодки, Р0299, прикуриватель..."
             class="h-8 w-full rounded-lg border border-slate-300 bg-white pl-8 pr-16 text-xs text-slate-900 placeholder:text-slate-400 focus:border-blue-500"
           />
           <button
@@ -275,9 +275,91 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
         if (kbdHint) kbdHint.classList.toggle('hidden', hasText);
       }
 
+      const RU_TO_LAT = {
+        а:'a',б:'b',в:'v',г:'g',д:'d',е:'e',ж:'zh',з:'z',и:'i',й:'y',к:'k',л:'l',м:'m',
+        н:'n',о:'o',п:'p',р:'r',с:'s',т:'t',у:'u',ф:'f',х:'h',ц:'c',ч:'ch',ш:'sh',щ:'sch',
+        ъ:'',ы:'y',ь:'',э:'e',ю:'yu',я:'ya'
+      };
+      const EN_CHARS = "qwertyuiop[]asdfghjkl;'zxcvbnm,.";
+      const RU_CHARS = 'йцукенгшщзхъфывапролджэячсмитьбю';
+      const EN_TO_RU_MAP = {};
+      const RU_TO_EN_MAP = {};
+      for (let i = 0; i < EN_CHARS.length; i++) {
+        EN_TO_RU_MAP[EN_CHARS[i]] = RU_CHARS[i];
+        RU_TO_EN_MAP[RU_CHARS[i]] = EN_CHARS[i];
+      }
+      const LOOKALIKE = { 'р':'p', 'с':'c', 'в':'b', 'у':'u', 'а':'a', 'е':'e', 'о':'o', 'х':'x', 'к':'k', 'м':'m', 'т':'t', 'л':'l' };
+
+      const normRu = (s) => String(s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\p{N}\s-]+/gu, ' ').replace(/\s+/g, ' ').trim();
+      const collapseDbl = (s) => s.replace(/([\p{L}])\1+/gu, '$1');
+      const fixObdCyr = (s) => s.replace(/(^|\s)([рсву])(?=\d{3,4}\b)/g, (_, sp, ch) => sp + ({ 'р':'p', 'с':'c', 'в':'b', 'у':'u' }[ch] || ch));
+      const ruToLat = (s) => s.replace(/[а-я]/g, (c) => (RU_TO_LAT[c] !== undefined ? RU_TO_LAT[c] : c));
+      const toLookalike = (s) => s.replace(/[а-я]/g, (c) => LOOKALIKE[c] || c);
+      const swapLayout = (s) => {
+        const hasCyr = /[а-я]/.test(s);
+        const map = hasCyr ? RU_TO_EN_MAP : EN_TO_RU_MAP;
+        return s.split('').map((c) => map[c] || c).join('');
+      };
+      const stemRu = (tok) => {
+        if (tok.length >= 6 && /(ями|ами|ого|его|ому|ему|ыми|ими|ой|ей|ий|ый|ая|яя|ое|ее|ов|ев)$/.test(tok)) {
+          return tok.replace(/(ями|ами|ого|его|ому|ему|ыми|ими|ой|ей|ий|ый|ая|яя|ое|ее|ов|ев)$/, '');
+        }
+        if (tok.length >= 5 && /[аяиыеуоьй]$/.test(tok)) return tok.slice(0, -1);
+        return tok;
+      };
+
+      function tokenVariants(tok) {
+        const set = new Set([tok]);
+        const st = stemRu(tok);
+        if (st.length >= 3) set.add(st);
+        const dbl = collapseDbl(tok);
+        if (dbl.length >= 2) set.add(dbl);
+        const dblSt = collapseDbl(st);
+        if (dblSt.length >= 3) set.add(dblSt);
+        if (/[а-я]/.test(tok)) {
+          const lat = ruToLat(tok);
+          if (lat.length >= 2) set.add(lat);
+          const lk = toLookalike(tok);
+          if (lk.length >= 2) set.add(lk);
+        }
+        return Array.from(set);
+      }
+
+      function scoreVariant(qStr, item, hay, hayDbl, codeNorm) {
+        const qObd = fixObdCyr(qStr);
+        const qNorm = qObd.replace(/[\s-]+/g, '');
+        const tokens = qObd.split(/\s+/).filter(Boolean);
+        if (!tokens.length) return -1;
+
+        const exactCode = qNorm.length >= 4 && codeNorm === qNorm;
+        const partialCode = qNorm.length >= 4 && codeNorm.includes(qNorm);
+        let allOk = true;
+        for (const tok of tokens) {
+          const vars = tokenVariants(tok);
+          if (!vars.some((v) => hay.includes(v) || hayDbl.includes(v) || (v.length >= 4 && codeNorm.includes(v.replace(/-/g, ''))))) {
+            allOk = false;
+            break;
+          }
+        }
+        if (!allOk && !partialCode) return -1;
+
+        let score = 0;
+        if (exactCode) score += 120;
+        else if (partialCode) score += 90;
+        if (item.t === 'm') {
+          score += 85;
+          const bNorm = normRu(item.b || '');
+          const rNorm = normRu(item.r || '');
+          if (bNorm.startsWith(qObd) || rNorm.startsWith(qObd) || normRu(item.n).startsWith(qObd)) score += 20;
+        }
+        if (normRu(item.c).includes(qObd) || normRu(item.n).includes(qObd)) score += 40;
+        if (normRu(`${item.b || ''} ${item.r || ''}`).includes(qObd)) score += 20;
+        return score;
+      }
+
       function renderSearch(raw) {
         updateIcons();
-        const q = raw.trim().toLowerCase();
+        const q = normRu(raw);
         if (q.length < 2) {
           dropdown.classList.add('hidden');
           dropdown.innerHTML = '';
@@ -289,21 +371,38 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
           ensureSearchIndex();
           return;
         }
-        const qNorm = q.replace(/[\s-]+/g, '');
-        const tokens = q.split(/\s+/).filter(Boolean);
-        const matches = searchIndex
-          .filter((i) => {
-            const hay = `${i.c} ${i.n} ${i.s} ${i.b || ''} ${i.r || ''}`.toLowerCase();
-            if (tokens.every((tok) => hay.includes(tok))) return true;
-            if (qNorm.length >= 4 && i.c.toLowerCase().replace(/[\s-]+/g, '').includes(qNorm)) return true;
-            return false;
-          })
-          .slice(0, 12);
+
+        const qSwap = normRu(swapLayout(String(raw || '').toLowerCase().trim()));
+        const qVariants = qSwap && qSwap !== q ? [q, qSwap] : [q];
+        const scored = [];
+        for (const item of searchIndex) {
+          const hay = normRu(`${item.c} ${item.n} ${item.s} ${item.b || ''} ${item.r || ''}`);
+          const hayDbl = collapseDbl(hay);
+          const codeNorm = fixObdCyr(normRu(item.c)).replace(/[\s-]+/g, '');
+          let best = -1;
+          for (const qv of qVariants) {
+            const sc = scoreVariant(qv, item, hay, hayDbl, codeNorm);
+            if (sc > best) best = sc;
+          }
+          if (best >= 0) scored.push({ item, score: best });
+        }
+
+        scored.sort((a, b) => b.score - a.score);
+        const groupCaps = { m: 6, p: 4, a: 3, f: 3, e: 3 };
+        const groupCounts = { m: 0, p: 0, a: 0, f: 0, e: 0 };
+        const matches = [];
+        for (const s of scored) {
+          const t = s.item.t;
+          if ((groupCounts[t] || 0) >= (groupCaps[t] || 3)) continue;
+          groupCounts[t] = (groupCounts[t] || 0) + 1;
+          matches.push(s.item);
+          if (matches.length >= 14) break;
+        }
 
         dropdown.classList.remove('hidden');
         if (matches.length === 0) {
           dropdown.innerHTML =
-            '<p class="px-3 py-3 text-xs text-slate-500">Ничего не найдено. Попробуйте артикул (например, 1017100XEG01), ошибку (P0299) или потребитель (прикуриватель).</p>';
+            '<p class="px-3 py-3 text-xs text-slate-500">Ничего не найдено. Попробуйте: «Хавал Джолион», «масло монджаро», «1017100-XEG01», «Р0299» или «прикуриватель».</p>';
           return;
         }
 
@@ -313,7 +412,12 @@ const currentModelLabel = currentEntry ? `${currentEntry.brandName} ${currentEnt
           groups[m.t].push(m);
         }
 
-        dropdown.innerHTML = Object.entries(groups)
+        const groupOrder = ['m', 'e', 'f', 'p', 'a'];
+        const orderedEntries = Object.entries(groups).sort(
+          ([a], [b]) => (groupOrder.indexOf(a) === -1 ? 99 : groupOrder.indexOf(a)) - (groupOrder.indexOf(b) === -1 ? 99 : groupOrder.indexOf(b))
+        );
+
+        dropdown.innerHTML = orderedEntries
           .map(([t, items]) => {
             const meta = typeMeta[t] || typeMeta.p;
             const rows = items

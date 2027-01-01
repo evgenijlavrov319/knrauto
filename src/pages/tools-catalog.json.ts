@@ -59,6 +59,7 @@ export const GET: APIRoute = () => {
       b: car.brand.name,
       bs: car.brand.slug,
       n: car.name,
+      ru: `${car.brand.nameRu} ${car.nameRu}`,
       u: `/${car.brand.slug}/${car.slug}/`,
       yr: car.years,
       bt: car.bodyType,

@@ -13,7 +13,7 @@ const BRAND_SYNONYMS: Record<string, string> = {
   jetour: 'джетур джетор',
   tank: 'танк тэнк',
   zeekr: 'зикр зикер',
-  voyah: 'воя воях',
+  voyah: 'воя войя воях',
   byd: 'бид бйд',
   hongqi: 'хунцы хунци',
   gac: 'гак гас',

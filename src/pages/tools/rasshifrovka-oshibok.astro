@@ -69,11 +69,19 @@ const jsonLd = {
       let db = [];
       let symRegex = null;
 
+      function normObd(s) {
+        return String(s || '')
+          .toLowerCase()
+          .replace(/ё/g, 'е')
+          .replace(/(^|\s)([рсву])(?=\d{3,4})/g, (_, sp, ch) => sp + ({ 'р': 'p', 'с': 'c', 'в': 'b', 'у': 'u' }[ch] || ch));
+      }
+
       function render() {
-        const q = el('obd-q').value.trim().toLowerCase();
+        const q = normObd(el('obd-q').value.trim());
+        const tokens = q.split(/\s+/).filter(Boolean);
         const list = db.filter((item) => {
-          const hay = `${item.code} ${item.title} ${item.system} ${item.symptoms.join(' ')} ${item.causes.join(' ')}`.toLowerCase();
-          if (q && !hay.includes(q)) return false;
+          const hay = normObd(`${item.code} ${item.title} ${item.system} ${item.symptoms.join(' ')} ${item.causes.join(' ')}`);
+          if (tokens.length && !tokens.every((t) => hay.includes(t))) return false;
           if (symRegex && !symRegex.test(hay)) return false;
           return true;
         });
