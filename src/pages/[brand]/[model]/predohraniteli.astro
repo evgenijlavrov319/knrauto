@@ -106,6 +106,10 @@ function layoutFuseBox(fuses: FuseItem[]) {
 
 const ampOptions = ['all', '10A', '15A', '20A', '25A', '30A', '40A', 'Relay'];
 const firstFuse = car.fuseBoxes[0]?.fuses[0];
+const isTemplateFuseBox = Boolean(
+  car.fuseBoxes[0]?.fuses.some((f) => (f.slot === 'F04' && f.consumer === 'Разъём OBD-II') || (f.slot === 'F02' && f.consumer === 'Разъём OBD-II'))
+  && car.fuseBoxes[1]?.fuses.some((f) => f.slot === 'EF01' && f.amperage === '40A')
+);
 ---
 
 <BaseLayout title={car.seo.predohraniteli.title} description={car.seo.predohraniteli.description} currentModelPath={base}>
@@ -130,6 +134,13 @@ const firstFuse = car.fuseBoxes[0]?.fuses[0];
         </p>
       </div>
     </div>
+
+    {isTemplateFuseBox && (
+      <div class="mt-4 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-950" role="alert">
+        <strong class="font-bold">Справочная типовая схема (требует сверки по руководству и крышке блока).</strong>{' '}
+        Точная нумерация слотов и номиналы ампеража для {fullName} зависят от года выпуска, рынка и комплектации. Перед заменой предохранителя обязательно сверьте схему на крышке блока и в руководстве по эксплуатации автомобиля.
+      </div>
+    )}
 
     <!-- Search + Box Tabs + Amperage Pills -->
     <div class="mt-4 space-y-2.5 rounded-xl border border-slate-200 bg-white p-3.5 shadow-xs">

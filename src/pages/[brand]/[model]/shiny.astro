@@ -18,6 +18,10 @@ const { car } = Astro.props as { car: CarModelData };
 const wb = car.wheelsAndBattery!;
 const base = `/${car.brand.slug}/${car.slug}/`;
 const fullName = `${car.brand.name} ${car.name}`;
+const rimDiameters = Array.from(
+  new Set(wb.sizes.map((s) => (s.tire.match(/R\d+/i) || [])[0]?.toUpperCase()).filter(Boolean))
+).sort();
+const rimLabel = rimDiameters.length ? rimDiameters.join(' / ') : 'штатные';
 ---
 
 <BaseLayout title={car.seo.shiny.title} description={car.seo.shiny.description} currentModelPath={base}>
@@ -72,7 +76,7 @@ const fullName = `${car.brand.name} ${car.name}`;
     <!-- Tire & Rim Sizes Table -->
     <section class="rounded-xl border border-slate-200 bg-white shadow-xs overflow-hidden">
       <div class="border-b border-slate-200 bg-slate-50/70 px-4 py-3">
-        <h2 class="text-sm font-bold text-slate-900">Размеры шин и дисков (R17 / R18 / R19)</h2>
+        <h2 class="text-sm font-bold text-slate-900">Размеры шин и дисков ({rimLabel})</h2>
       </div>
       <div class="overflow-x-auto">
         <table class="w-full min-w-[540px] text-left text-xs">

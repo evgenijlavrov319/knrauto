@@ -44,7 +44,13 @@ const sections = [
     href: `${base}shiny/`,
     code: '04',
     title: 'Шины, диски, АКБ и лампы',
-    desc: 'Разболтовка, вылет ET, ЦО, размеры R17–R19, давление, параметры аккумулятора и оптика.',
+    desc: (() => {
+      const rims = Array.from(
+        new Set((car.wheelsAndBattery?.sizes || []).map((s) => (s.tire.match(/R\d+/i) || [])[0]?.toUpperCase()).filter(Boolean))
+      ).sort();
+      const rimText = rims.length ? `размеры ${rims.join(' / ')}` : 'штатные размеры';
+      return `Разболтовка, вылет ET, ЦО, ${rimText}, давление, параметры аккумулятора и оптика.`;
+    })(),
     stat: car.wheelsAndBattery ? `${car.wheelsAndBattery.sizes.length} разм. · АКБ` : 'Параметры',
   },
   {

@@ -30,6 +30,11 @@ const tierMeta: Record<string, { label: string; cls: string }> = {
   budget: { label: 'Бюджет', cls: 'bg-amber-50 text-amber-800' },
 };
 
+const TEMPLATE_OEM_RE = /^[A-Z0-9-]+-(1012010|1109100|1109101|8107000|8107001|3501080|3502080|3707110|5205100|5205120|1117010)$/;
+const isTemplateOem = (sku: string) => TEMPLATE_OEM_RE.test(sku.trim());
+const hasTemplateOem = car.consumables.some((c) => isTemplateOem(c.oemNumber));
+const isPureEv = car.engines.every((e) => e.powertrainType === 'ev' || e.fuel === 'Электро');
+
 const productsJsonLd = car.consumables.map((c) => ({
   '@context': 'https://schema.org',
   '@type': 'Product',
@@ -76,6 +81,13 @@ const productsJsonLd = car.consumables.map((c) => ({
       <span class="tech-mono text-xs text-slate-500">{car.consumables.length} OEM · {car.consumables.reduce((s, c) => s + c.analogs.length, 0)} аналогов</span>
     </div>
 
+    {hasTemplateOem && (
+      <div class="mt-4 rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-950" role="alert">
+        <strong class="font-bold">Часть OEM-номеров указана ориентировочно (справочный код) — обязательно сверяйте применимость по VIN перед заказом.</strong>{' '}
+        Позиции с пометкой «Уточнить по VIN» зависят от модификации, рынка и года выпуска {fullName}.
+      </div>
+    )}
+
     <!-- Filters Bar -->
     <div class="mt-4 flex flex-col gap-2.5 rounded-xl border border-slate-200 bg-white p-3 shadow-xs lg:flex-row lg:items-center lg:justify-between">
       <div class="flex flex-wrap items-center gap-1.5">
@@ -88,23 +100,26 @@ const productsJsonLd = car.consumables.map((c) => ({
           </button>
         ))}
       </div>
-      <div class="flex flex-wrap items-center gap-1.5">
-        <span class="text-[11px] font-medium text-slate-500">ДВС:</span>
-        <button type="button" data-eng="all" class="eng-btn rounded-md border border-blue-300 bg-blue-50 px-2 py-1 text-[11px] font-semibold text-blue-700 cursor-pointer">
-          Все
-        </button>
-        {car.engines.map((eng) => (
-          <button type="button" data-eng={eng.id} class="eng-btn rounded-md border border-slate-200 bg-white px-2 py-1 tech-mono text-[11px] font-medium text-slate-700 hover:border-blue-300 cursor-pointer">
-            {eng.code}
+      {car.engines.length > 1 && (
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-[11px] font-medium text-slate-500">{isPureEv ? 'Модификация:' : 'ДВС:'}</span>
+          <button type="button" data-eng="all" class="eng-btn rounded-md border border-blue-300 bg-blue-50 px-2 py-1 text-[11px] font-semibold text-blue-700 cursor-pointer">
+            Все
           </button>
-        ))}
-      </div>
+          {car.engines.map((eng) => (
+            <button type="button" data-eng={eng.id} class="eng-btn rounded-md border border-slate-200 bg-white px-2 py-1 tech-mono text-[11px] font-medium text-slate-700 hover:border-blue-300 cursor-pointer">
+              {eng.code}
+            </button>
+          ))}
+        </div>
+      )}
     </div>
 
     <!-- Master-Detail Accordion Rows -->
     <div id="parts-list" class="mt-4 space-y-2.5">
       {car.consumables.map((item, idx) => {
         const oemLinks = buildPartLinks(item.oemNumber, item.oemBrand);
+        const isPlaceholderOem = isTemplateOem(item.oemNumber);
         return (
           <details
             id={item.id}
@@ -124,6 +139,9 @@ const productsJsonLd = car.consumables.map((c) => ({
                   <div class="flex flex-wrap items-center gap-2">
                     <h2 class="text-sm sm:text-base font-bold text-slate-900">{item.name}</h2>
                     <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600">{item.category}</span>
+                    {isPlaceholderOem && (
+                      <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">Уточнить по VIN</span>
+                    )}
                   </div>
                   <div class="mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-slate-500">
                     <span>OEM: <strong class="tech-mono text-slate-800">{item.oemNumber}</strong></span>
@@ -155,6 +173,9 @@ const productsJsonLd = car.consumables.map((c) => ({
                       <span>{item.oemNumber}</span>
                       <span class="copy-label font-sans text-[10px] text-slate-500">копир.</span>
                     </button>
+                    {isPlaceholderOem && (
+                      <span class="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">Уточнить по VIN</span>
+                    )}
                     <span class="text-xs text-slate-500">{item.oemBrand} · {item.unit}</span>
                   </div>
                   {item.notes && <p class="mt-1.5 text-xs text-slate-600">{item.notes}</p>}
